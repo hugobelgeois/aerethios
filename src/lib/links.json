@@ -435,36 +435,46 @@
   ],
   "/Jeu/Regles 2.0/Combat/Energie et blessures": [],
   "/Jeu/Regles 2.0/Competences/Charisme": [
+    "/Jeu/Regles 2.0/Regles de base",
     "/Jeu/Regles 2.0/Creation et niveaux"
   ],
   "/Jeu/Regles 2.0/Competences/Dexterite": [
+    "/Jeu/Regles 2.0/Regles de base",
     "/Jeu/Regles 2.0/Creation et niveaux"
   ],
   "/Jeu/Regles 2.0/Competences/Force": [
+    "/Jeu/Regles 2.0/Regles de base",
     "/Jeu/Regles 2.0/Creation et niveaux"
   ],
   "/Jeu/Regles 2.0/Competences/Mental": [
+    "/Jeu/Regles 2.0/Regles de base",
     "/Jeu/Regles 2.0/Creation et niveaux"
   ],
   "/Jeu/Regles 2.0/Competences/Perception": [
+    "/Jeu/Regles 2.0/Regles de base",
+    "/Jeu/Regles 2.0/Competences/Perception",
     "/Jeu/Regles 2.0/Creation et niveaux"
   ],
   "/Jeu/Regles 2.0/Creation et niveaux": [
     "/Jeu/Regles 2.0/Combat/Energie et blessures",
     "/Jeu/Regles 2.0/Combat/Maniements et styles",
     "/Jeu/Regles 2.0/Combat/Magie et crystaux",
+    "/Jeu/Regles 2.0/Regles de base",
+    "/Jeu/Regles 2.0/Competences/Perception",
     "/Jeu/Regles 2.0/Creation et niveaux"
   ],
   "/Jeu/Regles 2.0/Ideas/Affinites": [],
-  "/Jeu/Regles 2.0/Inventaire": [],
   "/Jeu/Regles 2.0/Maisons": [
     "/Jeu/Regles 2.0/Combat/Maniements et styles"
   ],
   "/Jeu/Regles 2.0/Regles de base": [
     "/Jeu/Regles 2.0/Combat/Maniements et styles",
-    "/Jeu/Regles 2.0/Combat/Energie et blessures"
+    "/Jeu/Regles 2.0/Regles de base",
+    "/Jeu/Regles 2.0/Combat/Energie et blessures",
+    "/Jeu/Regles 2.0/Tokens"
   ],
   "/Jeu/Regles 2.0/Tokens": [
+    "/Jeu/Regles 2.0/Regles de base",
     "/Jeu/Regles 2.0/Combat/Energie et blessures",
     "/Jeu/Regles 2.0/Guide MJ - Ennemis"
   ],
@@ -477,5 +487,20 @@
   ],
   "/Jeu/Regles 2.0/Guide MJ - Ennemis": [
     "/Jeu/Regles 2.0/Tokens"
-  ]
+  ],
+  "/Jeu/Regles 2.0/Exploration/Dungeon crawl": [
+    "/Jeu/Regles 2.0/Exploration/Dungeon crawl",
+    "/Jeu/Regles 2.0/Regles de base",
+    "/Jeu/Regles 2.0/Combat/Energie et blessures",
+    "/Jeu/Regles 2.0/Exploration/Inventaire",
+    "/Jeu/Regles 2.0/Competences/Dexterite",
+    "/Jeu/Regles 2.0/Competences/Perception"
+  ],
+  "/Jeu/Regles 2.0/Exploration/Hexcrawl": [
+    "/Jeu/Regles 2.0/Exploration/Hexcrawl",
+    "/Jeu/Regles 2.0/Exploration/Inventaire",
+    "/Jeu/Regles 2.0/Competences/Perception",
+    "/Jeu/Regles 2.0/Combat/Energie et blessures"
+  ],
+  "/Jeu/Regles 2.0/Exploration/Inventaire": []
 }

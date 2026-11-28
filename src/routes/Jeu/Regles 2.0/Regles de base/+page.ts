@@ -34,6 +34,16 @@ export const load: PageLoad = () => ({
       "level": 3
     },
     {
+      "id": "jets-de-competence",
+      "text": "Jets de compétence",
+      "level": 2
+    },
+    {
+      "id": "en-combat",
+      "text": "En combat",
+      "level": 3
+    },
+    {
       "id": "deroulement-du-combat",
       "text": "Déroulement du combat",
       "level": 2

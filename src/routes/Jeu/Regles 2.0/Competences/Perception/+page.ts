@@ -19,6 +19,11 @@ export const load: PageLoad = () => ({
       "level": 2
     },
     {
+      "id": "metier",
+      "text": "Métier",
+      "level": 3
+    },
+    {
       "id": "finales",
       "text": "Finales",
       "level": 2
