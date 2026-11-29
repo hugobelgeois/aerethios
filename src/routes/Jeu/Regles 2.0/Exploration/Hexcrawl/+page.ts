@@ -47,6 +47,11 @@ export const load: PageLoad = () => ({
       "id": "vision-et-elevation",
       "text": "Vision et élévation",
       "level": 3
+    },
+    {
+      "id": "nuit-blanche",
+      "text": "Nuit blanche",
+      "level": 3
     }
   ],
 });

@@ -9,9 +9,14 @@ export const load: PageLoad = () => ({
   fullHeight: false,
   headings: [
     {
-      "id": "carte",
-      "text": "Carte",
+      "id": "salles",
+      "text": "Salles",
       "level": 2
+    },
+    {
+      "id": "combat",
+      "text": "Combat",
+      "level": 3
     },
     {
       "id": "temps",
