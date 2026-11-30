@@ -29,6 +29,11 @@ export const load: PageLoad = () => ({
       "level": 2
     },
     {
+      "id": "histoires-personnelles",
+      "text": "Histoires personnelles",
+      "level": 3
+    },
+    {
       "id": "au-dela-de-20",
       "text": "Au-delà de 20",
       "level": 3
