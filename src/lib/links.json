@@ -369,12 +369,11 @@
     "/Jeu/Sessions du Masque/Joueurs/Hazdaim"
   ],
   "/Jeu/Sessions du Masque/Joueurs/Old/Zveindel": [
-    "/Notes/Scienctes",
-    "/Jeu/Regles/Competences/Attributs/Force",
-    "/Jeu/Regles/Competences/Attributs/Dexterite",
-    "/Jeu/Regles/Competences/Attributs/Mental",
-    "/Jeu/Regles/Competences/Attributs/Perception",
-    "/Jeu/Regles/Competences/Attributs/Charisme",
+    "/Jeu/Regles 2.0/Competences/Force",
+    "/Jeu/Regles 2.0/Competences/Dexterite",
+    "/Jeu/Regles 2.0/Competences/Mental",
+    "/Jeu/Regles 2.0/Competences/Perception",
+    "/Jeu/Regles 2.0/Competences/Charisme",
     "/Jeu/Regles/Combat/Armes",
     "/Jeu/Regles/Combat/Armures",
     "/Jeu/Sessions du Masque/Joueurs/Arek",
@@ -391,10 +390,6 @@
   "/Jeu/Sessions du Masque/Scenes/02. Campement de Nix et Salome": [],
   "/Jeu/Sessions du Masque/Scenes/03. Village du chef": [],
   "/Jeu/Sessions du Masque/Scenes/04. Ville du Dragon": [],
-  "/Notes/Arvens": [],
-  "/Notes/Scienctes": [],
-  "/Notes/Stats joueurs": [],
-  "/Notes/Templis": [],
   "/Jeu/Sessions du Masque/Scenes/05. Troupes dHavel": [],
   "/Jeu/Sessions du Masque/Scenes/06. Antre de Bayle": [],
   "/Jeu/Sessions du Masque/Scenes/07. Retour chez Zaledra": [],
@@ -519,6 +514,5 @@
     "/Jeu/Regles 2.0/Economie",
     "/Jeu/Regles 2.0/Mini-Jeux/Commercant",
     "/Jeu/Regles 2.0/Exploration/Inventaire"
-  ],
-  "/Notes/Idee - Affinites": []
+  ]
 }
