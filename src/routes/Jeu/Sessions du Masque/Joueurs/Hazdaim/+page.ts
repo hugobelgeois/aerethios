@@ -39,8 +39,8 @@ export const load: PageLoad = () => ({
       "level": 2
     },
     {
-      "id": "notes",
-      "text": "Notes",
+      "id": "banque",
+      "text": "Banque",
       "level": 3
     }
   ],

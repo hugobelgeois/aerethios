@@ -1969,6 +1969,7 @@
     },
     "Jeu/Sessions du Masque/Joueurs/Hazdaim.md": {
       "links": [
+        "/Jeu/Regles/Statuts/Conditions",
         "/Jeu/Regles 2.0/Competences/Force",
         "/Jeu/Regles 2.0/Competences/Dexterite",
         "/Jeu/Regles 2.0/Competences/Mental",
@@ -1976,13 +1977,12 @@
         "/Jeu/Regles 2.0/Competences/Charisme",
         "/Jeu/Regles/Combat/Armes",
         "/Jeu/Regles/Combat/Armures",
-        "/Jeu/Regles/Statuts/Conditions",
         "/Jeu/Sessions du Masque/Joueurs/Arek",
         "/Jeu/Sessions du Masque/Joueurs/Dara",
         "/Jeu/Sessions du Masque/Joueurs/Haelrak",
         "/Jeu/Sessions du Masque/Joueurs/Leoric"
       ],
-      "text": "Hazdaim Humain, Medium Level 14 Vie 50 Armure - Crystal 9 Points à attribuer 2 Force 10 +0 Dextérité 16 +3 Mental 12 +1 Perception 12 +1 Charisme 16 +3 Maîtrise 1 Air 1 (1d4) Eau 0 (-) Roche 0 (-) Feu 0 (-) Foudre 9 (1d8) Lumière 5 (1d6) Ténèbres 1 (1d4) Compétences Force Dextérité Mental Perception Charisme Athlétisme Acrobatie - Matrix - Parade Sagesse Chasseur Diplomate - Apaisement - Encouragement Assassin Volonté - Résistance Survivant - Créatures Meneur Bretteur - Ambidextre Tromperie - Manipulation Sixième sens + - Epicentre + - Equipement Armes Lame Revers Os Dragon 1 main (léger) 3d8 +8 + 15 DMG Tranchant, Feu, Foudre (Magie) Matériau Os (légendaire) (7 DMG) Gemme Crystal III Dégâts 8 Mod 8 Effets (Tout) Léger +Dextérité(Bretteur) Mod Folie Meurtrière Après un meurtre, 1d20 + Mental(Résistance) > 15 pour doubler les dégâts de la prochaine attaque, sinon vous subissez les dégâts du matériau (sans résistance). Cette arme demande du sang. Lame Revers 1 Main (léger) 3d8 +2 + 11 DMG VS Démons Tranchant (Croitiste) Matériau Orichalque (12 DMG) Gemme Crystal II Dégâts -4 Mod 2 Effets Croitiste Nirina +3 DMG Léger +Dextérité(Bretteur) Mod Précis I +Dex(Bretteur) damage si critique Comme une raquette de tennis Lame Revers 1 Main (léger) 3d8 +2 + 12 DMG VS Anges Tranchant (Croitiste) Matériau Palladium (10 DMG) Gemme Crystal II Dégâts -4 Mod 2 Effets Croitiste Nirina +6 DMG Léger +Dextérité(Bretteur) Mod Précis I +Dex(Bretteur) Damage si critique Comme une raquette de tennis Arbalète Sharah Distance (léger) 3d8 +2 + 8 DMG VS Mythiques Perforant (Air) Matériau Adamantite (10 DMG) Revêtement Or Gemme Crystal I Dégâts -2 Mod 2 Effets Air Léger +Dextérité(Bretteur) Mod Précis II +2*Dex(Bretteur) damage si critique Une arbalète qui tire des vitraux Armures Armure Intermédiaire 12 AC + 9 DR Résistance Poison, Roche, Feu Matériau Cuir (peu commun) (12 AC, 9 DR) Modificateur +Dextérité(Acrobatie) AC Armure en cuir, mais en cuir de quoi ? Cape Résistance Ténèbres Croitiste Sort à 1 crystal ne le consomme pas Matériau Fourrure Cape de fourrure de torse d'homme musclé Inventaire Poids maximum : 40kg Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) 3 Armes 6.5 2 Armures 13 Connaissances Arek Dara Haelrak Léoric Dieu Dormant Billy Perseus Bryumnes Einar Chlorys Zaledra Notes Stock ailleurs Lame Revers Gammoth Os 1 Main 2d8 +6 Glace = 8-22 1.5 - Stockée dans sa chambre du manoir Lame Revers Gammoth Os 1 Main 2d8 + 6 Glace = 8-22 1.5 - Stockée dans sa chambre du manoir",
+      "text": "Hazdaim Humain, Medium Level 14 Vie 50 Armure 18 +9 Crystal 9 Résistance Poison, Roche, Feu, Ténèbres Croitiste Sort à 1 crystal ne le consomme pas Points à attribuer 0 Force 10 +0 Dextérité 17 +3 Mental 12 +1 Perception 12 +1 Charisme 17 +3 Maîtrise 1 Air 1 (1d4) Eau 0 (-) Roche 0 (-) Feu 0 (-) Foudre 9 (1d8) Lumière 5 (1d6) Ténèbres 1 (1d4) Équipement — mains 2/2 Lame Revers Os Dragon (3d8) +15 DMG Lame Revers Os Dragon 2 (3d8) +15 DMG Arbalète Sharah (3d8) +8 DMG Armure 18 +9 DR Cape Lame Revers (3d8) +11 DMG Lame Revers 2 (3d8) +12 DMG Arvens Platine 2 Runild 0 Scienctes 0 Templis 0 Chasseur 1 (6xp) Enchanteur (Métal - Nirina) 1 (4xp) Larcin 1 (3xp) Lire / Écrire 1 Navigation 1 Compétences Force Dextérité Mental Perception Charisme Athlétisme Acrobatie - Matrix - Parade Sagesse Chasseur Diplomate - Apaisement - Encouragement Assassin Volonté - Résistance Survivant - Créatures Meneur Bretteur - Ambidextre Tromperie - Manipulation Sixième sens + - Epicentre + - Equipement Armes Lame Revers Os Dragon 1 main (léger) 3d8 +14 + 15 DMG Tranchant, Feu, Foudre (Magie) Lame Revers Os Dragon 2 1 main (léger) 3d8 +14 + 15 DMG Tranchant, Feu, Foudre (Magie) Arbalète Sharah Distance (léger) 3d8 +8 + 8 DMG VS Mythiques Perforant (Air) Armures Armure Intermédiaire 18 AC + 9 DR Résistance Poison, Roche, Feu Cape Résistance Ténèbres Croitiste Sort à 1 crystal ne le consomme pas Inventaire Poids maximum : 40kg Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) 3 Armes 6.5 2 Armures 13 Connaissances Arek Dara Haelrak Léoric Dieu Dormant Billy Perseus Bryumnes Einar Chlorys Zaledra Banque Lame Revers Gammoth Os 1 Main 2d8 +6 Glace = 8-22 1.5 - Stockée dans sa chambre du manoir Lame Revers Gammoth Os 1 Main 2d8 + 6 Glace = 8-22 1.5 - Stockée dans sa chambre du manoir Lame Revers 1 Main (léger) 3d8 +8 + 11 DMG VS Démons Tranchant (Croitiste) Lame Revers 2 1 Main (léger) 3d8 +8 + 12 DMG VS Anges Tranchant (Croitiste)",
       "plugins": [
         "obsidian-5e-statblocks"
       ],
@@ -1994,6 +1994,7 @@
       ],
       "deps": {
         "links": [
+          "Jeu/Règles/Statuts/Conditions.md",
           "Jeu/Règles 2.0/Compétences/Force.md",
           "Jeu/Règles 2.0/Compétences/Dextérité.md",
           "Jeu/Règles 2.0/Compétences/Mental.md",
@@ -2001,7 +2002,6 @@
           "Jeu/Règles 2.0/Compétences/Charisme.md",
           "Jeu/Règles/Combat/Armes.md",
           "Jeu/Règles/Combat/Armures.md",
-          "Jeu/Règles/Statuts/Conditions.md",
           "Jeu/Sessions du Masque/Joueurs/Arek.md",
           "Jeu/Sessions du Masque/Joueurs/Dara.md",
           "Jeu/Sessions du Masque/Joueurs/Haelrak.md",
