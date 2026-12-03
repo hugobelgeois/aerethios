@@ -314,11 +314,11 @@
     "/Jeu/Regles/Combat/Armes",
     "/Jeu/Regles/Statuts/Proprietes",
     "/Jeu/Regles/Combat/Armures",
-    "/Jeu/Regles/Statuts/Conditions",
     "/Jeu/Sessions du Masque/Joueurs/Arek",
     "/Jeu/Sessions du Masque/Joueurs/Haelrak",
     "/Jeu/Sessions du Masque/Joueurs/Hazdaim",
-    "/Jeu/Sessions du Masque/Joueurs/Leoric"
+    "/Jeu/Sessions du Masque/Joueurs/Leoric",
+    "/Jeu/Regles/Statuts/Conditions"
   ],
   "/Jeu/Sessions du Masque/Joueurs/Haelrak": [
     "/Jeu/Regles 2.0/Competences/Force",
@@ -336,7 +336,6 @@
     "/Jeu/Sessions du Masque/Joueurs/Leoric"
   ],
   "/Jeu/Sessions du Masque/Joueurs/Hazdaim": [
-    "/Jeu/Regles/Statuts/Conditions",
     "/Jeu/Regles 2.0/Competences/Force",
     "/Jeu/Regles 2.0/Competences/Dexterite",
     "/Jeu/Regles 2.0/Competences/Mental",
@@ -344,6 +343,7 @@
     "/Jeu/Regles 2.0/Competences/Charisme",
     "/Jeu/Regles/Combat/Armes",
     "/Jeu/Regles/Combat/Armures",
+    "/Jeu/Regles/Statuts/Conditions",
     "/Jeu/Sessions du Masque/Joueurs/Arek",
     "/Jeu/Sessions du Masque/Joueurs/Dara",
     "/Jeu/Sessions du Masque/Joueurs/Haelrak",
