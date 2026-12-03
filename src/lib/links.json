@@ -254,12 +254,12 @@
   ],
   "/Jeu/Sessions du Masque/Arc 4/Arc 4 - 23 - 23.05.26": [
     "/Jeu/Sessions du Masque/Scenes/01. Orphelinat dHazdaim",
-    "/Jeu/Sessions du Masque/Scenes/02. Campement de Nix et Salome",
+    "/Jeu/Sessions du Masque/Scenes/02. Campement de Nyx et Salome",
     "/Jeu/Sessions du Masque/Scenes/03. Village du chef",
     "/Jeu/Sessions du Masque/Scenes/04. Ville du Dragon",
     "/Jeu/Sessions du Masque/Scenes/05. Troupes dHavel",
     "/Jeu/Sessions du Masque/Scenes/06. Antre de Bayle",
-    "/Jeu/Sessions du Masque/Scenes/07. Retour chez Zaledra"
+    "/Jeu/Sessions du Masque/Scenes/07. Retour de Zaledra"
   ],
   "/Jeu/Sessions du Masque/Joueurs/Arek": [
     "/Jeu/Regles 2.0/Competences/Force",
@@ -342,7 +342,6 @@
     "/Jeu/Regles 2.0/Competences/Perception",
     "/Jeu/Regles 2.0/Competences/Charisme",
     "/Jeu/Regles/Combat/Armes",
-    "/Jeu/Regles/Statuts/Proprietes",
     "/Jeu/Regles/Combat/Armures",
     "/Jeu/Regles/Statuts/Conditions",
     "/Jeu/Sessions du Masque/Joueurs/Arek",
@@ -387,12 +386,10 @@
   "/Jeu/Sessions du Masque/Npcs/Elementaire II": [],
   "/Jeu/Sessions du Masque/Npcs/Elementaire III": [],
   "/Jeu/Sessions du Masque/Scenes/01. Orphelinat dHazdaim": [],
-  "/Jeu/Sessions du Masque/Scenes/02. Campement de Nix et Salome": [],
   "/Jeu/Sessions du Masque/Scenes/03. Village du chef": [],
   "/Jeu/Sessions du Masque/Scenes/04. Ville du Dragon": [],
   "/Jeu/Sessions du Masque/Scenes/05. Troupes dHavel": [],
   "/Jeu/Sessions du Masque/Scenes/06. Antre de Bayle": [],
-  "/Jeu/Sessions du Masque/Scenes/07. Retour chez Zaledra": [],
   "/Jeu/Regles 2.0/Apprentissages/Misc/Rappel": [],
   "/Jeu/Regles 2.0/Combat/Armes de melee": [
     "/Jeu/Regles 2.0/Regles de base",
@@ -514,5 +511,7 @@
     "/Jeu/Regles 2.0/Economie",
     "/Jeu/Regles 2.0/Mini-Jeux/Commercant",
     "/Jeu/Regles 2.0/Exploration/Inventaire"
-  ]
+  ],
+  "/Jeu/Sessions du Masque/Scenes/07. Retour de Zaledra": [],
+  "/Jeu/Sessions du Masque/Scenes/02. Campement de Nyx et Salome": []
 }

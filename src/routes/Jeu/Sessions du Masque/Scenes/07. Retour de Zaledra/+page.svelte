@@ -3,10 +3,10 @@
 </script>
 
 <svelte:head>
-  <title>{"07. Retour chez Zaledra"}</title>
+  <title>{"07. Retour de Zaledra"}</title>
   <meta name="description" content={"Actions des joueurs"} />
   <meta property="og:type" content={"article"} />
-  <meta property="og:title" content={"07. Retour chez Zaledra"} />
+  <meta property="og:title" content={"07. Retour de Zaledra"} />
   <meta property="og:description" content={"Actions des joueurs"} />
   <meta property="og:site_name" content={"Aerethios"} />
   <meta name="twitter:card" content={"summary"} />
@@ -14,7 +14,7 @@
 
 <article class="md-page">
   <header class="md-header">
-    <h1>{"07. Retour chez Zaledra"}</h1>
+    <h1>{"07. Retour de Zaledra"}</h1>
   </header>
   <div class="markdown-rendered">
     {@html "<h2 data-heading=\"Actions des joueurs\" dir=\"auto\" id=\"actions-des-joueurs\">Actions des joueurs</h2>"}

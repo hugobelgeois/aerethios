@@ -37,6 +37,11 @@ export const load: PageLoad = () => ({
       "id": "connaissances",
       "text": "Connaissances",
       "level": 2
+    },
+    {
+      "id": "banque",
+      "text": "Banque",
+      "level": 2
     }
   ],
 });

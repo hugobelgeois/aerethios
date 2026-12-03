@@ -24,8 +24,8 @@ export const load: PageLoad = () => ({
       "level": 3
     },
     {
-      "id": "2-campement-de-nix-et-salome",
-      "text": "2. Campement de Nix et Salomé",
+      "id": "2-campement-de-nyx-et-salome",
+      "text": "2. Campement de Nyx et Salomé",
       "level": 3
     },
     {
