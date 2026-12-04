@@ -3,7 +3,7 @@ import type { PageLoad } from "./$types";
 export const prerender = true;
 
 export const load: PageLoad = () => ({
-  pageTitle: "Charisme",
+  pageTitle: "Dextérité-2",
   pageDescription: "",
   fullBleed: false,
   fullHeight: false,

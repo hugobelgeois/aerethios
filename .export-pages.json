@@ -1,6 +1,6 @@
 {
   "signatures": {
-    "obsidian-5e-statblocks": "1793631299662.504:1796338740997:1793631299669.1711"
+    "obsidian-5e-statblocks": "1793631299662.504:1796403993667:1793631299669.1711"
   },
   "pages": {
     "Bestiaire/Bestiaire.md": {
@@ -280,23 +280,23 @@
     },
     "Jeu/Campagne 2/Joueurs/Aldrich.md": {
       "links": [
-        "/Jeu/Regles 2.0/Competences/Force",
-        "/Jeu/Regles 2.0/Competences/Dexterite",
-        "/Jeu/Regles 2.0/Competences/Mental",
-        "/Jeu/Regles 2.0/Competences/Perception",
-        "/Jeu/Regles 2.0/Competences/Charisme"
+        "/Jeu/Regles 2.0/Competences/Force-2",
+        "/Jeu/Regles 2.0/Competences/Dexterite-2",
+        "/Jeu/Regles 2.0/Competences/Mental-2",
+        "/Jeu/Regles 2.0/Competences/Perception-2",
+        "/Jeu/Regles 2.0/Competences/Charisme-2"
       ],
-      "text": "Si vous voulez une image, envoyez-la moi et je la transforme pour avoir un style graphique similaire au reste Attributs Niveau 1 Combat 55 points à mettre au niveau 1 (min 7, max 14) +1 points par niveau sauf les niveaux 1, 5, 10, 15 et 20 Force Dextérité Mental Perception Charisme Magie Maîtrise : Crystaux : Air Eau Roche Feu Foudre Lumière Ténèbres Compétences Force Dextérité Mental Perception Charisme Equipement Enchantement Vampirisme pour se soigner en tapant ? ou un outil qui peut récupérer du sang dans certaines conditions Ou un sort pour pomper le sang/ Eau+ténèbres pour fabriquer son sang Armes de Mêlée | Armes à Distance Court 1 Main 2 Mains Corde Feu Arme Dégâts Enchantements Poids (kg) Propriétés Armures - New Armure AC DR Enchantement Poids (kg) Dégâts Propriétés Jeu/Règles 2.0 WIP/Apprentissages/Apprentissages - New Inventaire Poids maximum : Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) Armes Armures Notes Objectif court terme : Maîtriser la magie Objectifs Long terme : Abattre Zaledra à qui il doit sa maladie et sa dette Soigner/ Atténuer la maladie vampirique à l'aide de la magie/ de mécanismes Trouver le vampire qui aurait contré sa maladie pour en savoir plus Histoire Nain solitaire de Kothula de 113 ans Est devenu vampire pour pouvoir rembourser une dette sur le très long terme auprès de Zaledra S'adonne aux recherches sur cette maladie pour atténuer ses effets/ la soigner Il fabrique des machines (dont il est fier) qui analysent et filtrent le sang sans tuer, mais commence à atteindre les limites et doit se pencher sur la magie pour aller plus loin Profite de sa faiblesse de nain face à la lumière pour cacher sa maladie sous une armure Sa maladie l'a rendu solitaire pour éviter les dérapages, et il est ainsi devenu discret et ne parle pas sans raison Honte d'être un vampire et méfiance envers eux Il ment pour ne pas qu'on le sache, ni qu'on sache qu'il a consommé des vivants avant de maitriser sa maladie Il est connu localement et répare les objets des villageois par moment Il connait Loïc, chez qui il va régulièrement demander un verre de sang Connaissances : +++Vampire (lore, relation magique(eau + ténèbres = sang), fonctionnement, ...) ++Artificier/ Ingénieur (pratique & théorique) +Architecte (théorique) +Nain Justifier qu'il soit lvl 0/1 Il est resté dans les études longtemps, stagne et pense que voyager pourrait aider à débloquer des choses + Apprendre la magie Accompagnera les joueurs s'ils ont un objectif commun et qu'ils le convainquent Étape 0 : Inspiration Quel personnage existant de n'importe quel média t'inspire Quel musique d'ambiance (sans/ peu de paroles) représente ton personnage Quel est LE trait de caractère qui peut représenter à lui seul ton personnage (un extrême peut faciliter le RP) Ex : une voix, un accent, une émotion, ...",
+      "text": "Si vous voulez une image, envoyez-la moi et je la transforme pour avoir un style graphique similaire au reste Attributs Niveau 1 Combat 55 points à mettre au niveau 1 (min 7, max 14) +1 points par niveau sauf les niveaux 1, 5, 10, 15 et 20 Force Dextérité Mental Perception Charisme Magie Maîtrise : Crystaux : Air Eau Roche Feu Foudre Lumière Ténèbres Compétences Force-2 Dextérité-2 Mental-2 Perception-2 Charisme-2 Equipement Enchantement Vampirisme pour se soigner en tapant ? ou un outil qui peut récupérer du sang dans certaines conditions Ou un sort pour pomper le sang/ Eau+ténèbres pour fabriquer son sang Armes de Mêlée | Armes à Distance Court 1 Main 2 Mains Corde Feu Arme Dégâts Enchantements Poids (kg) Propriétés Armures - New Armure AC DR Enchantement Poids (kg) Dégâts Propriétés Jeu/Règles 2.0 WIP/Apprentissages/Apprentissages - New Inventaire Poids maximum : Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) Armes Armures Notes Objectif court terme : Maîtriser la magie Objectifs Long terme : Abattre Zaledra à qui il doit sa maladie et sa dette Soigner/ Atténuer la maladie vampirique à l'aide de la magie/ de mécanismes Trouver le vampire qui aurait contré sa maladie pour en savoir plus Histoire Nain solitaire de Kothula de 113 ans Est devenu vampire pour pouvoir rembourser une dette sur le très long terme auprès de Zaledra S'adonne aux recherches sur cette maladie pour atténuer ses effets/ la soigner Il fabrique des machines (dont il est fier) qui analysent et filtrent le sang sans tuer, mais commence à atteindre les limites et doit se pencher sur la magie pour aller plus loin Profite de sa faiblesse de nain face à la lumière pour cacher sa maladie sous une armure Sa maladie l'a rendu solitaire pour éviter les dérapages, et il est ainsi devenu discret et ne parle pas sans raison Honte d'être un vampire et méfiance envers eux Il ment pour ne pas qu'on le sache, ni qu'on sache qu'il a consommé des vivants avant de maitriser sa maladie Il est connu localement et répare les objets des villageois par moment Il connait Loïc, chez qui il va régulièrement demander un verre de sang Connaissances : +++Vampire (lore, relation magique(eau + ténèbres = sang), fonctionnement, ...) ++Artificier/ Ingénieur (pratique & théorique) +Architecte (théorique) +Nain Justifier qu'il soit lvl 0/1 Il est resté dans les études longtemps, stagne et pense que voyager pourrait aider à débloquer des choses + Apprendre la magie Accompagnera les joueurs s'ils ont un objectif commun et qu'ils le convainquent Étape 0 : Inspiration Quel personnage existant de n'importe quel média t'inspire Quel musique d'ambiance (sans/ peu de paroles) représente ton personnage Quel est LE trait de caractère qui peut représenter à lui seul ton personnage (un extrême peut faciliter le RP) Ex : une voix, un accent, une émotion, ...",
       "plugins": [],
       "assets": [],
       "css": [],
       "deps": {
         "links": [
-          "Jeu/Règles 2.0/Compétences/Force.md",
-          "Jeu/Règles 2.0/Compétences/Dextérité.md",
-          "Jeu/Règles 2.0/Compétences/Mental.md",
-          "Jeu/Règles 2.0/Compétences/Perception.md",
-          "Jeu/Règles 2.0/Compétences/Charisme.md"
+          "Jeu/Règles 2.0/Compétences/Force-2.md",
+          "Jeu/Règles 2.0/Compétences/Dextérité-2.md",
+          "Jeu/Règles 2.0/Compétences/Mental-2.md",
+          "Jeu/Règles 2.0/Compétences/Perception-2.md",
+          "Jeu/Règles 2.0/Compétences/Charisme-2.md"
         ],
         "embeds": [],
         "unresolved": [
@@ -307,27 +307,27 @@
         ],
         "anchors": []
       },
-      "depsKey": "L Jeu/Règles 2.0/Compétences/Charisme.md 1 e\nL Jeu/Règles 2.0/Compétences/Dextérité.md 1 e\nL Jeu/Règles 2.0/Compétences/Force.md 1 e\nL Jeu/Règles 2.0/Compétences/Mental.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception.md 1 e\nU Armes de mêlées - New \nU Armes à distances - New \nU Armures - New \nU Jeu/Règles 2.0 WIP/Apprentissages/Apprentissages - New "
+      "depsKey": "L Jeu/Règles 2.0/Compétences/Charisme-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Dextérité-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Force-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Mental-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception-2.md 1 e\nU Armes de mêlées - New \nU Armes à distances - New \nU Armures - New \nU Jeu/Règles 2.0 WIP/Apprentissages/Apprentissages - New "
     },
     "Jeu/Campagne 2/Joueurs/Ligolas.md": {
       "links": [
-        "/Jeu/Regles 2.0/Competences/Force",
-        "/Jeu/Regles 2.0/Competences/Dexterite",
-        "/Jeu/Regles 2.0/Competences/Mental",
-        "/Jeu/Regles 2.0/Competences/Perception",
-        "/Jeu/Regles 2.0/Competences/Charisme"
+        "/Jeu/Regles 2.0/Competences/Force-2",
+        "/Jeu/Regles 2.0/Competences/Dexterite-2",
+        "/Jeu/Regles 2.0/Competences/Mental-2",
+        "/Jeu/Regles 2.0/Competences/Perception-2",
+        "/Jeu/Regles 2.0/Competences/Charisme-2"
       ],
-      "text": "Si vous voulez une image, envoyez-la moi et je la transforme pour avoir un style graphique similaire au reste Attributs Niveau 1 Combat 55 points à mettre au niveau 1 (min 7, max 14) +1 points par niveau sauf les niveaux 1, 5, 10, 15 et 20 Force Dextérité Mental Perception Charisme Magie Maîtrise : Crystaux : Air Eau Roche Feu Foudre Lumière Ténèbres - - - - - 0 - Compétences Force Dextérité Mental Perception Charisme Equipement Armes de mêlées - New | Armes à distances - New Court 1 Main 2 Mains Corde Feu 0 Arme Dégâts Enchantements Poids (kg) Propriétés Armures - New Armure AC DR Enchantement Poids (kg) Dégâts Propriétés Jeu/Règles 2.0 WIP/Apprentissages/Apprentissages - New Lire / Écrire Alchimie Bijoutier Inventaire Poids maximum : Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) Armes Armures Notes Elfe de Kothula, enfant du Dieu Dormant. Mémoire perdue depuis un accident om on a dû lui recoudre la jambe avec un bijoux magique (~collier). Obsession sur les bijoux pour comprendre comment on l'a soignée et comment elle peut aider d'autres personnes ayant le même mal. Alas Veritas - Alan Sivestri Maison, Guildes et Organisations Arvens Runild Scienctes Templis Relations Nom Relation",
+      "text": "Si vous voulez une image, envoyez-la moi et je la transforme pour avoir un style graphique similaire au reste Attributs Niveau 1 Combat 55 points à mettre au niveau 1 (min 7, max 14) +1 points par niveau sauf les niveaux 1, 5, 10, 15 et 20 Force Dextérité Mental Perception Charisme Magie Maîtrise : Crystaux : Air Eau Roche Feu Foudre Lumière Ténèbres - - - - - 0 - Compétences Force-2 Dextérité-2 Mental-2 Perception-2 Charisme-2 Equipement Armes de mêlées - New | Armes à distances - New Court 1 Main 2 Mains Corde Feu 0 Arme Dégâts Enchantements Poids (kg) Propriétés Armures - New Armure AC DR Enchantement Poids (kg) Dégâts Propriétés Jeu/Règles 2.0 WIP/Apprentissages/Apprentissages - New Lire / Écrire Alchimie Bijoutier Inventaire Poids maximum : Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) Armes Armures Notes Elfe de Kothula, enfant du Dieu Dormant. Mémoire perdue depuis un accident om on a dû lui recoudre la jambe avec un bijoux magique (~collier). Obsession sur les bijoux pour comprendre comment on l'a soignée et comment elle peut aider d'autres personnes ayant le même mal. Alas Veritas - Alan Sivestri Maison, Guildes et Organisations Arvens Runild Scienctes Templis Relations Nom Relation",
       "plugins": [],
       "assets": [],
       "css": [],
       "deps": {
         "links": [
-          "Jeu/Règles 2.0/Compétences/Force.md",
-          "Jeu/Règles 2.0/Compétences/Dextérité.md",
-          "Jeu/Règles 2.0/Compétences/Mental.md",
-          "Jeu/Règles 2.0/Compétences/Perception.md",
-          "Jeu/Règles 2.0/Compétences/Charisme.md"
+          "Jeu/Règles 2.0/Compétences/Force-2.md",
+          "Jeu/Règles 2.0/Compétences/Dextérité-2.md",
+          "Jeu/Règles 2.0/Compétences/Mental-2.md",
+          "Jeu/Règles 2.0/Compétences/Perception-2.md",
+          "Jeu/Règles 2.0/Compétences/Charisme-2.md"
         ],
         "embeds": [],
         "unresolved": [
@@ -338,27 +338,27 @@
         ],
         "anchors": []
       },
-      "depsKey": "L Jeu/Règles 2.0/Compétences/Charisme.md 1 e\nL Jeu/Règles 2.0/Compétences/Dextérité.md 1 e\nL Jeu/Règles 2.0/Compétences/Force.md 1 e\nL Jeu/Règles 2.0/Compétences/Mental.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception.md 1 e\nU Armes de mêlées - New \nU Armes à distances - New \nU Armures - New \nU Jeu/Règles 2.0 WIP/Apprentissages/Apprentissages - New "
+      "depsKey": "L Jeu/Règles 2.0/Compétences/Charisme-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Dextérité-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Force-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Mental-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception-2.md 1 e\nU Armes de mêlées - New \nU Armes à distances - New \nU Armures - New \nU Jeu/Règles 2.0 WIP/Apprentissages/Apprentissages - New "
     },
     "Jeu/Campagne 2/Joueurs/Ronronov.md": {
       "links": [
-        "/Jeu/Regles 2.0/Competences/Force",
-        "/Jeu/Regles 2.0/Competences/Dexterite",
-        "/Jeu/Regles 2.0/Competences/Mental",
-        "/Jeu/Regles 2.0/Competences/Perception",
-        "/Jeu/Regles 2.0/Competences/Charisme"
+        "/Jeu/Regles 2.0/Competences/Force-2",
+        "/Jeu/Regles 2.0/Competences/Dexterite-2",
+        "/Jeu/Regles 2.0/Competences/Mental-2",
+        "/Jeu/Regles 2.0/Competences/Perception-2",
+        "/Jeu/Regles 2.0/Competences/Charisme-2"
       ],
-      "text": "Si vous voulez une image, envoyez-la moi et je la transforme pour avoir un style graphique similaire au reste Attributs Niveau 1 Combat 55 points à mettre au niveau 1 (min 7, max 14) +1 points par niveau sauf les niveaux 1, 5, 10, 15 et 20 Force Dextérité Mental Perception Charisme Magie Maîtrise : Crystaux : Air Eau Roche Feu Foudre Lumière Ténèbres Compétences Force Dextérité Mental Perception Charisme Equipement Armes de mêlées - New | Armes à distances - New Court 1 Main 2 Mains Corde Feu Arme Dégâts Enchantements Poids (kg) Propriétés Armures - New Armure AC DR Enchantement Poids (kg) Dégâts Propriétés Jeu/Règles 2.0 WIP/Apprentissages/Apprentissages - New Inventaire Poids maximum : Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) Armes Armures Notes Calico (Meowscular Chef MHW) de Kothula Ancien prêtre, il a été réquisitionné par l'armée pour soigner les arrières troupes, avant de devenir cuisinier Il connait déjà Diego qui est un habitué de son restaurant",
+      "text": "Si vous voulez une image, envoyez-la moi et je la transforme pour avoir un style graphique similaire au reste Attributs Niveau 1 Combat 55 points à mettre au niveau 1 (min 7, max 14) +1 points par niveau sauf les niveaux 1, 5, 10, 15 et 20 Force Dextérité Mental Perception Charisme Magie Maîtrise : Crystaux : Air Eau Roche Feu Foudre Lumière Ténèbres Compétences Force-2 Dextérité-2 Mental-2 Perception-2 Charisme-2 Equipement Armes de mêlées - New | Armes à distances - New Court 1 Main 2 Mains Corde Feu Arme Dégâts Enchantements Poids (kg) Propriétés Armures - New Armure AC DR Enchantement Poids (kg) Dégâts Propriétés Jeu/Règles 2.0 WIP/Apprentissages/Apprentissages - New Inventaire Poids maximum : Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) Armes Armures Notes Calico (Meowscular Chef MHW) de Kothula Ancien prêtre, il a été réquisitionné par l'armée pour soigner les arrières troupes, avant de devenir cuisinier Il connait déjà Diego qui est un habitué de son restaurant",
       "plugins": [],
       "assets": [],
       "css": [],
       "deps": {
         "links": [
-          "Jeu/Règles 2.0/Compétences/Force.md",
-          "Jeu/Règles 2.0/Compétences/Dextérité.md",
-          "Jeu/Règles 2.0/Compétences/Mental.md",
-          "Jeu/Règles 2.0/Compétences/Perception.md",
-          "Jeu/Règles 2.0/Compétences/Charisme.md"
+          "Jeu/Règles 2.0/Compétences/Force-2.md",
+          "Jeu/Règles 2.0/Compétences/Dextérité-2.md",
+          "Jeu/Règles 2.0/Compétences/Mental-2.md",
+          "Jeu/Règles 2.0/Compétences/Perception-2.md",
+          "Jeu/Règles 2.0/Compétences/Charisme-2.md"
         ],
         "embeds": [],
         "unresolved": [
@@ -369,7 +369,7 @@
         ],
         "anchors": []
       },
-      "depsKey": "L Jeu/Règles 2.0/Compétences/Charisme.md 1 e\nL Jeu/Règles 2.0/Compétences/Dextérité.md 1 e\nL Jeu/Règles 2.0/Compétences/Force.md 1 e\nL Jeu/Règles 2.0/Compétences/Mental.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception.md 1 e\nU Armes de mêlées - New \nU Armes à distances - New \nU Armures - New \nU Jeu/Règles 2.0 WIP/Apprentissages/Apprentissages - New "
+      "depsKey": "L Jeu/Règles 2.0/Compétences/Charisme-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Dextérité-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Force-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Mental-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception-2.md 1 e\nU Armes de mêlées - New \nU Armes à distances - New \nU Armures - New \nU Jeu/Règles 2.0 WIP/Apprentissages/Apprentissages - New "
     },
     "Bestiaire/Planaires/Dieux/Dieux.md": {
       "links": [],
@@ -406,23 +406,23 @@
     },
     "Jeu/Campagne 2/Joueurs/Strauss.md": {
       "links": [
-        "/Jeu/Regles 2.0/Competences/Force",
-        "/Jeu/Regles 2.0/Competences/Dexterite",
-        "/Jeu/Regles 2.0/Competences/Mental",
-        "/Jeu/Regles 2.0/Competences/Perception",
-        "/Jeu/Regles 2.0/Competences/Charisme"
+        "/Jeu/Regles 2.0/Competences/Force-2",
+        "/Jeu/Regles 2.0/Competences/Dexterite-2",
+        "/Jeu/Regles 2.0/Competences/Mental-2",
+        "/Jeu/Regles 2.0/Competences/Perception-2",
+        "/Jeu/Regles 2.0/Competences/Charisme-2"
       ],
-      "text": "Si vous voulez une image, envoyez-la moi et je la transforme pour avoir un style graphique similaire au reste Attributs Niveau 1 Combat 55 points à mettre au niveau 1 (min 7, max 14) +1 points par niveau sauf les niveaux 1, 5, 10, 15 et 20 Force Dextérité Mental Perception Charisme Magie Maîtrise : Crystaux : Air Eau Roche Feu Foudre Lumière Ténèbres Compétences Force Dextérité Mental Perception Charisme Equipement Armes de mêlées - New | Armes à distances - New Court 1 Main 2 Mains Corde Feu Arme Dégâts Enchantements Poids (kg) Propriétés Armures - New Armure AC DR Enchantement Poids (kg) Dégâts Propriétés Jeu/Règles 2.0 WIP/Apprentissages/Apprentissages - New Inventaire Poids maximum : Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) Armes Armures Notes Humain d'Ovliin Issu d'une fratrie de 4 enfants, l'aînée est une femme, ensuite un grand-frère, Strauss et puis une petite sœur (le premier homme est l'héritier légitime) Fort intraverti avec les inconnus, devient très à l'aise avec ses amis Ma famille c'est les Silvermane, les crinières d'argent. Le symbole de la famille qui est sur mon armure est un pégase en argent. J'ai été envoyé à Kothula parce que mon père en avait marre de ma timidité et que je devais embrasser mon statut plus fièrement parce que, même si je ne suis pas héritier, il attend de moi que je devienne une figure importante dans le monde, ce qui pèse sur mes épaules. Il va toujours se forcer pour les autres, il prend peu de décisions car on ne lui a jamais appris à avoir l'esprit d'un chef par peur qu'il se retourne contre son frère pour devenir l'héritier",
+      "text": "Si vous voulez une image, envoyez-la moi et je la transforme pour avoir un style graphique similaire au reste Attributs Niveau 1 Combat 55 points à mettre au niveau 1 (min 7, max 14) +1 points par niveau sauf les niveaux 1, 5, 10, 15 et 20 Force Dextérité Mental Perception Charisme Magie Maîtrise : Crystaux : Air Eau Roche Feu Foudre Lumière Ténèbres Compétences Force-2 Dextérité-2 Mental-2 Perception-2 Charisme-2 Equipement Armes de mêlées - New | Armes à distances - New Court 1 Main 2 Mains Corde Feu Arme Dégâts Enchantements Poids (kg) Propriétés Armures - New Armure AC DR Enchantement Poids (kg) Dégâts Propriétés Jeu/Règles 2.0 WIP/Apprentissages/Apprentissages - New Inventaire Poids maximum : Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) Armes Armures Notes Humain d'Ovliin Issu d'une fratrie de 4 enfants, l'aînée est une femme, ensuite un grand-frère, Strauss et puis une petite sœur (le premier homme est l'héritier légitime) Fort intraverti avec les inconnus, devient très à l'aise avec ses amis Ma famille c'est les Silvermane, les crinières d'argent. Le symbole de la famille qui est sur mon armure est un pégase en argent. J'ai été envoyé à Kothula parce que mon père en avait marre de ma timidité et que je devais embrasser mon statut plus fièrement parce que, même si je ne suis pas héritier, il attend de moi que je devienne une figure importante dans le monde, ce qui pèse sur mes épaules. Il va toujours se forcer pour les autres, il prend peu de décisions car on ne lui a jamais appris à avoir l'esprit d'un chef par peur qu'il se retourne contre son frère pour devenir l'héritier",
       "plugins": [],
       "assets": [],
       "css": [],
       "deps": {
         "links": [
-          "Jeu/Règles 2.0/Compétences/Force.md",
-          "Jeu/Règles 2.0/Compétences/Dextérité.md",
-          "Jeu/Règles 2.0/Compétences/Mental.md",
-          "Jeu/Règles 2.0/Compétences/Perception.md",
-          "Jeu/Règles 2.0/Compétences/Charisme.md"
+          "Jeu/Règles 2.0/Compétences/Force-2.md",
+          "Jeu/Règles 2.0/Compétences/Dextérité-2.md",
+          "Jeu/Règles 2.0/Compétences/Mental-2.md",
+          "Jeu/Règles 2.0/Compétences/Perception-2.md",
+          "Jeu/Règles 2.0/Compétences/Charisme-2.md"
         ],
         "embeds": [],
         "unresolved": [
@@ -433,27 +433,27 @@
         ],
         "anchors": []
       },
-      "depsKey": "L Jeu/Règles 2.0/Compétences/Charisme.md 1 e\nL Jeu/Règles 2.0/Compétences/Dextérité.md 1 e\nL Jeu/Règles 2.0/Compétences/Force.md 1 e\nL Jeu/Règles 2.0/Compétences/Mental.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception.md 1 e\nU Armes de mêlées - New \nU Armes à distances - New \nU Armures - New \nU Jeu/Règles 2.0 WIP/Apprentissages/Apprentissages - New "
+      "depsKey": "L Jeu/Règles 2.0/Compétences/Charisme-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Dextérité-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Force-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Mental-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception-2.md 1 e\nU Armes de mêlées - New \nU Armes à distances - New \nU Armures - New \nU Jeu/Règles 2.0 WIP/Apprentissages/Apprentissages - New "
     },
     "Jeu/Campagne 2/Joueurs/Urzok.md": {
       "links": [
-        "/Jeu/Regles 2.0/Competences/Force",
-        "/Jeu/Regles 2.0/Competences/Dexterite",
-        "/Jeu/Regles 2.0/Competences/Mental",
-        "/Jeu/Regles 2.0/Competences/Perception",
-        "/Jeu/Regles 2.0/Competences/Charisme"
+        "/Jeu/Regles 2.0/Competences/Force-2",
+        "/Jeu/Regles 2.0/Competences/Dexterite-2",
+        "/Jeu/Regles 2.0/Competences/Mental-2",
+        "/Jeu/Regles 2.0/Competences/Perception-2",
+        "/Jeu/Regles 2.0/Competences/Charisme-2"
       ],
-      "text": "Si vous voulez une image, envoyez-la moi et je la transforme pour avoir un style graphique similaire au reste Attributs Niveau 1 Combat 55 points à mettre au niveau 1 (min 7, max 14) +1 points par niveau sauf les niveaux 1, 5, 10, 15 et 20 Force Dextérité Mental Perception Charisme Magie Maîtrise : Crystaux : Air Eau Roche Feu Foudre Lumière Ténèbres Compétences Force Dextérité Mental Perception Charisme Equipement Armes de mêlées - New | Armes à distances - New Court 1 Main 2 Mains Corde Feu Arme Dégâts Enchantements Poids (kg) Propriétés Armures - New Armure AC DR Enchantement Poids (kg) Dégâts Propriétés Jeu/Règles 2.0 WIP/Apprentissages/Apprentissages - New Inventaire Poids maximum : Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) Armes Armures Notes Orc (ascendant loup-mousse) de Kothula Est parti dans une forêt pour faire des recherches sur les ingrédients alchimiques qui recouvraient son parent animal Il était au croisement de plusieurs villages qu'il aidait en leur vendant des remèdes La forêt a fini par prendre feu, et il est parti pour d'autres aventures ? Étape 0 : Inspiration Quel personnage existant de n'importe quel média t'inspire Quel musique d'ambiance (sans/ peu de paroles) représente ton personnage Quel est LE trait de caractère qui peut représenter à lui seul ton personnage (un extrême peut faciliter le RP) Ex : une voix, un accent, une émotion, ... Étape 1 : Identité D'où viens-tu (Kothula, Ovliin, Nirina, Suraja) Si c'est ailleurs que Kothula, pourquoi as-tu voyagé jusque là (fuite, voyage, immigration, aventures, ..) Quel âge as-tu As-tu fait des études ou as-tu directement travaillé (voir les métiers) Quel est ton statut social (économies & réputation locale) Quel sont tes objectifs actuels (court et long terme) Quelle est ta plus grande fierté Quelle est ta plus grande honte Que refuses-tu de faire Quelle sont tes phobies Quel est ton plus grand mensonge Étape 2 : Relations As tu des proches (parents, partenaire, enfants, amis, ..) Leur statut (vivant, quel continent/ville, actif dans la société, métier, ..) Sous quelle occasion pourrait-on les croiser Est-ce qu'ils te manquent et inversement À qui dois-tu une dette Quel personnage que tu as rencontré/ entendu parler t'a marqué et pour quelle raison As-tu fait des promesses, possèdes-tu des objets qui sont précieux pour quelqu'un d'autre Étape 3 : Monde Quel lieu de ton enfance existe encore Quel lieu a disparu/ été grandement modifié Par quoi, pour quelle raison Dans quel groupe/ organisation as-tu travaillé/ étudié A-t'il eu des conflits avec un autre groupe A quel événement incroyable du monde as-tu assisté (procession d'un Doigt, bénédiction d'un dieu, destruction/ édification d'un bâtiment historique, ..) Comment cela t'a-t-il impacté Étape 4 : Intrigues Quel secret connais-tu ? Qui voudrait t'empêcher de le révéler Que risques-tu si la vérité éclate Quelle rumeur as-tu entendu",
+      "text": "Si vous voulez une image, envoyez-la moi et je la transforme pour avoir un style graphique similaire au reste Attributs Niveau 1 Combat 55 points à mettre au niveau 1 (min 7, max 14) +1 points par niveau sauf les niveaux 1, 5, 10, 15 et 20 Force Dextérité Mental Perception Charisme Magie Maîtrise : Crystaux : Air Eau Roche Feu Foudre Lumière Ténèbres Compétences Force-2 Dextérité-2 Mental-2 Perception-2 Charisme-2 Equipement Armes de mêlées - New | Armes à distances - New Court 1 Main 2 Mains Corde Feu Arme Dégâts Enchantements Poids (kg) Propriétés Armures - New Armure AC DR Enchantement Poids (kg) Dégâts Propriétés Jeu/Règles 2.0 WIP/Apprentissages/Apprentissages - New Inventaire Poids maximum : Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) Armes Armures Notes Orc (ascendant loup-mousse) de Kothula Est parti dans une forêt pour faire des recherches sur les ingrédients alchimiques qui recouvraient son parent animal Il était au croisement de plusieurs villages qu'il aidait en leur vendant des remèdes La forêt a fini par prendre feu, et il est parti pour d'autres aventures ? Étape 0 : Inspiration Quel personnage existant de n'importe quel média t'inspire Quel musique d'ambiance (sans/ peu de paroles) représente ton personnage Quel est LE trait de caractère qui peut représenter à lui seul ton personnage (un extrême peut faciliter le RP) Ex : une voix, un accent, une émotion, ... Étape 1 : Identité D'où viens-tu (Kothula, Ovliin, Nirina, Suraja) Si c'est ailleurs que Kothula, pourquoi as-tu voyagé jusque là (fuite, voyage, immigration, aventures, ..) Quel âge as-tu As-tu fait des études ou as-tu directement travaillé (voir les métiers) Quel est ton statut social (économies & réputation locale) Quel sont tes objectifs actuels (court et long terme) Quelle est ta plus grande fierté Quelle est ta plus grande honte Que refuses-tu de faire Quelle sont tes phobies Quel est ton plus grand mensonge Étape 2 : Relations As tu des proches (parents, partenaire, enfants, amis, ..) Leur statut (vivant, quel continent/ville, actif dans la société, métier, ..) Sous quelle occasion pourrait-on les croiser Est-ce qu'ils te manquent et inversement À qui dois-tu une dette Quel personnage que tu as rencontré/ entendu parler t'a marqué et pour quelle raison As-tu fait des promesses, possèdes-tu des objets qui sont précieux pour quelqu'un d'autre Étape 3 : Monde Quel lieu de ton enfance existe encore Quel lieu a disparu/ été grandement modifié Par quoi, pour quelle raison Dans quel groupe/ organisation as-tu travaillé/ étudié A-t'il eu des conflits avec un autre groupe A quel événement incroyable du monde as-tu assisté (procession d'un Doigt, bénédiction d'un dieu, destruction/ édification d'un bâtiment historique, ..) Comment cela t'a-t-il impacté Étape 4 : Intrigues Quel secret connais-tu ? Qui voudrait t'empêcher de le révéler Que risques-tu si la vérité éclate Quelle rumeur as-tu entendu",
       "plugins": [],
       "assets": [],
       "css": [],
       "deps": {
         "links": [
-          "Jeu/Règles 2.0/Compétences/Force.md",
-          "Jeu/Règles 2.0/Compétences/Dextérité.md",
-          "Jeu/Règles 2.0/Compétences/Mental.md",
-          "Jeu/Règles 2.0/Compétences/Perception.md",
-          "Jeu/Règles 2.0/Compétences/Charisme.md"
+          "Jeu/Règles 2.0/Compétences/Force-2.md",
+          "Jeu/Règles 2.0/Compétences/Dextérité-2.md",
+          "Jeu/Règles 2.0/Compétences/Mental-2.md",
+          "Jeu/Règles 2.0/Compétences/Perception-2.md",
+          "Jeu/Règles 2.0/Compétences/Charisme-2.md"
         ],
         "embeds": [],
         "unresolved": [
@@ -464,7 +464,7 @@
         ],
         "anchors": []
       },
-      "depsKey": "L Jeu/Règles 2.0/Compétences/Charisme.md 1 e\nL Jeu/Règles 2.0/Compétences/Dextérité.md 1 e\nL Jeu/Règles 2.0/Compétences/Force.md 1 e\nL Jeu/Règles 2.0/Compétences/Mental.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception.md 1 e\nU Armes de mêlées - New \nU Armes à distances - New \nU Armures - New \nU Jeu/Règles 2.0 WIP/Apprentissages/Apprentissages - New "
+      "depsKey": "L Jeu/Règles 2.0/Compétences/Charisme-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Dextérité-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Force-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Mental-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception-2.md 1 e\nU Armes de mêlées - New \nU Armes à distances - New \nU Armures - New \nU Jeu/Règles 2.0 WIP/Apprentissages/Apprentissages - New "
     },
     "Jeu/Campagne 2/Scenes/00a. 13-06-26.md": {
       "links": [],
@@ -1680,15 +1680,15 @@
         "unresolved": [],
         "anchors": []
       },
-      "depsKey": "E Jeu/Sessions du Masque/Scenes/01. Orphelinat d'Hazdaim.md 1796239008593 e\nE Jeu/Sessions du Masque/Scenes/02. Campement de Nyx et Salomé.md 1796239172941 e\nE Jeu/Sessions du Masque/Scenes/03. Village du chef.md 1796235967697 e\nE Jeu/Sessions du Masque/Scenes/04. Ville du Dragon.md 1794215630653 e\nE Jeu/Sessions du Masque/Scenes/05. Troupes d'Havel.md 1794497288121 e\nE Jeu/Sessions du Masque/Scenes/06. Antre de Bayle.md 1796234191021 e\nE Jeu/Sessions du Masque/Scenes/07. Retour de Zaledra.md 1796338927339 e\nE Jeu/Sessions du Masque/Scenes/Images/1-Orphelinat-d'Hazdaim.jpg 1784704767739 -\nE Jeu/Sessions du Masque/Scenes/Images/2-Campement-de-Nyx-et-Salome.jpg 1784704737742 -\nE Jeu/Sessions du Masque/Scenes/Images/3-Atilal.png 1786090517783 -\nE Jeu/Sessions du Masque/Scenes/Images/3-Box.png 1786003527098 -\nE Jeu/Sessions du Masque/Scenes/Images/3-Dragon.png 1786002969113 -\nE Jeu/Sessions du Masque/Scenes/Images/3-Mask.png 1786003173681 -\nE Jeu/Sessions du Masque/Scenes/Images/3-Mecha.png 1786001555267 -\nE Jeu/Sessions du Masque/Scenes/Images/3-Village-du-chef.jpg 1784704783726 -\nE Jeu/Sessions du Masque/Scenes/Images/4-Ville-du-Dragon.jpg 1790929746331 -"
+      "depsKey": "E Jeu/Sessions du Masque/Scenes/01. Orphelinat d'Hazdaim.md 1796239008593 e\nE Jeu/Sessions du Masque/Scenes/02. Campement de Nyx et Salomé.md 1796239172941 e\nE Jeu/Sessions du Masque/Scenes/03. Village du chef.md 1796235967697 e\nE Jeu/Sessions du Masque/Scenes/04. Ville du Dragon.md 1794215630653 e\nE Jeu/Sessions du Masque/Scenes/05. Troupes d'Havel.md 1794497288121 e\nE Jeu/Sessions du Masque/Scenes/06. Antre de Bayle.md 1796234191021 e\nE Jeu/Sessions du Masque/Scenes/07. Retour de Zaledra.md 1796404609236 e\nE Jeu/Sessions du Masque/Scenes/Images/1-Orphelinat-d'Hazdaim.jpg 1784704767739 -\nE Jeu/Sessions du Masque/Scenes/Images/2-Campement-de-Nyx-et-Salome.jpg 1784704737742 -\nE Jeu/Sessions du Masque/Scenes/Images/3-Atilal.png 1786090517783 -\nE Jeu/Sessions du Masque/Scenes/Images/3-Box.png 1786003527098 -\nE Jeu/Sessions du Masque/Scenes/Images/3-Dragon.png 1786002969113 -\nE Jeu/Sessions du Masque/Scenes/Images/3-Mask.png 1786003173681 -\nE Jeu/Sessions du Masque/Scenes/Images/3-Mecha.png 1786001555267 -\nE Jeu/Sessions du Masque/Scenes/Images/3-Village-du-chef.jpg 1784704783726 -\nE Jeu/Sessions du Masque/Scenes/Images/4-Ville-du-Dragon.jpg 1790929746331 -"
     },
     "Jeu/Sessions du Masque/Joueurs/Arek.md": {
       "links": [
-        "/Jeu/Regles 2.0/Competences/Force",
-        "/Jeu/Regles 2.0/Competences/Dexterite",
-        "/Jeu/Regles 2.0/Competences/Mental",
-        "/Jeu/Regles 2.0/Competences/Perception",
-        "/Jeu/Regles 2.0/Competences/Charisme",
+        "/Jeu/Regles/Competences/Attributs/Force",
+        "/Jeu/Regles/Competences/Attributs/Dexterite",
+        "/Jeu/Regles/Competences/Attributs/Mental",
+        "/Jeu/Regles/Competences/Attributs/Perception",
+        "/Jeu/Regles/Competences/Attributs/Charisme",
         "/Jeu/Regles/Combat/Armes",
         "/Jeu/Regles/Statuts/Proprietes",
         "/Jeu/Regles/Combat/Armures",
@@ -1697,7 +1697,7 @@
         "/Jeu/Sessions du Masque/Joueurs/Hazdaim",
         "/Jeu/Sessions du Masque/Joueurs/Leoric"
       ],
-      "text": "Arek Humain, Medium Level 16 Vie 50 Armure - Crystal 9 Points à attribuer 2 Force 20 +5 Dextérité 10 +0 Mental 20 +5 Perception 10 +0 Charisme 8 -1 Maîtrise 1 Air 0 (-) Eau 0 (-) Roche 10 (1d8) Feu 1 (1d4) Foudre 0 (-) Lumière 9+5 (1d8+5) Ténèbres 0 (-) Compétences Force Dextérité Mental Perception Charisme Athlétisme - Mule (+100 kg) - Momentum (=130+100+inv x0.5 = 115 dmg) Arcaniste Meneur Barbare - Bagarre (2d12 + 40) Intelligence - Redirection Monk Sagesse - Assidu - Insensible Paladin - Impénétrable - Muraille (+10 dmg par coup reçu) Volonté - Résistance - Imperturbable Cafard + Plus Ultra + Equipement Armes Hache 1 Hache (lourd) 1d8 +8 + 42 DMG VS Démons Tranchant (Croitiste) Hache 2 Hache (lourd) 1d8 +8 + 34 DMG VS Démons Tranchant (Croitiste) Epée Sanglante Epée (lourd) 1d8 +8 + 29 DMG VS Anges Tranchant (Croitiste) Griffe de Dragon Masse (colossal) 1d4 +8 + 34 DMG Contondant Armures Armure Os Dragon Intermédiaire 3 AC + 40 DR Invulnérable Feu Résistance Contondant, Foudre, Air Désavantage Dextérité(Discrétion) & Magie en combat Cape Résistance Ténèbres, Eau, Terre Fusion 1 crystal gratuit par action Bouclier Dragon Pavois -4 AC + 40 DR Résistance Feu, Foudre Charge (1d4/case + Force) DMG Lent Empêche d'autres actions si utilisé Inventaire Poids personnage : 120kg Poids maximum : 90+100 = 190kg Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) 3 Armes 21 4 Armures 80 Connaissances Dara Haelrak Hazdaim Léoric Dieu Dormant Billy Perseus Bryumnes Einar Chlorys Zaledra Banque Armure Lourde 5 AC + 49 DR Impossible Dextérité(Discrétion) & Magie en combat Armure Gammoth Lourde 3 AC + 40 DR Invulnérabilité Glace Désavantage Dextérité(Discrétion) & Magie en combat Cape 2 Résistance Feu, Foudre Fusion 1 crystal gratuit par action Bouclier Estoc -3 AC + 34 DR Résistance Foudre Charge (1d4/case + Force) DMG",
+      "text": "Arek Humain, Medium Level 16 Vie 50 Armure - Crystal 9 Points à attribuer 0 Force 20 +5 Dextérité 10 +0 Mental 20 +5 Perception 10 +0 Charisme 10 +0 Maîtrise 1 Air 0 (-) Eau 0 (-) Roche 13 (1d10) Feu 5 (1d6) Foudre 0 (-) Lumière 13+5 (1d10+5) Ténèbres 0 (-) Équipement — mains 0/2 Lame Revers Os Dragon (3d8 +8) Lame Revers Os Dragon 2 (3d8 +8) Arbalète Sharah (3d8 +2) +8 DMG Armure 12 +9 DR Cape Laine Lame Revers (3d8 +2) +11 DMG Lame Revers 2 (3d8 +2) +12 DMG Cape fourrure Arvens Platine 2 Runild 0 Scienctes 0 Templis 2 Lire / Écrire 1 Potionniste 4 Enchanteur (Os - Ovliin) 1 Compétences Force Dextérité Mental Perception Charisme Athlétisme - Mule (+100 kg) - Momentum (=130+100+inv x0.5 = 115 dmg) Arcaniste Meneur Barbare - Bagarre (2d12 + 40) Intelligence - Redirection Monk Sagesse - Assidu - Insensible Paladin - Impénétrable - Muraille (+10 dmg par coup reçu) Volonté - Résistance - Imperturbable Cafard + Plus Ultra + Equipement Armes Hache 1 Hache (lourd) 1d8 +8 + 42 DMG VS Démons Tranchant (Croitiste) Matériau Orichalque (36 DMG) Gemme Crystal II Dégâts -4 Mod 8 Effets Croitiste Lourd +Force(Monk) DMG Nirina +10 DMG Hache qui pique (requiert Force > 15) Hache 2 Hache (lourd) 1d8 +8 + 34 DMG VS Démons Tranchant (Croitiste) Matériau Orichalque (36 DMG) Gemme Crystal II Dégâts -4 Mod 8 Effets Croitiste Lourd +Force(Monk) DMG Nirina +2 DMG Hache qui pique (requiert Force > 15) Epée Sanglante Epée (lourd) 1d8 +8 + 29 DMG VS Anges Tranchant (Croitiste) Matériau Palladium (30 DMG) Gemme Crystal II Dégâts -4 Mod 8 Effets Croitiste Lourd +Force(Monk) DMG Nirina +3 DMG Sang de dieu Lacération Epée dont du sang divin coule en permanence (requiert Force > 15) Griffe de Dragon Masse (colossal) 1d4 +8 + 34 DMG Contondant Matériau Os Légendaire (21 DMG) Gemme Equilibre Dégâts -8 Mod 8 Effets - Colossal +3 * (7+ Force(Monk)) DMG L'ancien propriétaire l'utilisait sûrement pour se gratter l'oreille, il reste encore du cérumen sur le bout (requiert Force > 17) Armures Armure Os Dragon Intermédiaire 11 AC + 40 DR Invulnérable Feu Résistance Contondant, Foudre, Air Désavantage Dextérité(Discrétion) & Magie en combat Matériau Os (légendaire) (8 AC, 40 DR) Gemme Simple Dégâts - Mod - Effets Air Modificateur +Dextérité AC Impénétrable +2 * Force(Paladin) DR Renforcement A chaque fois que vous perdez des HP, ils s'ajoutent à la DR jusqu'à la fin du combat Vous avez l'impression que les os de Bayle vont se refermer sur vous à tout instant pour vous tuer. Cape Résistance Ténèbres, Eau, Terre Fusion 1 crystal gratuit par action Matériau Fourrure Ca tient bien chaud Bouclier Dragon Pavois -4 AC + 40 DR Résistance Feu, Foudre Charge (1d4/case + Force) DMG Lent Empêche d'autres actions si utilisé Matériau (100%) Os (légendaire) (-4 AC, 40 DR) Quelque part dans le monde, une maison a perdu sa porte blindée pour créer ce bouclier Inventaire Poids personnage : 120kg Poids maximum : 90+100 = 190kg Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) 3 Armes 21 4 Armures 80 Connaissances Dara Haelrak Hazdaim Léoric Dieu Dormant Billy Perseus Bryumnes Einar Chlorys Zaledra Banque Armure Lourde 5 AC + 49 DR Impossible Dextérité(Discrétion) & Magie en combat Matériau Orichalque (5 AC, 40 DR) Nirina +9 DR Impénétrable +2 * Force(Paladin) DR Armure en métal rembourrée du corps d'un ancien camarade Armure Gammoth Lourde 11 AC + 40 DR Invulnérabilité Glace Désavantage Dextérité(Discrétion) & Magie en combat Matériau Os (rare) (8 AC, 40 DR) Modificateur +Dextérité AC Impénétrable +2 * Force(Paladin) DR Votre trompe est presque aussi grande que l'originale Cape 2 Résistance Feu, Foudre Fusion 1 crystal gratuit par action Matériau Fourrure Ca tient bien chaud Bouclier Estoc -3 AC + 34 DR Résistance Foudre Charge (1d4/case + Force) DMG Matériau (75%) Orichalque (-3 AC, 30 DR) Nirina +4 DR Bouclier qui pique",
       "plugins": [
         "obsidian-5e-statblocks"
       ],
@@ -1709,11 +1709,11 @@
       ],
       "deps": {
         "links": [
-          "Jeu/Règles 2.0/Compétences/Force.md",
-          "Jeu/Règles 2.0/Compétences/Dextérité.md",
-          "Jeu/Règles 2.0/Compétences/Mental.md",
-          "Jeu/Règles 2.0/Compétences/Perception.md",
-          "Jeu/Règles 2.0/Compétences/Charisme.md",
+          "Jeu/Règles/Compétences/Attributs/Force.md",
+          "Jeu/Règles/Compétences/Attributs/Dextérité.md",
+          "Jeu/Règles/Compétences/Attributs/Mental.md",
+          "Jeu/Règles/Compétences/Attributs/Perception.md",
+          "Jeu/Règles/Compétences/Attributs/Charisme.md",
           "Jeu/Règles/Combat/Armes.md",
           "Jeu/Règles/Statuts/Propriétés.md",
           "Jeu/Règles/Combat/Armures.md",
@@ -1740,33 +1740,33 @@
           "Jeu/Règles/Statuts/Propriétés.md#Lent"
         ]
       },
-      "depsKey": "A Jeu/Règles/Statuts/Propriétés.md#Charge charge\nA Jeu/Règles/Statuts/Propriétés.md#Lacération laceration\nA Jeu/Règles/Statuts/Propriétés.md#Lent lent\nE Jeu/Règles/Statuts/Propriétés.md 1793965782276 e\nL 0_Private/Billy.md 1 -\nL Jeu/Règles 2.0/Compétences/Charisme.md 1 e\nL Jeu/Règles 2.0/Compétences/Dextérité.md 1 e\nL Jeu/Règles 2.0/Compétences/Force.md 1 e\nL Jeu/Règles 2.0/Compétences/Mental.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception.md 1 e\nL Jeu/Règles/Combat/Armes.md 1 e\nL Jeu/Règles/Combat/Armures.md 1 e\nL Jeu/Règles/Statuts/Propriétés.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Dara.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Haelrak.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Hazdaim.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Léoric.md 1 e\nU Bryumnes \nU Chlorys \nU Einar \nU Perseus \nU Zaledra \nU aerethios/docs/Bestiaire/Planaires/Dieux/Dieux "
+      "depsKey": "A Jeu/Règles/Statuts/Propriétés.md#Charge charge\nA Jeu/Règles/Statuts/Propriétés.md#Lacération laceration\nA Jeu/Règles/Statuts/Propriétés.md#Lent lent\nE Jeu/Règles/Statuts/Propriétés.md 1793965782276 e\nL 0_Private/Billy.md 1 -\nL Jeu/Règles/Combat/Armes.md 1 e\nL Jeu/Règles/Combat/Armures.md 1 e\nL Jeu/Règles/Compétences/Attributs/Charisme.md 1 e\nL Jeu/Règles/Compétences/Attributs/Dextérité.md 1 e\nL Jeu/Règles/Compétences/Attributs/Force.md 1 e\nL Jeu/Règles/Compétences/Attributs/Mental.md 1 e\nL Jeu/Règles/Compétences/Attributs/Perception.md 1 e\nL Jeu/Règles/Statuts/Propriétés.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Dara.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Haelrak.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Hazdaim.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Léoric.md 1 e\nU Bryumnes \nU Chlorys \nU Einar \nU Perseus \nU Zaledra \nU aerethios/docs/Bestiaire/Planaires/Dieux/Dieux "
     },
     "Jeu/Sessions du Masque/Joueurs/Old/Cira.md": {
       "links": [
         "/Jeu/Regles 2.0/Maisons",
-        "/Jeu/Regles 2.0/Competences/Force",
-        "/Jeu/Regles 2.0/Competences/Dexterite",
-        "/Jeu/Regles 2.0/Competences/Mental",
-        "/Jeu/Regles 2.0/Competences/Perception",
-        "/Jeu/Regles 2.0/Competences/Charisme",
+        "/Jeu/Regles 2.0/Competences/Force-2",
+        "/Jeu/Regles 2.0/Competences/Dexterite-2",
+        "/Jeu/Regles 2.0/Competences/Mental-2",
+        "/Jeu/Regles 2.0/Competences/Perception-2",
+        "/Jeu/Regles 2.0/Competences/Charisme-2",
         "/Jeu/Regles/Combat/Armes",
         "/Jeu/Regles/Statuts/Proprietes",
         "/Jeu/Regles/Combat/Armures",
         "/Jeu/Regles/Statuts/Conditions"
       ],
-      "text": "Si vous voulez une image, envoyez-la moi et je la transforme pour avoir un style graphique similaire au reste Niveau : 8 Arvens Runild Scienctes Templis Or 1 Riche Attributs Combat 55 points à mettre au niveau 1 (min 7, max 14) +1 points par niveau sauf les niveaux 1, 5, 10, 15 et 20 Force Dextérité Mental Perception Charisme 8 15 10 12 16 -1 +2 0 +1 +3 Magie Maîtrise : 1 Crystaux : 10 Air Eau Roche Feu Foudre Lumière Ténèbres 6 4 - - - - - 1d6 1d4 - - - - - Compétences Force Dextérité Mental Perception Charisme Equipement Armes Court 1 Main 2 Mains Haste Distance 8 5 0 0 0 +4 +2 0 0 0 Arme Dégâts Poids (kg) Propriétés Dague Acier Court (léger) 3d12 + Dextérité(Ranger) +3 VS Mutants Feu = 8-42 0.5 Jetable Critique Dague Orichalque (Sombronce) Court (lourd) 1d12 +24 + Force(Monk) VS Naturels Glace = 23-34 1.5 Jetable Critique Armures Armure AC DR Enchantement Poids (kg) Dégâts Propriétés Armure Cuir 14 +3(Dex) = 17 12(rare) +0(Impé) = 12 - 12 - Résiste à Poison Inventaire Poids maximum : 38kg Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) Connaissances",
+      "text": "Si vous voulez une image, envoyez-la moi et je la transforme pour avoir un style graphique similaire au reste Niveau : 8 Arvens Runild Scienctes Templis Or 1 Riche Attributs Combat 55 points à mettre au niveau 1 (min 7, max 14) +1 points par niveau sauf les niveaux 1, 5, 10, 15 et 20 Force Dextérité Mental Perception Charisme 8 15 10 12 16 -1 +2 0 +1 +3 Magie Maîtrise : 1 Crystaux : 10 Air Eau Roche Feu Foudre Lumière Ténèbres 6 4 - - - - - 1d6 1d4 - - - - - Compétences Force-2 Dextérité-2 Mental-2 Perception-2 Charisme-2 Equipement Armes Court 1 Main 2 Mains Haste Distance 8 5 0 0 0 +4 +2 0 0 0 Arme Dégâts Poids (kg) Propriétés Dague Acier Court (léger) 3d12 + Dextérité(Ranger) +3 VS Mutants Feu = 8-42 0.5 Jetable Critique Dague Orichalque (Sombronce) Court (lourd) 1d12 +24 + Force(Monk) VS Naturels Glace = 23-34 1.5 Jetable Critique Armures Armure AC DR Enchantement Poids (kg) Dégâts Propriétés Armure Cuir 14 +3(Dex) = 17 12(rare) +0(Impé) = 12 - 12 - Résiste à Poison Inventaire Poids maximum : 38kg Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) Connaissances",
       "plugins": [],
       "assets": [],
       "css": [],
       "deps": {
         "links": [
           "Jeu/Règles 2.0/Maisons.md",
-          "Jeu/Règles 2.0/Compétences/Force.md",
-          "Jeu/Règles 2.0/Compétences/Dextérité.md",
-          "Jeu/Règles 2.0/Compétences/Mental.md",
-          "Jeu/Règles 2.0/Compétences/Perception.md",
-          "Jeu/Règles 2.0/Compétences/Charisme.md",
+          "Jeu/Règles 2.0/Compétences/Force-2.md",
+          "Jeu/Règles 2.0/Compétences/Dextérité-2.md",
+          "Jeu/Règles 2.0/Compétences/Mental-2.md",
+          "Jeu/Règles 2.0/Compétences/Perception-2.md",
+          "Jeu/Règles 2.0/Compétences/Charisme-2.md",
           "Jeu/Règles/Combat/Armes.md",
           "Jeu/Règles/Statuts/Propriétés.md",
           "Jeu/Règles/Combat/Armures.md",
@@ -1783,15 +1783,15 @@
           "Jeu/Règles/Statuts/Conditions.md#Poison"
         ]
       },
-      "depsKey": "A Jeu/Règles 2.0/Maisons.md#100 po \nA Jeu/Règles/Statuts/Conditions.md#Poison \nA Jeu/Règles/Statuts/Propriétés.md#Critique critique\nA Jeu/Règles/Statuts/Propriétés.md#Jetable jetable\nL Jeu/Règles 2.0/Compétences/Charisme.md 1 e\nL Jeu/Règles 2.0/Compétences/Dextérité.md 1 e\nL Jeu/Règles 2.0/Compétences/Force.md 1 e\nL Jeu/Règles 2.0/Compétences/Mental.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception.md 1 e\nL Jeu/Règles 2.0/Maisons.md 1 e\nL Jeu/Règles/Combat/Armes.md 1 e\nL Jeu/Règles/Combat/Armures.md 1 e\nL Jeu/Règles/Statuts/Conditions.md 1 e\nL Jeu/Règles/Statuts/Propriétés.md 1 e\nU aerethios/docs/Jeu/Règles/Compétences/Compétences de Maisons/Arvens "
+      "depsKey": "A Jeu/Règles 2.0/Maisons.md#100 po \nA Jeu/Règles/Statuts/Conditions.md#Poison \nA Jeu/Règles/Statuts/Propriétés.md#Critique critique\nA Jeu/Règles/Statuts/Propriétés.md#Jetable jetable\nL Jeu/Règles 2.0/Compétences/Charisme-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Dextérité-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Force-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Mental-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception-2.md 1 e\nL Jeu/Règles 2.0/Maisons.md 1 e\nL Jeu/Règles/Combat/Armes.md 1 e\nL Jeu/Règles/Combat/Armures.md 1 e\nL Jeu/Règles/Statuts/Conditions.md 1 e\nL Jeu/Règles/Statuts/Propriétés.md 1 e\nU aerethios/docs/Jeu/Règles/Compétences/Compétences de Maisons/Arvens "
     },
     "Jeu/Sessions du Masque/Joueurs/Old/Halfdan.md": {
       "links": [
-        "/Jeu/Regles/Competences/Attributs/Force",
-        "/Jeu/Regles/Competences/Attributs/Dexterite",
-        "/Jeu/Regles/Competences/Attributs/Mental",
-        "/Jeu/Regles/Competences/Attributs/Perception",
-        "/Jeu/Regles/Competences/Attributs/Charisme",
+        "/Jeu/Regles 2.0/Competences/Force-2",
+        "/Jeu/Regles 2.0/Competences/Dexterite-2",
+        "/Jeu/Regles 2.0/Competences/Mental-2",
+        "/Jeu/Regles 2.0/Competences/Perception-2",
+        "/Jeu/Regles 2.0/Competences/Charisme-2",
         "/Jeu/Regles/Combat/Armes",
         "/Jeu/Regles/Statuts/Proprietes",
         "/Jeu/Regles/Combat/Armures",
@@ -1804,17 +1804,17 @@
         "/Jeu/Sessions du Masque/Joueurs/Leoric",
         "/Jeu/Sessions du Masque/Joueurs/Old/Zveindel"
       ],
-      "text": "Si vous voulez une image, envoyez-la moi et je la transforme pour avoir un style graphique similaire au reste Niveau : 4 Arvens Runild Scienctes Templis Or 1 - - - Attributs Combat 55 points à mettre au niveau 1 (min 7, max 14) +1 points par niveau sauf les niveaux 1, 5, 10, 15 et 20 Force Dextérité Mental Perception Charisme 12 15 10 8 10 +1 +2 0 -1 0 Magie Maîtrise : 1 Crystaux : 9 Air Eau Roche Feu Foudre Lumière Ténèbres - - - - 7 3 - - - - - 1d6 1d4 - Compétences Force Dextérité Mental Perception Charisme Equipement Armes Court 1 Main 2 Mains Haste Distance 3 4 0 2 0 +1 +2 0 +1 0 Arme 1 Main 2 Mains Dégâts Poids (kg) Propriétés 4 Dagues 1d4 T 1d4 P - 3 Fer x 2 VS Bêtes = 3-6 1 x 4 Jetable Critique Dague 1d4 T 1d4 P - 6 Titane x 2 VS Magiques (Electrum) = 6-12 1 Jetable Critique Épée 1d6 P 1d4 T 2d4 P 1d6 T 3 Fer x 2 VS Bêtes = 3-6 2 - Hache 1d6 T 1d4 C 2d4 T 1d6 C 6 Titane x 2 VS Invocations = 6-12 2 - Lance - 2d6 P 3 Fer x 2 VS Bêtes = 3-6 4 Lent Armures Armure AC DR Enchantement Poids (kg) Dégâts Propriétés Cuir Bouilli 11 + 2(Dex) + 0(Impénétrable) = 13 6 (commun) - 3 - Résiste à Poison Cape en fourrure - - Foudre 2 1 - Les sorts croitistes à 1 crystal ne le consomme pas Bouclier 2 5 (Fer) - 4 1d6 C - Apprentissages Apprentissage Niveau Expérience Cartographe 1 Chasseur 2 Lire / Écrire 1 Inventaire Poids maximum : 50 Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) Connaissances Arek Dara Haelrak Hazdaim Léoric Zveindel Billy",
+      "text": "Si vous voulez une image, envoyez-la moi et je la transforme pour avoir un style graphique similaire au reste Niveau : 4 Arvens Runild Scienctes Templis Or 1 - - - Attributs Combat 55 points à mettre au niveau 1 (min 7, max 14) +1 points par niveau sauf les niveaux 1, 5, 10, 15 et 20 Force Dextérité Mental Perception Charisme 12 15 10 8 10 +1 +2 0 -1 0 Magie Maîtrise : 1 Crystaux : 9 Air Eau Roche Feu Foudre Lumière Ténèbres - - - - 7 3 - - - - - 1d6 1d4 - Compétences Force-2 Dextérité-2 Mental-2 Perception-2 Charisme-2 Equipement Armes Court 1 Main 2 Mains Haste Distance 3 4 0 2 0 +1 +2 0 +1 0 Arme 1 Main 2 Mains Dégâts Poids (kg) Propriétés 4 Dagues 1d4 T 1d4 P - 3 Fer x 2 VS Bêtes = 3-6 1 x 4 Jetable Critique Dague 1d4 T 1d4 P - 6 Titane x 2 VS Magiques (Electrum) = 6-12 1 Jetable Critique Épée 1d6 P 1d4 T 2d4 P 1d6 T 3 Fer x 2 VS Bêtes = 3-6 2 - Hache 1d6 T 1d4 C 2d4 T 1d6 C 6 Titane x 2 VS Invocations = 6-12 2 - Lance - 2d6 P 3 Fer x 2 VS Bêtes = 3-6 4 Lent Armures Armure AC DR Enchantement Poids (kg) Dégâts Propriétés Cuir Bouilli 11 + 2(Dex) + 0(Impénétrable) = 13 6 (commun) - 3 - Résiste à Poison Cape en fourrure - - Foudre 2 1 - Les sorts croitistes à 1 crystal ne le consomme pas Bouclier 2 5 (Fer) - 4 1d6 C - Apprentissages Apprentissage Niveau Expérience Cartographe 1 Chasseur 2 Lire / Écrire 1 Inventaire Poids maximum : 50 Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) Connaissances Arek Dara Haelrak Hazdaim Léoric Zveindel Billy",
       "plugins": [],
       "assets": [],
       "css": [],
       "deps": {
         "links": [
-          "Jeu/Règles/Compétences/Attributs/Force.md",
-          "Jeu/Règles/Compétences/Attributs/Dextérité.md",
-          "Jeu/Règles/Compétences/Attributs/Mental.md",
-          "Jeu/Règles/Compétences/Attributs/Perception.md",
-          "Jeu/Règles/Compétences/Attributs/Charisme.md",
+          "Jeu/Règles 2.0/Compétences/Force-2.md",
+          "Jeu/Règles 2.0/Compétences/Dextérité-2.md",
+          "Jeu/Règles 2.0/Compétences/Mental-2.md",
+          "Jeu/Règles 2.0/Compétences/Perception-2.md",
+          "Jeu/Règles 2.0/Compétences/Charisme-2.md",
           "Jeu/Règles/Combat/Armes.md",
           "Jeu/Règles/Statuts/Propriétés.md",
           "Jeu/Règles/Combat/Armures.md",
@@ -1839,25 +1839,24 @@
           "Jeu/Règles/Statuts/Conditions.md#Poison"
         ]
       },
-      "depsKey": "A Jeu/Règles/Statuts/Conditions.md#Poison \nA Jeu/Règles/Statuts/Propriétés.md#Critique critique\nA Jeu/Règles/Statuts/Propriétés.md#Jetable jetable\nA Jeu/Règles/Statuts/Propriétés.md#Lent lent\nL 0_Private/Billy.md 1 -\nL Jeu/Règles/Apprentissages/Apprentissages.md 1 e\nL Jeu/Règles/Combat/Armes.md 1 e\nL Jeu/Règles/Combat/Armures.md 1 e\nL Jeu/Règles/Compétences/Attributs/Charisme.md 1 e\nL Jeu/Règles/Compétences/Attributs/Dextérité.md 1 e\nL Jeu/Règles/Compétences/Attributs/Force.md 1 e\nL Jeu/Règles/Compétences/Attributs/Mental.md 1 e\nL Jeu/Règles/Compétences/Attributs/Perception.md 1 e\nL Jeu/Règles/Statuts/Conditions.md 1 e\nL Jeu/Règles/Statuts/Propriétés.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Arek.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Dara.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Haelrak.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Hazdaim.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Léoric.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Old/Zveindel.md 1 e\nU aerethios/docs/Jeu/Règles/Compétences/Compétences de Maisons/Arvens "
+      "depsKey": "A Jeu/Règles/Statuts/Conditions.md#Poison \nA Jeu/Règles/Statuts/Propriétés.md#Critique critique\nA Jeu/Règles/Statuts/Propriétés.md#Jetable jetable\nA Jeu/Règles/Statuts/Propriétés.md#Lent lent\nL 0_Private/Billy.md 1 -\nL Jeu/Règles 2.0/Compétences/Charisme-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Dextérité-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Force-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Mental-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception-2.md 1 e\nL Jeu/Règles/Apprentissages/Apprentissages.md 1 e\nL Jeu/Règles/Combat/Armes.md 1 e\nL Jeu/Règles/Combat/Armures.md 1 e\nL Jeu/Règles/Statuts/Conditions.md 1 e\nL Jeu/Règles/Statuts/Propriétés.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Arek.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Dara.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Haelrak.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Hazdaim.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Léoric.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Old/Zveindel.md 1 e\nU aerethios/docs/Jeu/Règles/Compétences/Compétences de Maisons/Arvens "
     },
     "Jeu/Sessions du Masque/Joueurs/Dara.md": {
       "links": [
-        "/Jeu/Regles 2.0/Competences/Force",
-        "/Jeu/Regles 2.0/Competences/Dexterite",
-        "/Jeu/Regles 2.0/Competences/Mental",
-        "/Jeu/Regles 2.0/Competences/Perception",
-        "/Jeu/Regles 2.0/Competences/Charisme",
+        "/Jeu/Regles/Competences/Attributs/Force",
+        "/Jeu/Regles/Competences/Attributs/Dexterite",
+        "/Jeu/Regles/Competences/Attributs/Mental",
+        "/Jeu/Regles/Competences/Attributs/Perception",
+        "/Jeu/Regles/Competences/Attributs/Charisme",
         "/Jeu/Regles/Combat/Armes",
         "/Jeu/Regles/Statuts/Proprietes",
         "/Jeu/Regles/Combat/Armures",
         "/Jeu/Sessions du Masque/Joueurs/Arek",
         "/Jeu/Sessions du Masque/Joueurs/Haelrak",
         "/Jeu/Sessions du Masque/Joueurs/Hazdaim",
-        "/Jeu/Sessions du Masque/Joueurs/Leoric",
-        "/Jeu/Regles/Statuts/Conditions"
+        "/Jeu/Sessions du Masque/Joueurs/Leoric"
       ],
-      "text": "Dara Humain, Medium Level 14 Vie 50 Armure - Crystal 9 Points à attribuer 1 Force 6 -2 Dextérité 20 +5 Mental 20 +5 Perception 14 +2 Charisme 7 -2 Maîtrise 1 Air 0 (-) Eau 0 (-) Roche 0 (-) Feu 9 (1d8) Foudre 0 (-) Lumière 0 (-) Ténèbres 20 (1d20) Compétences Force Dextérité Mental Perception Charisme Athlétisme Acrobatie - Matrix Arcaniste - Amplification - Résonance Chasseur Trompeur Assassin - Coup précis - Rapide Intelligence - Redirection Spiritisme - Exorciste - Pactisant Bretteur - Ambidextre Sagesse Voleur - Main légère Volonté - Résistance - Imperturbable Sixième sens + Plus Ultra + Equipement Armes Lame double 2 Mains 3d4 + 36 DMG VS Hybrides Tranchant Dague Sharah Court (léger) 3d12 +3 + 13 DMG VS Mythiques Perforant (Air) Dague Os Dragon court (léger) 3d12 +8 Tranchant, Feu, Foudre (Magie) Armures Armure Cuir Dragon Léger 12 AC + 15 DR Résistance Poison, Saignement, Feu, Foudre Cape humide Résistance Glace, Eau Croitiste Sort à 1 crystal ne le consomme pas Invocations Nom Coût AC HP Mêlée Magie Poids Chevalier informé 20 10 25 2d8 + 10 - 0.3 Goss Harag 40 6 50 3d6 + 20 1d6 Glace 1 Owlbear 15 18 25 2d12 + 10 - 0.3 Gammoth 80 2 100 3d4 + 40 1d10 Glace 5 Shara Ishvalda 80 6 100 3d4 + 30 1d8 Roche 1d12 Air 5 Gore Magala 60 12 75 3d8 + 20 1d12 Ténèbres 3 Lagiacrus (MDR) 60 10 75 3d6 + 20 1d8 Foudre 3 Os de capitaine 20 8 25 2d10 + 10 - 0.3 Araignée 20 14 50 2d12 + 10 - 1 Spectre (1 use) Après détruire l'arbre - 20 75 4d10 + 20 1d20 Ténèbres - Bayle (Wyverne) Redeviens votre ennemi 500 0 4000 2d8 (x5 contondant) (x10 perforant) 1d4 x5 Feu 1d4 x5 Foudre 10 Inventaire Poids maximum : 36kg Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) 4 Armes 20 4 Armures 15 9 Os 29 Connaissances Arek Haelrak Hazdaim Léoric Dieu Dormant Billy Perseus Bryumnes Einar Chlorys Zaledra Banque Dague Court 2d12 + 21 DMG VS Démons Perforant Epée droite 2 Mains 3d4 + 30 DMG VS Naturels Tranchant Armure Intermédiaire 12 AC + 9 DR Résistance Poison Cape tigre Croitiste Sort à 1 crystal ne le consomme pas Cape bleue Résistance Feu, Foudre Roche Sort à 1 crystal ne le consomme pas",
+      "text": "Dara Humain, Medium Level 14 Vie 50 Armure - Crystal 15 Points à attribuer -1 Force 6 -2 Dextérité 20 +5 Mental 20 +5 Perception 16 +3 Charisme 7 -2 Maîtrise 1 Air 0 (-) Eau 0 (-) Roche 0 (-) Feu 16 (1d10) Foudre 0 (-) Lumière 0 (-) Ténèbres 20 (1d20) Équipement — mains 0/2 Lame Revers Os Dragon (3d8 +18) Lame Revers Os Dragon 2 (3d8 +18) Arbalète Sharah (3d8 +12) +8 DMG Armure 22 +9 DR Cape Laine Lame Revers (3d8 +12) +11 DMG Lame Revers 2 (3d8 +12) +12 DMG Cape fourrure Arvens Platine 2 Runild Riche Scienctes 0 Templis 0 Cuisinier 2 Enchanteur (Tissu - Suraja) 1 (6xp) Équitation 1 Enchantement de Kothula : + 6 crystaux Compétences Force Dextérité Mental Perception Charisme Athlétisme Acrobatie - Matrix Arcaniste - Amplification - Résonance Chasseur Trompeur Assassin - Coup précis - Rapide Intelligence - Redirection Spiritisme - Exorciste - Pactisant Bretteur - Ambidextre Sagesse Voyeur - Mentaliste Voleur - Main légère Volonté - Résistance - Imperturbable Sixième sens + Plus Ultra + Equipement Armes Lame double 2 Mains 3d4 + 36 DMG VS Hybrides Tranchant Matériau Orichalque (36 DMG) Revêtement Argent Précis I +Dex(Bretteur) damage si critique Double Attaquer une seconde fois (DMG 50%) Darth Maul wanna be Dague Sharah Court (léger) 3d12 +9 + 13 DMG VS Mythiques Perforant (Air) Matériau Adamantite (5 DMG) Revêtement Or Gemme Crystal I Dégâts -2 Mod 3 Effets Air Nirina +10 DMG Léger +Dextérité(Bretteur) Mod Précis II +2*Dex(Bretteur) damage si critique Critique x2 damage surprise & dos Jetable Utilise les mêmes dés et dégâts pour être jetée Le cure-dent de luxe Dague Os Dragon court (léger) 3d12 +14 Tranchant, Feu, Foudre (Magie) Matériau Os (légendaire) (4 DMG) Gemme Magie Dégâts -8 Mod 8 Effets (Tout) Léger +Dextérité(Bretteur) Mod Critique x2 damage surprise & dos Jetable Utilise les mêmes dés et dégâts pour être jetée Folie Meurtrière Après un meurtre, 1d20 + Mental(Résistance) > 15 pour doubler les dégâts de la prochaine attaque, sinon vous subissez les dégâts du matériau (sans résistance). Cette arme demande du sang. Armures Armure Cuir Dragon Léger 18 AC + 15 DR Résistance Poison, Saignement, Feu, Foudre Matériau Cuir (légendaire) (12 AC, 15 DR) Modificateur +Dextérité(Acrobatie) AC Accumulation A chaque esquive, votre AC diminue de 2 et vos dégâts augmentent de 4. Se réinitialise quand vous êtes touché Vous avez l'impression que le cuir essaie de remplacer votre peau. Cape humide Résistance Glace, Eau Croitiste Sort à 1 crystal ne le consomme pas Matériau Fourrure C'est mouillé et ça sèche pas Invocations Nom Coût AC HP Mêlée Magie Poids Chevalier informé 20 10 25 2d8 + 10 - 0.3 Goss Harag 40 6 50 3d6 + 20 1d6 Glace 1 Owlbear 15 18 25 2d12 + 10 - 0.3 Gammoth 80 2 100 3d4 + 40 1d10 Glace 5 Shara Ishvalda 80 6 100 3d4 + 30 1d8 Roche 1d12 Air 5 Gore Magala 60 12 75 3d8 + 20 1d12 Ténèbres 3 Lagiacrus (MDR) 60 10 75 3d6 + 20 1d8 Foudre 3 Os de capitaine 20 8 25 2d10 + 10 - 0.3 Araignée 20 14 50 2d12 + 10 - 1 Spectre (1 use) Après détruire l'arbre - 20 75 4d10 + 20 1d20 Ténèbres - Bayle (Wyverne) Redeviens votre ennemi 500 0 4000 2d8 (x5 contondant) (x10 perforant) 1d4 x5 Feu 1d4 x5 Foudre 10 Inventaire Poids maximum : 36kg Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) 4 Armes 20 4 Armures 15 9 Os 29 Connaissances Arek Haelrak Hazdaim Léoric Dieu Dormant Billy Perseus Bryumnes Einar Chlorys Zaledra Banque Dague Court 2d12 + 21 DMG VS Démons Perforant Matériau Orichalque (12 DMG) Nirina +9 DMG Critique x2 damage surprise & dos Jetable Utilise les mêmes dés et dégâts pour être jetée Le cure-dent originel Epée droite 2 Mains 3d4 + 30 DMG VS Naturels Tranchant Matériau Adamantite (30 DMG) Revêtement Sombronce Précis I +Dex(Bretteur) damage si critique Epée gauche Armure Intermédiaire 18 AC + 9 DR Résistance Poison Matériau Cuir (peu commun) (12 AC, 9 DR) Modificateur +Dextérité(Acrobatie) AC Armure en cuir, mais en cuir de quoi ? Cape tigre Croitiste Sort à 1 crystal ne le consomme pas Matériau Fourrure Tié un tigre Cape bleue Résistance Feu, Foudre Roche Sort à 1 crystal ne le consomme pas Matériau Velour Bleu roi",
       "plugins": [
         "obsidian-5e-statblocks"
       ],
@@ -1869,11 +1868,11 @@
       ],
       "deps": {
         "links": [
-          "Jeu/Règles 2.0/Compétences/Force.md",
-          "Jeu/Règles 2.0/Compétences/Dextérité.md",
-          "Jeu/Règles 2.0/Compétences/Mental.md",
-          "Jeu/Règles 2.0/Compétences/Perception.md",
-          "Jeu/Règles 2.0/Compétences/Charisme.md",
+          "Jeu/Règles/Compétences/Attributs/Force.md",
+          "Jeu/Règles/Compétences/Attributs/Dextérité.md",
+          "Jeu/Règles/Compétences/Attributs/Mental.md",
+          "Jeu/Règles/Compétences/Attributs/Perception.md",
+          "Jeu/Règles/Compétences/Attributs/Charisme.md",
           "Jeu/Règles/Combat/Armes.md",
           "Jeu/Règles/Statuts/Propriétés.md",
           "Jeu/Règles/Combat/Armures.md",
@@ -1881,12 +1880,10 @@
           "Jeu/Sessions du Masque/Joueurs/Haelrak.md",
           "Jeu/Sessions du Masque/Joueurs/Hazdaim.md",
           "Jeu/Sessions du Masque/Joueurs/Léoric.md",
-          "0_Private/Billy.md",
-          "Jeu/Règles/Statuts/Conditions.md"
+          "0_Private/Billy.md"
         ],
         "embeds": [
-          "Jeu/Règles/Statuts/Propriétés.md",
-          "Jeu/Règles/Statuts/Conditions.md"
+          "Jeu/Règles/Statuts/Propriétés.md"
         ],
         "unresolved": [
           "aerethios/docs/Bestiaire/Planaires/Dieux/Dieux",
@@ -1898,29 +1895,28 @@
         ],
         "anchors": [
           "Jeu/Règles/Statuts/Propriétés.md#Critique",
-          "Jeu/Règles/Statuts/Propriétés.md#Jetable",
-          "Jeu/Règles/Statuts/Conditions.md#Poison"
+          "Jeu/Règles/Statuts/Propriétés.md#Jetable"
         ]
       },
-      "depsKey": "A Jeu/Règles/Statuts/Conditions.md#Poison \nA Jeu/Règles/Statuts/Propriétés.md#Critique critique\nA Jeu/Règles/Statuts/Propriétés.md#Jetable jetable\nE Jeu/Règles/Statuts/Conditions.md 1795179271131 e\nE Jeu/Règles/Statuts/Propriétés.md 1793965782276 e\nL 0_Private/Billy.md 1 -\nL Jeu/Règles 2.0/Compétences/Charisme.md 1 e\nL Jeu/Règles 2.0/Compétences/Dextérité.md 1 e\nL Jeu/Règles 2.0/Compétences/Force.md 1 e\nL Jeu/Règles 2.0/Compétences/Mental.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception.md 1 e\nL Jeu/Règles/Combat/Armes.md 1 e\nL Jeu/Règles/Combat/Armures.md 1 e\nL Jeu/Règles/Statuts/Conditions.md 1 e\nL Jeu/Règles/Statuts/Propriétés.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Arek.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Haelrak.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Hazdaim.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Léoric.md 1 e\nU Bryumnes \nU Chlorys \nU Einar \nU Perseus \nU Zaledra \nU aerethios/docs/Bestiaire/Planaires/Dieux/Dieux "
+      "depsKey": "A Jeu/Règles/Statuts/Propriétés.md#Critique critique\nA Jeu/Règles/Statuts/Propriétés.md#Jetable jetable\nE Jeu/Règles/Statuts/Propriétés.md 1793965782276 e\nL 0_Private/Billy.md 1 -\nL Jeu/Règles/Combat/Armes.md 1 e\nL Jeu/Règles/Combat/Armures.md 1 e\nL Jeu/Règles/Compétences/Attributs/Charisme.md 1 e\nL Jeu/Règles/Compétences/Attributs/Dextérité.md 1 e\nL Jeu/Règles/Compétences/Attributs/Force.md 1 e\nL Jeu/Règles/Compétences/Attributs/Mental.md 1 e\nL Jeu/Règles/Compétences/Attributs/Perception.md 1 e\nL Jeu/Règles/Statuts/Propriétés.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Arek.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Haelrak.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Hazdaim.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Léoric.md 1 e\nU Bryumnes \nU Chlorys \nU Einar \nU Perseus \nU Zaledra \nU aerethios/docs/Bestiaire/Planaires/Dieux/Dieux "
     },
     "Jeu/Sessions du Masque/Joueurs/Haelrak.md": {
       "links": [
-        "/Jeu/Regles 2.0/Competences/Force",
-        "/Jeu/Regles 2.0/Competences/Dexterite",
-        "/Jeu/Regles 2.0/Competences/Mental",
-        "/Jeu/Regles 2.0/Competences/Perception",
-        "/Jeu/Regles 2.0/Competences/Charisme",
+        "/Jeu/Regles/Statuts/Conditions",
+        "/Jeu/Regles/Competences/Attributs/Force",
+        "/Jeu/Regles/Competences/Attributs/Dexterite",
+        "/Jeu/Regles/Competences/Attributs/Mental",
+        "/Jeu/Regles/Competences/Attributs/Perception",
+        "/Jeu/Regles/Competences/Attributs/Charisme",
         "/Jeu/Regles/Combat/Armes",
         "/Jeu/Regles/Statuts/Proprietes",
         "/Jeu/Regles/Combat/Armures",
-        "/Jeu/Regles/Statuts/Conditions",
         "/Jeu/Sessions du Masque/Joueurs/Arek",
         "/Jeu/Sessions du Masque/Joueurs/Dara",
         "/Jeu/Sessions du Masque/Joueurs/Hazdaim",
         "/Jeu/Sessions du Masque/Joueurs/Leoric"
       ],
-      "text": "Haelrak Humain, Medium Level 14 Vie 50 Armure - Crystal 14 Points à attribuer 2 Force 8 -1 Dextérité 20 +5 Mental 20 +5 Perception 12 +1 Charisme 6 -2 Maîtrise 2 Air 8 (1d6) Eau 13 (1d10) Roche 0 (-) Feu 0 (-) Foudre 13 (1d10) Lumière 0 (-) Ténèbres 0 (-) Compétences Force Dextérité Mental Perception Charisme Athlétisme Acrobatie - Matrix - Parade Arcaniste - Amplification - Résonance Survivant Diplomate Assassin - Coup précis Intelligence - Redirection Voyeur - Magie Bretteur - Point Faible Sagesse Voleur Volonté - Imperturbable - Résistance Sixième Sens + Potter + Equipement Armes Poignée d'arme Gender Fluid (léger) 0 + 112 DMG Contondant | Perforant | Tranchant (Magie) Trident Haste 3d6 + 4 DMG VS Magiques Perforant Fauchard Sharah Haste (léger) 4d6 +3 + 3 DMG VS Mythiques Perforant (Air) Fusil Sharah Distance (léger) 4d4 +3 + 13 DMG Perforant (Air) Armures Armure Intermédiaire 12 AC + 9 DR Résistance Poison Veste longue Résistance Air, Feu Air 2 crystaux bonus par attaque Inventaire Poids maximum : 38kg Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) 4 Armes 16 2 Armures 13 Connaissances Arek Dara Hazdaim Léoric Dieu Dormant Billy Perseus Bryumnes Einar Chlorys Zaledra",
+      "text": "Haelrak Humain, Medium Level 14 Vie 50 Armure 22 +9 Crystal 14 Résistance Poison, Roche, Feu Points à attribuer 2 Force 8 -1 Dextérité 20 +5 Mental 20 +5 Perception 12 +1 Charisme 6 -2 Maîtrise 2 Air 8 (1d6) Eau 13 (1d10) Roche 0 (-) Feu 0 (-) Foudre 13 (1d10) Lumière 0 (-) Ténèbres 0 (-) Équipement — mains 0/2 Lame Revers Os Dragon (3d8 +18) Lame Revers Os Dragon 2 (3d8 +18) Arbalète Sharah (3d8 +12) +8 DMG Armure 22 +9 DR Cape Laine Lame Revers (3d8 +12) +11 DMG Lame Revers 2 (3d8 +12) +12 DMG Cape fourrure Arvens Platine 2 Runild 0 Scienctes Mage Templis 0 Cuisinier 1 Invocateur 1 Natation 1 (1xp) Potionniste 2 (3xp) Compétences Force Dextérité Mental Perception Charisme Athlétisme Acrobatie - Matrix - Parade Arcaniste - Amplification - Résonance Survivant Diplomate Assassin - Coup précis Intelligence - Redirection Voyeur - Magie Bretteur - Point Faible Sagesse Voleur Volonté - Imperturbable - Résistance Sixième Sens + Potter + Equipement Armes Poignée d'arme Gender Fluid (léger) 0 + 112 DMG Contondant | Perforant | Tranchant (Magie) Gemme Crystal III Dégâts -8 Mod 0 Effets Toutes Court (2d12 +4) 10 DMG 1 Main (2d10 +3) 20 DMG 2 Mains (2d8 +2) 30 DMG Haste (2d6 +1) 40 DMG Distance (2d6 +10) 20 DMG Une simple poignée qui peut se tenir à 1 ou 2 mains. Utiliser la magie permet de matérialiser une arme de la forme de son choix selon la magie de son choix. On l'appelle Excaliburne. Trident Haste 3d6 + 4 DMG VS Magiques Perforant Matériau Fer (4 DMG) Revêtement Electrum Portée +1 case de distance Jetable Utilise les mêmes dés et DMG pour être jetée Riptide ou Loyalty auraient été bien Fauchard Sharah Haste (léger) 4d6 +3 + 3 DMG VS Mythiques Perforant (Air) Matériau Adamantite (5 DMG) Revêtement Or Gemme Crystal I Dégâts -2 Mod 3 Effets Air Portée +1 case de distance Lier au fusil Fusil Sharah Distance (léger) 4d4 +3 + 13 DMG Perforant (Air) Matériau Adamantite (15 DMG) Gemme Crystal I Dégâts -2 Mod 3 Effets Air Lier au fauchard Armures Armure Intermédiaire 18 AC + 9 DR Résistance Poison Matériau Cuir (peu commun) (12 AC, 9 DR) Modificateur +Dextérité(Acrobatie) AC Armure en cuir, mais en cuir de quoi ? Veste longue Résistance Air, Feu Air 2 crystaux bonus par attaque Matériau Coton L'imper de Mr. X Inventaire Poids maximum : 38kg Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) 4 Armes 16 2 Armures 13 Connaissances Arek Dara Hazdaim Léoric Dieu Dormant Billy Perseus Bryumnes Einar Chlorys Zaledra",
       "plugins": [
         "obsidian-5e-statblocks"
       ],
@@ -1932,15 +1928,15 @@
       ],
       "deps": {
         "links": [
-          "Jeu/Règles 2.0/Compétences/Force.md",
-          "Jeu/Règles 2.0/Compétences/Dextérité.md",
-          "Jeu/Règles 2.0/Compétences/Mental.md",
-          "Jeu/Règles 2.0/Compétences/Perception.md",
-          "Jeu/Règles 2.0/Compétences/Charisme.md",
+          "Jeu/Règles/Statuts/Conditions.md",
+          "Jeu/Règles/Compétences/Attributs/Force.md",
+          "Jeu/Règles/Compétences/Attributs/Dextérité.md",
+          "Jeu/Règles/Compétences/Attributs/Mental.md",
+          "Jeu/Règles/Compétences/Attributs/Perception.md",
+          "Jeu/Règles/Compétences/Attributs/Charisme.md",
           "Jeu/Règles/Combat/Armes.md",
           "Jeu/Règles/Statuts/Propriétés.md",
           "Jeu/Règles/Combat/Armures.md",
-          "Jeu/Règles/Statuts/Conditions.md",
           "Jeu/Sessions du Masque/Joueurs/Arek.md",
           "Jeu/Sessions du Masque/Joueurs/Dara.md",
           "Jeu/Sessions du Masque/Joueurs/Hazdaim.md",
@@ -1948,8 +1944,7 @@
           "0_Private/Billy.md"
         ],
         "embeds": [
-          "Jeu/Règles/Statuts/Propriétés.md",
-          "Jeu/Règles/Statuts/Conditions.md"
+          "Jeu/Règles/Statuts/Propriétés.md"
         ],
         "unresolved": [
           "aerethios/docs/Bestiaire/Planaires/Dieux/Dieux",
@@ -1960,29 +1955,29 @@
           "Zaledra"
         ],
         "anchors": [
+          "Jeu/Règles/Statuts/Conditions.md#Poison",
           "Jeu/Règles/Statuts/Propriétés.md#Portée",
-          "Jeu/Règles/Statuts/Propriétés.md#Jetable",
-          "Jeu/Règles/Statuts/Conditions.md#Poison"
+          "Jeu/Règles/Statuts/Propriétés.md#Jetable"
         ]
       },
-      "depsKey": "A Jeu/Règles/Statuts/Conditions.md#Poison \nA Jeu/Règles/Statuts/Propriétés.md#Jetable jetable\nA Jeu/Règles/Statuts/Propriétés.md#Portée portee\nE Jeu/Règles/Statuts/Conditions.md 1795179271131 e\nE Jeu/Règles/Statuts/Propriétés.md 1793965782276 e\nL 0_Private/Billy.md 1 -\nL Jeu/Règles 2.0/Compétences/Charisme.md 1 e\nL Jeu/Règles 2.0/Compétences/Dextérité.md 1 e\nL Jeu/Règles 2.0/Compétences/Force.md 1 e\nL Jeu/Règles 2.0/Compétences/Mental.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception.md 1 e\nL Jeu/Règles/Combat/Armes.md 1 e\nL Jeu/Règles/Combat/Armures.md 1 e\nL Jeu/Règles/Statuts/Conditions.md 1 e\nL Jeu/Règles/Statuts/Propriétés.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Arek.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Dara.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Hazdaim.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Léoric.md 1 e\nU Bryumnes \nU Chlorys \nU Einar \nU Perseus \nU Zaledra \nU aerethios/docs/Bestiaire/Planaires/Dieux/Dieux "
+      "depsKey": "A Jeu/Règles/Statuts/Conditions.md#Poison \nA Jeu/Règles/Statuts/Propriétés.md#Jetable jetable\nA Jeu/Règles/Statuts/Propriétés.md#Portée portee\nE Jeu/Règles/Statuts/Propriétés.md 1793965782276 e\nL 0_Private/Billy.md 1 -\nL Jeu/Règles/Combat/Armes.md 1 e\nL Jeu/Règles/Combat/Armures.md 1 e\nL Jeu/Règles/Compétences/Attributs/Charisme.md 1 e\nL Jeu/Règles/Compétences/Attributs/Dextérité.md 1 e\nL Jeu/Règles/Compétences/Attributs/Force.md 1 e\nL Jeu/Règles/Compétences/Attributs/Mental.md 1 e\nL Jeu/Règles/Compétences/Attributs/Perception.md 1 e\nL Jeu/Règles/Statuts/Conditions.md 1 e\nL Jeu/Règles/Statuts/Propriétés.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Arek.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Dara.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Hazdaim.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Léoric.md 1 e\nU Bryumnes \nU Chlorys \nU Einar \nU Perseus \nU Zaledra \nU aerethios/docs/Bestiaire/Planaires/Dieux/Dieux "
     },
     "Jeu/Sessions du Masque/Joueurs/Hazdaim.md": {
       "links": [
-        "/Jeu/Regles 2.0/Competences/Force",
-        "/Jeu/Regles 2.0/Competences/Dexterite",
-        "/Jeu/Regles 2.0/Competences/Mental",
-        "/Jeu/Regles 2.0/Competences/Perception",
-        "/Jeu/Regles 2.0/Competences/Charisme",
+        "/Jeu/Regles/Statuts/Conditions",
+        "/Jeu/Regles/Competences/Attributs/Force",
+        "/Jeu/Regles/Competences/Attributs/Dexterite",
+        "/Jeu/Regles/Competences/Attributs/Mental",
+        "/Jeu/Regles/Competences/Attributs/Perception",
+        "/Jeu/Regles/Competences/Attributs/Charisme",
         "/Jeu/Regles/Combat/Armes",
         "/Jeu/Regles/Combat/Armures",
-        "/Jeu/Regles/Statuts/Conditions",
         "/Jeu/Sessions du Masque/Joueurs/Arek",
         "/Jeu/Sessions du Masque/Joueurs/Dara",
         "/Jeu/Sessions du Masque/Joueurs/Haelrak",
         "/Jeu/Sessions du Masque/Joueurs/Leoric"
       ],
-      "text": "Hazdaim Humain, Medium Level 14 Vie 50 Armure - Crystal 9 Points à attribuer 0 Force 10 +0 Dextérité 17 +3 Mental 12 +1 Perception 12 +1 Charisme 17 +3 Maîtrise 1 Air 1 (1d4) Eau 0 (-) Roche 0 (-) Feu 0 (-) Foudre 13 (1d10) Lumière 5 (1d6) Ténèbres 1 (1d4) Compétences Force Dextérité Mental Perception Charisme Athlétisme Acrobatie - Matrix - Parade Sagesse Chasseur Diplomate - Apaisement - Encouragement Assassin Volonté - Résistance Survivant - Créatures Meneur Bretteur - Ambidextre Tromperie - Manipulation Sixième sens + - Epicentre + - Equipement Armes Lame Revers Os Dragon 1 main (léger) 3d8 +8 Tranchant, Feu, Foudre (Magie) Lame Revers Os Dragon 2 1 main (léger) 3d8 +8 Tranchant, Feu, Foudre (Magie) Arbalète Sharah Distance (léger) 3d8 +2 + 8 DMG VS Mythiques Perforant (Air) Armures Armure Intermédiaire 12 AC + 9 DR Résistance Poison, Roche, Feu Cape Résistance Ténèbres Croitiste Sort à 1 crystal ne le consomme pas Inventaire Poids maximum : 40kg Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) 3 Armes 6.5 2 Armures 13 Connaissances Arek Dara Haelrak Léoric Dieu Dormant Billy Perseus Bryumnes Einar Chlorys Zaledra Banque Lame Revers Gammoth Os 1 Main 2d8 +6 Glace = 8-22 1.5 - Stockée dans sa chambre du manoir Lame Revers Gammoth Os 1 Main 2d8 + 6 Glace = 8-22 1.5 - Stockée dans sa chambre du manoir Lame Revers 1 Main (léger) 3d8 +2 + 11 DMG VS Démons Tranchant (Croitiste) Lame Revers 2 1 Main (léger) 3d8 +2 + 12 DMG VS Anges Tranchant (Croitiste)",
+      "text": "Hazdaim Humain, Medium Level 14 Vie 50 Armure 18 +9 Crystal 9 Résistance Poison, Roche, Feu, Ténèbres, Lumière, Eau Croitiste +2 crystaux bonus à la magie de Foudre Points à attribuer 0 Force 10 +0 Dextérité 17 +3 Mental 12 +1 Perception 12 +1 Charisme 17 +3 Maîtrise 1 Air 1 (1d4) Eau 0 (-) Roche 0 (-) Feu 0 (-) Foudre 13 (1d10) Lumière 5 (1d6) Ténèbres 1 (1d4) Équipement — mains 2/2 Lame Revers Os Dragon (3d8 +14) Lame Revers Os Dragon 2 (3d8 +14) Arbalète Sharah (3d8 +8) +8 DMG Armure 18 +9 DR Cape Laine Lame Revers (3d8 +8) +11 DMG Lame Revers 2 (3d8 +8) +12 DMG Cape fourrure Arvens Platine 2 Runild 0 Scienctes 0 Templis 0 Chasseur 1 (6xp) Enchanteur (Métal - Nirina) 1 (4xp) Larcin 1 (3xp) Potionniste 1 Lire / Écrire 1 Navigation 1 Compétences Force Dextérité Mental Perception Charisme Athlétisme Acrobatie - Matrix - Parade Sagesse Chasseur Diplomate - Apaisement - Encouragement Assassin Volonté - Résistance Survivant - Créatures Meneur Bretteur - Ambidextre Tromperie - Manipulation Sixième sens + - Epicentre + - Equipement Armes Lame Revers Os Dragon 1 main (léger) 3d8 +14 Tranchant, Feu, Foudre (Magie) Matériau Os (légendaire) (7 DMG) Gemme Crystal III Dégâts -8 Mod 8 Effets (Tout) Léger +Dextérité(Bretteur) Mod Folie Meurtrière Après un meurtre, 1d20 + Mental(Résistance) > 15 pour doubler les dégâts de la prochaine attaque, sinon vous subissez les dégâts du matériau (sans résistance). Cette arme demande du sang. Lame Revers Os Dragon 2 1 main (léger) 3d8 +14 Tranchant, Feu, Foudre (Magie) Matériau Os (légendaire) (7 DMG) Gemme Crystal III Dégâts -8 Mod 8 Effets (Tout) Léger +Dextérité(Bretteur) Mod Folie Meurtrière Après un meurtre, 1d20 + Mental(Résistance) > 15 pour doubler les dégâts de la prochaine attaque, sinon vous subissez les dégâts du matériau (sans résistance). Cette arme demande du sang. Arbalète Sharah Distance (léger) 3d8 +8 + 8 DMG VS Mythiques Perforant (Air) Matériau Adamantite (10 DMG) Revêtement Or Gemme Crystal I Dégâts -2 Mod 2 Effets Air Léger +Dextérité(Bretteur) Mod Précis II +2*Dex(Bretteur) damage si critique Une arbalète qui tire des vitraux Armures Armure Intermédiaire 18 AC + 9 DR Résistance Poison, Roche, Feu Matériau Cuir (peu commun) (12 AC, 9 DR) Modificateur +Dextérité(Acrobatie) AC Armure en cuir, mais en cuir de quoi ? Cape Laine Résistance Ténèbres, Lumière, Eau Croitiste +2 crystaux bonus à la magie de Foudre Matériau Laine Le mouton Inventaire Poids maximum : 40kg Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) 3 Armes 6.5 2 Armures 13 Connaissances Arek Dara Haelrak Léoric Dieu Dormant Billy Perseus Bryumnes Einar Chlorys Zaledra Banque Lame Revers Gammoth Os 1 Main 2d8 +6 Glace = 8-22 1.5 - Stockée dans sa chambre du manoir Lame Revers Gammoth Os 1 Main 2d8 + 6 Glace = 8-22 1.5 - Stockée dans sa chambre du manoir Lame Revers 1 Main (léger) 3d8 +8 + 11 DMG VS Démons Tranchant (Croitiste) Matériau Orichalque (12 DMG) Gemme Crystal II Dégâts -4 Mod 2 Effets Croitiste Nirina +3 DMG Léger +Dextérité(Bretteur) Mod Précis I +Dex(Bretteur) damage si critique Comme une raquette de tennis Lame Revers 2 1 Main (léger) 3d8 +8 + 12 DMG VS Anges Tranchant (Croitiste) Matériau Palladium (10 DMG) Gemme Crystal II Dégâts -4 Mod 2 Effets Croitiste Nirina +6 DMG Léger +Dextérité(Bretteur) Mod Précis I +Dex(Bretteur) Damage si critique Comme une raquette de tennis Cape fourrure Résistance Ténèbres Croitiste Sort à 1 crystal ne le consomme pas Matériau Fourrure Cape de fourrure de torse d'homme musclé",
       "plugins": [
         "obsidian-5e-statblocks"
       ],
@@ -1994,14 +1989,14 @@
       ],
       "deps": {
         "links": [
-          "Jeu/Règles 2.0/Compétences/Force.md",
-          "Jeu/Règles 2.0/Compétences/Dextérité.md",
-          "Jeu/Règles 2.0/Compétences/Mental.md",
-          "Jeu/Règles 2.0/Compétences/Perception.md",
-          "Jeu/Règles 2.0/Compétences/Charisme.md",
+          "Jeu/Règles/Statuts/Conditions.md",
+          "Jeu/Règles/Compétences/Attributs/Force.md",
+          "Jeu/Règles/Compétences/Attributs/Dextérité.md",
+          "Jeu/Règles/Compétences/Attributs/Mental.md",
+          "Jeu/Règles/Compétences/Attributs/Perception.md",
+          "Jeu/Règles/Compétences/Attributs/Charisme.md",
           "Jeu/Règles/Combat/Armes.md",
           "Jeu/Règles/Combat/Armures.md",
-          "Jeu/Règles/Statuts/Conditions.md",
           "Jeu/Sessions du Masque/Joueurs/Arek.md",
           "Jeu/Sessions du Masque/Joueurs/Dara.md",
           "Jeu/Sessions du Masque/Joueurs/Haelrak.md",
@@ -2023,28 +2018,28 @@
           "Jeu/Règles/Statuts/Conditions.md#Poison"
         ]
       },
-      "depsKey": "A Jeu/Règles/Statuts/Conditions.md#Poison \nE Jeu/Règles/Statuts/Conditions.md 1795179271131 e\nL 0_Private/Billy.md 1 -\nL Jeu/Règles 2.0/Compétences/Charisme.md 1 e\nL Jeu/Règles 2.0/Compétences/Dextérité.md 1 e\nL Jeu/Règles 2.0/Compétences/Force.md 1 e\nL Jeu/Règles 2.0/Compétences/Mental.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception.md 1 e\nL Jeu/Règles/Combat/Armes.md 1 e\nL Jeu/Règles/Combat/Armures.md 1 e\nL Jeu/Règles/Statuts/Conditions.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Arek.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Dara.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Haelrak.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Léoric.md 1 e\nU Bryumnes \nU Chlorys \nU Einar \nU Perseus \nU Zaledra \nU aerethios/docs/Bestiaire/Planaires/Dieux/Dieux "
+      "depsKey": "A Jeu/Règles/Statuts/Conditions.md#Poison \nE Jeu/Règles/Statuts/Conditions.md 1795179271131 e\nL 0_Private/Billy.md 1 -\nL Jeu/Règles/Combat/Armes.md 1 e\nL Jeu/Règles/Combat/Armures.md 1 e\nL Jeu/Règles/Compétences/Attributs/Charisme.md 1 e\nL Jeu/Règles/Compétences/Attributs/Dextérité.md 1 e\nL Jeu/Règles/Compétences/Attributs/Force.md 1 e\nL Jeu/Règles/Compétences/Attributs/Mental.md 1 e\nL Jeu/Règles/Compétences/Attributs/Perception.md 1 e\nL Jeu/Règles/Statuts/Conditions.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Arek.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Dara.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Haelrak.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Léoric.md 1 e\nU Bryumnes \nU Chlorys \nU Einar \nU Perseus \nU Zaledra \nU aerethios/docs/Bestiaire/Planaires/Dieux/Dieux "
     },
     "Jeu/Sessions du Masque/Joueurs/Léoric.md": {
       "links": [
         "/Jeu/Sessions du Masque/Npcs/Elementaire I",
         "/Jeu/Sessions du Masque/Npcs/Elementaire II",
         "/Jeu/Sessions du Masque/Npcs/Elementaire III",
-        "/Jeu/Regles 2.0/Competences/Force",
-        "/Jeu/Regles 2.0/Competences/Dexterite",
-        "/Jeu/Regles 2.0/Competences/Mental",
-        "/Jeu/Regles 2.0/Competences/Perception",
-        "/Jeu/Regles 2.0/Competences/Charisme",
+        "/Jeu/Regles/Competences/Attributs/Force",
+        "/Jeu/Regles/Competences/Attributs/Dexterite",
+        "/Jeu/Regles/Competences/Attributs/Mental",
+        "/Jeu/Regles/Competences/Attributs/Perception",
+        "/Jeu/Regles/Competences/Attributs/Charisme",
         "/Jeu/Regles/Combat/Armes",
-        "/Jeu/Regles/Statuts/Proprietes",
         "/Jeu/Regles/Combat/Armures",
-        "/Jeu/Regles/Statuts/Conditions",
         "/Jeu/Sessions du Masque/Joueurs/Arek",
         "/Jeu/Sessions du Masque/Joueurs/Dara",
         "/Jeu/Sessions du Masque/Joueurs/Haelrak",
-        "/Jeu/Sessions du Masque/Joueurs/Hazdaim"
+        "/Jeu/Sessions du Masque/Joueurs/Hazdaim",
+        "/Jeu/Regles/Statuts/Proprietes",
+        "/Jeu/Regles/Statuts/Conditions"
       ],
-      "text": "Léoric Humain, Medium Level 15 Vie 50 Armure - Crystal 9 Points à attribuer 2 Force 12 +1 Dextérité 12 +1 Mental 20 +5 Perception 12 +1 Charisme 11 +0 Maîtrise 2 Air 0 (-) Eau 0 (-) Roche 0 (-) Feu 16 (1d10) Foudre 0 (-) Lumière 0 (-) Ténèbres 13 (1d10) Compétences Force Dextérité Mental Perception Charisme Monk - Bourrin Acrobatie - Matrix Arcaniste - Amplification Chasseur - Menace Intelligence - Efficacité - Redirection Sagesse Volonté - Résistance Plus Ultra + Equipement Armes 2 poings Court 2d12 + 7 DMG VS Invocations Contondant 2 poings Gammoth Court 2d12 + 6 DMG Contondant, Glace 2 poings Sharah Court (lourd) 1d12 + 18 DMG VS Mythiques Contondant (Air) Armures Armure d'écailles Intermédiaire 5 AC + 20 DR Résistances Conditions, Feu Désavantage Dextérité(Discrétion) & Magies en combat Armure de mailles Intermédiaire 8 AC + 18 DR Impossible Dextérité(Discrétion) & Magie en combat Cape Résistance Ténèbres, Foudre Elétiste Sort à 1 crystal ne le consomme pas Invocations Elementaire I Elémentaire I Elémentaire (Magique), Medium Level 5 Vie 30 Armure 12 +5 Coût 25 Mêlée (2d10) +5 Magie (2d4) * 4 (-5HP par attaque) Explosion (1 Token) 50 (suicide) Soins dés de magie de l'invocateur Elementaire II Elémentaire II Elémentaire (Magique), Medium Level 10 Vie 60 Armure 8 +15 Coût 50 Mêlée (2d8 +4) +10 Magie (2d6) * 5 (-10HP par attaque) Explosion (1 Token) 80 (suicide) Soins dés de magie de l'invocateur Elementaire III Elémentaire III Elémentaire (Magique), Medium Level 15 Vie 120 Armure 4 +30 Coût 100 Mêlée (2d6 +8) +20 Magie (2d10) * 6 (-20HP par attaque) Explosion (1 Token) 140 (suicide) Soins dés de magie de l'invocateur Nom Coût AC DR HP Léger Lourd Magie Bigard - 20 2 50 2d8 + 12 - 20(1d10) L'élémentaire n'a pas besoin de jet pour être invoqué dans un lieu safe. On part du principe que les dés de magie font le maximum à chaque fois, il faut consommer le nombre de crystaux pour atteindre la valeur souhaité. A chaque réveil, après la régénération des crystaux, l'élémentaire consomme son range en crystal pour rester présent (1-3). 1 seul élémentaire invocable en même temps. Inventaire Poids maximum : 40kg Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) 3 Armes 12.5 3 Armures 31 Connaissances Arek Dara Haelrak Hazdaim Dieu Dormant Billy Perseus Bryumnes Einar Chlorys Zaledra",
+      "text": "Léoric Humain, Medium Level 15 Vie 50 Armure - Crystal 9 Points à attribuer 0 Force 15 +2 Dextérité 12 +1 Mental 20 +5 Perception 11 +0 Charisme 11 +0 Maîtrise 2 Air 0 (-) Eau 0 (-) Roche 0 (-) Feu 17 (1d12) Foudre 0 (-) Lumière 0 (-) Ténèbres 17 (1d12) Équipement — mains 0/2 Lame Revers Os Dragon (3d8 +10) Lame Revers Os Dragon 2 (3d8 +10) Arbalète Sharah (3d8 +4) +8 DMG Armure 14 +9 DR Cape Laine Lame Revers (3d8 +4) +11 DMG Lame Revers 2 (3d8 +4) +12 DMG Cape fourrure Arvens Platine 2 Runild 0 Scienctes Mage Templis 0 Invocateur 2 Larcin 1 Potionniste 1 Compétences Force Dextérité Mental Perception Charisme Monk - Bourrin Acrobatie - Matrix Arcaniste - Amplification Chasseur - Menace Intelligence - Efficacité - Redirection Sagesse Volonté - Résistance Potter + Equipement Armes 2 Poings Os Dragon court 2d12 +8 + 15 DMG Contondant, Feu, Foudre (Magie) Matériau Os (légendaire) (7 DMG) Gemme Magie Dégâts 8 Mod 8 Effets (Tout) Folie Meurtrière Après un meurtre, 1d20 + Mental(Résistance) > 15 pour doubler les dégâts de la prochaine attaque, sinon vous subissez les dégâts du matériau (sans résistance). Cette arme demande du sang. Armures Armure Os Dragon Intermédiaire 11 AC + 40 DR Invulnérable Foudre/Feu Résistance Contondant, Feu/Foudre Désavantage Dextérité(Discrétion) & Magie en combat Matériau Os (légendaire) (8 AC, 40 DR) Modificateur +Dextérité AC Renforcement A chaque fois que vous perdez des HP, ils s'ajoutent à la DR jusqu'à la fin du combat Vous avez l'impression que les os de Bayle vont se refermer sur vous à tout instant pour vous tuer. Cape Résistance Ténèbres, Foudre Elétiste Sort à 1 crystal ne le consomme pas Matériau Fourrure Tapis de poils qui tient chaud Invocations Elementaire I Elémentaire I Elémentaire (Magique), Medium Level 5 Vie 30 Armure 12 +5 Coût 25 Mêlée (2d10) +5 Magie (2d4) * 4 (-5HP par attaque) Explosion (1 Token) 50 (suicide) Soins dés de magie de l'invocateur Elementaire II Elémentaire II Elémentaire (Magique), Medium Level 10 Vie 60 Armure 8 +15 Coût 50 Mêlée (2d8 +4) +10 Magie (2d6) * 5 (-10HP par attaque) Explosion (1 Token) 80 (suicide) Soins dés de magie de l'invocateur Elementaire III Elémentaire III Elémentaire (Magique), Medium Level 15 Vie 120 Armure 4 +30 Coût 100 Mêlée (2d6 +8) +20 Magie (2d10) * 6 (-20HP par attaque) Explosion (1 Token) 140 (suicide) Soins dés de magie de l'invocateur Nom Coût AC DR HP Léger Lourd Magie Bigard - 20 2 50 2d8 + 12 - 20(1d10) L'élémentaire n'a pas besoin de jet pour être invoqué dans un lieu safe. On part du principe que les dés de magie font le maximum à chaque fois, il faut consommer le nombre de crystaux pour atteindre la valeur souhaité. A chaque réveil, après la régénération des crystaux, l'élémentaire consomme son range en crystal pour rester présent (1-3). 1 seul élémentaire invocable en même temps. Inventaire Poids maximum : 40kg Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) 3 Armes 12.5 3 Armures 31 Connaissances Arek Dara Haelrak Hazdaim Dieu Dormant Billy Perseus Bryumnes Einar Chlorys Zaledra Banque 2 poings Court 2d12 + 7 DMG VS Invocations Contondant Matériau Titane (7 DMG) Léger Utiliser une arme Courte en plus Des gants de boxe, sans la mousse, et avec du métal à la place 2 poings Gammoth Court 2d12 + 6 DMG Contondant, Glace Matériau Os (rare) (6 DMG) Léger Utiliser une arme Courte en plus Vous ne savez pas si vos mains sont froides à cause de la magie de glace, ou parce que vous fistez les restes d'un corps 2 poings Sharah Court (lourd) 1d12 + 18 DMG VS Mythiques Contondant (Air) Matériau Adamantite (20 DMG) Revêtement Or Gemme Crystal I Dégâts -2 Mod 0 Effets Air Léger Utiliser une arme Courte en plus Aide les enfants à s'endormir Armure d'écailles Intermédiaire 13 AC + 20 DR Résistances Conditions, Feu Désavantage Dextérité(Discrétion) & Magies en combat Matériau Ecailles (rare) (10 AC, 20 DR) Modificateur +Dextérité AC Vous ressemblez à un sac à main en peau de crocodile. Armure de mailles Intermédiaire 16 AC + 18 DR Impossible Dextérité(Discrétion) & Magie en combat Matériau Mailles Fer (13 AC, 18 DR) Modificateur +Dextérité AC Armure en métal souple avec des trous",
       "plugins": [
         "obsidian-5e-statblocks"
       ],
@@ -2056,20 +2051,20 @@
       ],
       "deps": {
         "links": [
-          "Jeu/Règles 2.0/Compétences/Force.md",
-          "Jeu/Règles 2.0/Compétences/Dextérité.md",
-          "Jeu/Règles 2.0/Compétences/Mental.md",
-          "Jeu/Règles 2.0/Compétences/Perception.md",
-          "Jeu/Règles 2.0/Compétences/Charisme.md",
+          "Jeu/Règles/Compétences/Attributs/Force.md",
+          "Jeu/Règles/Compétences/Attributs/Dextérité.md",
+          "Jeu/Règles/Compétences/Attributs/Mental.md",
+          "Jeu/Règles/Compétences/Attributs/Perception.md",
+          "Jeu/Règles/Compétences/Attributs/Charisme.md",
           "Jeu/Règles/Combat/Armes.md",
-          "Jeu/Règles/Statuts/Propriétés.md",
           "Jeu/Règles/Combat/Armures.md",
-          "Jeu/Règles/Statuts/Conditions.md",
           "Jeu/Sessions du Masque/Joueurs/Arek.md",
           "Jeu/Sessions du Masque/Joueurs/Dara.md",
           "Jeu/Sessions du Masque/Joueurs/Haelrak.md",
           "Jeu/Sessions du Masque/Joueurs/Hazdaim.md",
-          "0_Private/Billy.md"
+          "0_Private/Billy.md",
+          "Jeu/Règles/Statuts/Propriétés.md",
+          "Jeu/Règles/Statuts/Conditions.md"
         ],
         "embeds": [
           "Jeu/Règles/Statuts/Propriétés.md",
@@ -2090,15 +2085,15 @@
           "Jeu/Règles/Statuts/Propriétés.md#Léger"
         ]
       },
-      "depsKey": "A Jeu/Règles/Statuts/Propriétés.md#Léger leger\nE Jeu/Règles/Statuts/Conditions.md 1795179271131 e\nE Jeu/Règles/Statuts/Propriétés.md 1793965782276 e\nE Jeu/Sessions du Masque/Npcs/Elementaire I.md 1795083550339 e\nE Jeu/Sessions du Masque/Npcs/Elementaire II.md 1795083562327 e\nE Jeu/Sessions du Masque/Npcs/Elementaire III.md 1795083567746 e\nL 0_Private/Billy.md 1 -\nL Jeu/Règles 2.0/Compétences/Charisme.md 1 e\nL Jeu/Règles 2.0/Compétences/Dextérité.md 1 e\nL Jeu/Règles 2.0/Compétences/Force.md 1 e\nL Jeu/Règles 2.0/Compétences/Mental.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception.md 1 e\nL Jeu/Règles/Combat/Armes.md 1 e\nL Jeu/Règles/Combat/Armures.md 1 e\nL Jeu/Règles/Statuts/Conditions.md 1 e\nL Jeu/Règles/Statuts/Propriétés.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Arek.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Dara.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Haelrak.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Hazdaim.md 1 e\nU Bryumnes \nU Chlorys \nU Einar \nU Perseus \nU Zaledra \nU aerethios/docs/Bestiaire/Planaires/Dieux/Dieux "
+      "depsKey": "A Jeu/Règles/Statuts/Propriétés.md#Léger leger\nE Jeu/Règles/Statuts/Conditions.md 1795179271131 e\nE Jeu/Règles/Statuts/Propriétés.md 1793965782276 e\nE Jeu/Sessions du Masque/Npcs/Elementaire I.md 1795083550339 e\nE Jeu/Sessions du Masque/Npcs/Elementaire II.md 1795083562327 e\nE Jeu/Sessions du Masque/Npcs/Elementaire III.md 1795083567746 e\nL 0_Private/Billy.md 1 -\nL Jeu/Règles/Combat/Armes.md 1 e\nL Jeu/Règles/Combat/Armures.md 1 e\nL Jeu/Règles/Compétences/Attributs/Charisme.md 1 e\nL Jeu/Règles/Compétences/Attributs/Dextérité.md 1 e\nL Jeu/Règles/Compétences/Attributs/Force.md 1 e\nL Jeu/Règles/Compétences/Attributs/Mental.md 1 e\nL Jeu/Règles/Compétences/Attributs/Perception.md 1 e\nL Jeu/Règles/Statuts/Conditions.md 1 e\nL Jeu/Règles/Statuts/Propriétés.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Arek.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Dara.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Haelrak.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Hazdaim.md 1 e\nU Bryumnes \nU Chlorys \nU Einar \nU Perseus \nU Zaledra \nU aerethios/docs/Bestiaire/Planaires/Dieux/Dieux "
     },
     "Jeu/Sessions du Masque/Joueurs/Old/Zveindel.md": {
       "links": [
-        "/Jeu/Regles 2.0/Competences/Force",
-        "/Jeu/Regles 2.0/Competences/Dexterite",
-        "/Jeu/Regles 2.0/Competences/Mental",
-        "/Jeu/Regles 2.0/Competences/Perception",
-        "/Jeu/Regles 2.0/Competences/Charisme",
+        "/Jeu/Regles 2.0/Competences/Force-2",
+        "/Jeu/Regles 2.0/Competences/Dexterite-2",
+        "/Jeu/Regles 2.0/Competences/Mental-2",
+        "/Jeu/Regles 2.0/Competences/Perception-2",
+        "/Jeu/Regles 2.0/Competences/Charisme-2",
         "/Jeu/Regles/Combat/Armes",
         "/Jeu/Regles/Combat/Armures",
         "/Jeu/Sessions du Masque/Joueurs/Arek",
@@ -2108,7 +2103,7 @@
         "/Jeu/Sessions du Masque/Joueurs/Hazdaim",
         "/Jeu/Sessions du Masque/Joueurs/Leoric"
       ],
-      "text": "Niveau : 10 Arvens Runild Scienctes Templis Argent 2 - Archimage - Attributs Combat 55 points à mettre au niveau 1 (min 7, max 14) +1 points par niveau sauf les niveaux 1, 5, 10, 15 et 20 Force Dextérité Mental Perception Charisme 10 12 16 16 8 0 +1 +3 +3 -1 Magie Maîtrise : 3 Crystaux : 14 Air Eau Roche Feu Foudre Lumière Ténèbres 7 6 8 12 - 7 - 1d6 +2 1d6 +2 1d6 +2 1d8 +2 - 1d6 +2 - Compétences Force Dextérité Mental Perception Charisme Acrobatie - Matrix Intelligence - Efficacité Chasseur Assassin Sagesse Spiritisme - Exorciste Volonté - Résistance - Imperturbable Survivant - Créatures - Plantes Potter + - Troisième oeil + - Equipement Armes Court 1 Main 2 Mains Haste Distance 3 0 0 0 0 +1 0 0 0 0 Arme Dégâts Poids (kg) Propriétés Armures Armure AC DR Enchantement Poids (kg) Dégâts Propriétés Armure Sharah Ecailles 10 +0(Dex) = 10 16(Rare) +4(Impé) = 20 Air 5 Feu 5 Eau 5 18 - Désavantage en Dextérité (Discrétion) Désavantage en Magies en combat Résistance aux conditions Cape de fourrure - - - 1 - Les sorts croitistes à 1 crystal ne le consomme pas Inventaire Poids maximum : 40+60 = 98kg Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) 2 Armures 19 Connaissances Arek Dara Haelrak Halfdan Hazdaim Léoric Dieu Dormant Billy Bryumnes Einar Chlorys Zaledra",
+      "text": "Niveau : 10 Arvens Runild Scienctes Templis Argent 2 - Archimage - Attributs Combat 55 points à mettre au niveau 1 (min 7, max 14) +1 points par niveau sauf les niveaux 1, 5, 10, 15 et 20 Force Dextérité Mental Perception Charisme 10 12 16 16 8 0 +1 +3 +3 -1 Magie Maîtrise : 3 Crystaux : 14 Air Eau Roche Feu Foudre Lumière Ténèbres 7 6 8 12 - 7 - 1d6 +2 1d6 +2 1d6 +2 1d8 +2 - 1d6 +2 - Compétences Force-2 Dextérité-2 Mental-2 Perception-2 Charisme-2 Acrobatie - Matrix Intelligence - Efficacité Chasseur Assassin Sagesse Spiritisme - Exorciste Volonté - Résistance - Imperturbable Survivant - Créatures - Plantes Potter + - Troisième oeil + - Equipement Armes Court 1 Main 2 Mains Haste Distance 3 0 0 0 0 +1 0 0 0 0 Arme Dégâts Poids (kg) Propriétés Armures Armure AC DR Enchantement Poids (kg) Dégâts Propriétés Armure Sharah Ecailles 10 +0(Dex) = 10 16(Rare) +4(Impé) = 20 Air 5 Feu 5 Eau 5 18 - Désavantage en Dextérité (Discrétion) Désavantage en Magies en combat Résistance aux conditions Cape de fourrure - - - 1 - Les sorts croitistes à 1 crystal ne le consomme pas Inventaire Poids maximum : 40+60 = 98kg Force > 10 : 40 + (Force Modificateur x 10) Force < 10 : 40 + (Force Modificateur x 2) Qty Nom Poids (kg) 2 Armures 19 Connaissances Arek Dara Haelrak Halfdan Hazdaim Léoric Dieu Dormant Billy Bryumnes Einar Chlorys Zaledra",
       "plugins": [],
       "assets": [
         "C:\\Users\\hfr\\Documents\\Vaults\\Aerethios\\Images\\zveindel.png"
@@ -2117,11 +2112,11 @@
       "deps": {
         "links": [
           "Notes/Scienctes.md",
-          "Jeu/Règles 2.0/Compétences/Force.md",
-          "Jeu/Règles 2.0/Compétences/Dextérité.md",
-          "Jeu/Règles 2.0/Compétences/Mental.md",
-          "Jeu/Règles 2.0/Compétences/Perception.md",
-          "Jeu/Règles 2.0/Compétences/Charisme.md",
+          "Jeu/Règles 2.0/Compétences/Force-2.md",
+          "Jeu/Règles 2.0/Compétences/Dextérité-2.md",
+          "Jeu/Règles 2.0/Compétences/Mental-2.md",
+          "Jeu/Règles 2.0/Compétences/Perception-2.md",
+          "Jeu/Règles 2.0/Compétences/Charisme-2.md",
           "Jeu/Règles/Combat/Armes.md",
           "Jeu/Règles/Combat/Armures.md",
           "Jeu/Sessions du Masque/Joueurs/Arek.md",
@@ -2145,7 +2140,7 @@
         ],
         "anchors": []
       },
-      "depsKey": "E Images/zveindel.png 1775225629876 -\nL 0_Private/Billy.md 1 -\nL Jeu/Règles 2.0/Compétences/Charisme.md 1 e\nL Jeu/Règles 2.0/Compétences/Dextérité.md 1 e\nL Jeu/Règles 2.0/Compétences/Force.md 1 e\nL Jeu/Règles 2.0/Compétences/Mental.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception.md 1 e\nL Jeu/Règles/Combat/Armes.md 1 e\nL Jeu/Règles/Combat/Armures.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Arek.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Dara.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Haelrak.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Hazdaim.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Léoric.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Old/Halfdan.md 1 e\nL Notes/Scienctes.md 1 -\nU Bryumnes \nU Chlorys \nU Einar \nU Zaledra \nU aerethios/docs/Bestiaire/Planaires/Dieux/Dieux \nU aerethios/docs/Jeu/Règles/Compétences/Compétences de Maisons/Arvens "
+      "depsKey": "E Images/zveindel.png 1775225629876 -\nL 0_Private/Billy.md 1 -\nL Jeu/Règles 2.0/Compétences/Charisme-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Dextérité-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Force-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Mental-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception-2.md 1 e\nL Jeu/Règles/Combat/Armes.md 1 e\nL Jeu/Règles/Combat/Armures.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Arek.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Dara.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Haelrak.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Hazdaim.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Léoric.md 1 e\nL Jeu/Sessions du Masque/Joueurs/Old/Halfdan.md 1 e\nL Notes/Scienctes.md 1 -\nU Bryumnes \nU Chlorys \nU Einar \nU Zaledra \nU aerethios/docs/Bestiaire/Planaires/Dieux/Dieux \nU aerethios/docs/Jeu/Règles/Compétences/Compétences de Maisons/Arvens "
     },
     "Jeu/Sessions du Masque/Npcs/Elementaire I.md": {
       "links": [],
@@ -2560,131 +2555,13 @@
       },
       "depsKey": ""
     },
-    "Jeu/Règles 2.0/Compétences/Charisme.md": {
-      "links": [
-        "/Jeu/Regles 2.0/Regles de base",
-        "/Jeu/Regles 2.0/Creation et niveaux"
-      ],
-      "text": "Les compétences sont des passifs et des actions sans lien avec une arme. Les techniques d'arme sont des styles. Seule la valeur de base de l'attribut compte : les bonus externes ne débloquent pas de compétence. Principales 1 tous les 5 points d'attribut (5, 10, 15, 20). Une principale est une maîtrise : +2 aux jets 1d20 de sa situation. Voir Règles de base > Jets de compétence. Compétence Situation Persuasion Convaincre, négocier, apaiser Tromperie Mensonge, déguisement, bluff Intimidation Peur, menace, rapport de force Représentation Art, musique, comédie, inspirer une foule Secondaires 1 tous les 3 points d'attribut (3, 6, 9, 12, 15, 18), puis au-delà de 20 (21, 24, 27, 30, 33, 36). Voir Création et niveaux > Au-delà de 20. Seulement celles des principales possédées, dans n'importe quel ordre. Une secondaire est une expertise : en plus de son effet, +1 aux jets de sa principale (jusqu'à +5 avec la principale et ses 3 secondaires). Principale Secondaire Type Description Persuasion Apaisement Action Bonus Une entité perd son état agressif jusqu'à son prochain tour, ou subit un désavantage à sa prochaine action offensive. Non cumulable avec Encouragement. Encouragement Action Bonus Une entité a un avantage à son prochain jet. Non cumulable avec Apaisement. Médiation Réaction Lorsqu'une créature attaque, vous pouvez détourner son attaque vers une autre créature proche d'elle. 1d20 + Charisme(Persuasion) >= 10 + Mental(Volonté) de la cible. Trêve Action Deux créatures ne peuvent pas s'attaquer jusqu'au début de votre prochain tour. 1d20 + Charisme(Persuasion) >= 10 + Mental(Volonté) de chaque cible. Intimidation Défi Action Bonus Si la créature désignée attaque une autre cible que vous, elle a un désavantage. Terreur Passif Les créatures dont Mental(Volonté) est inférieur à votre Charisme(Intimidation) ne vous choisissent pas comme première cible tant qu'une autre menace existe. Soumission Passif Lorsqu'un ennemi meurt ou abandonne, les créatures proches de niveau inférieur dont Mental(Volonté) est inférieur à votre Charisme(Intimidation) fuient ou se rendent. Regard noir Action Bonus Une créature proche perd son Action Bonus. 1d20 + Charisme(Intimidation) >= 10 + Mental(Volonté) de la cible. Représentation Coordination Réaction Lorsqu'un allié proche rate un jet, ajoutez votre Charisme(Représentation) à son jet. Formation Passif Si au moins un allié est à 2m ou moins de vous, vous et ces alliés gagnez +2 AC (non cumulable entre plusieurs Formations). Inspiration Action Une condition négative que vous subissez devient un bonus équivalent jusqu'à la fin de votre prochain tour. Ralliement Action Bonus Transférez une condition négative d'un allié vers vous. Tromperie Diversion Action Bonus Une créature détourne son attention de vous vers un allié de votre choix jusqu'au prochain tour. Faux espoir Action Bonus Une cible croit qu'une action ou un événement lui est favorable : désavantage à sa prochaine action offensive. Manipulation Action Une fois par tour, transférez une condition entre deux entités, consentantes ou non, si la situation le permet. Mortel Réaction Une fois par combat, en tombant à 0 énergie, simulez le coma pour perdre l'attention des ennemis. Vous vous relevez quand vous le souhaitez. Finales Au niveau 10, s'il s'agit de l'attribut le plus élevé, le joueur en choisit 1. Au niveau 20, il en choisit une deuxième ou annule 1 effet négatif de celle qu'il possède. Compétence Description Veinard + Utilisez 1 token pour transformer un échec en réussite. - Vous ne pouvez pas utiliser vos tokens pour éviter le coma. Epicentre + Les alliés proches bénéficient de vos réussites critiques. - Les effets négatifs que vous subissez sont doublés. Tyran Par défaut, les créatures faibles évitent de vous attaquer et les créatures puissantes vous prennent pour cible. Utilisez 1 token pour inverser cet effet pour le combat en cours. Symbole Votre parole peut créer un engagement magique ou social (serment, promesse, pacte). Celui qui le rompt volontairement subit une pénalité. S'il est contraint et ne peut pas tenir parole, il n'est pas pénalisé. Utilisez 4 tokens pour créer cet engagement.",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [
-          "Jeu/Règles 2.0/Règles de base.md",
-          "Jeu/Règles 2.0/Création et niveaux.md"
-        ],
-        "embeds": [],
-        "unresolved": [],
-        "anchors": [
-          "Jeu/Règles 2.0/Règles de base.md#Jets de compétence",
-          "Jeu/Règles 2.0/Création et niveaux.md#Au-delà de 20"
-        ]
-      },
-      "depsKey": "A Jeu/Règles 2.0/Création et niveaux.md#Au-delà de 20 au-dela-de-20\nA Jeu/Règles 2.0/Règles de base.md#Jets de compétence jets-de-competence\nL Jeu/Règles 2.0/Création et niveaux.md 1 e\nL Jeu/Règles 2.0/Règles de base.md 1 e"
-    },
-    "Jeu/Règles 2.0/Compétences/Dextérité.md": {
-      "links": [
-        "/Jeu/Regles 2.0/Regles de base",
-        "/Jeu/Regles 2.0/Creation et niveaux"
-      ],
-      "text": "Les compétences sont des passifs et des actions sans lien avec une arme. Les techniques d'arme sont des styles. Seule la valeur de base de l'attribut compte : les bonus externes ne débloquent pas de compétence. Principales 1 tous les 5 points d'attribut (5, 10, 15, 20). Une principale est une maîtrise : +2 aux jets 1d20 de sa situation. Voir Règles de base > Jets de compétence. Compétence Situation Acrobaties Mobilité, esquive, équilibre, sauts périlleux Assassin Attaque surprise Discrétion Se cacher, bouger silencieusement Escamotage Vol, crochetage, tours de passe-passe Secondaires 1 tous les 3 points d'attribut (3, 6, 9, 12, 15, 18), puis au-delà de 20 (21, 24, 27, 30, 33, 36). Voir Création et niveaux > Au-delà de 20. Seulement celles des principales possédées, dans n'importe quel ordre. Une secondaire est une expertise : en plus de son effet, +1 aux jets de sa principale (jusqu'à +5 avec la principale et ses 3 secondaires). Principale Secondaire Type Description Acrobaties Dérobade Action Bonus Jusqu'au début de votre prochain tour, les attaques d'opportunité contre vous échouent. Réception Réaction Après avoir été projeté ou être tombé, vous retombez sur vos pieds et ignorez les effets de renversement. Voltige Passif Se relever, grimper ou franchir un obstacle ne coûte pas de déplacement supplémentaire. Assassin Coup précis Passif Une attaque surprise ignore la résistance de la cible (pas l'immunité ni l'absorption). Exécution Action Bonus Contre une cible surprise, effectuez immédiatement une seconde attaque si la première touche. Cette seconde attaque ne bénéficie plus de la surprise. Disparition Passif Après avoir tué une cible surprise, vous pouvez utiliser Discrétion gratuitement. Discrétion Embuscade Réaction Si un ennemi s'approche de vous, vous pouvez lui faire une attaque d'opportunité. Repli Action Bonus Après une attaque, vous pouvez immédiatement vous déplacer de quelques mètres sans déclencher d'attaque d'opportunité. Silencieux Passif Vos déplacements ne produisent aucun bruit perceptible tant que vous ne courez pas ou n'attaquez pas. Escamotage Dissimulation Passif Les petits objets cachés sur vous ne peuvent pas être découverts. Main légère Passif Un échec de larcin ne révèle pas votre présence. Ne fonctionne qu'une seule fois par cible. Opportuniste Réaction Lorsqu'une créature proche rate une attaque, échangez son arme avec une arme de même type que vous tenez. S'applique également aux boss s'ils font un échec critique. 1d20 + Dextérité(Escamotage) >= AC de la cible. Impossible avec une arme à 2 mains ou une arme à distance lourde. Finales Au niveau 10, s'il s'agit de l'attribut le plus élevé, le joueur en choisit 1. Au niveau 20, il en choisit une deuxième ou annule 1 effet négatif de celle qu'il possède. Compétence Description Fantôme + Les attaques surprises et d'opportunité contre vous échouent automatiquement. + Vous pouvez traverser les espaces occupés par des ennemis. - Votre armure ne peut contenir aucun matériau lourd. Fatality + Après avoir porté le coup de grâce à un ennemi, votre prochaine attaque de ce combat est critique. Si elle ne touche pas, le critique est perdu. - Tant que vous n'avez pas porté de coup de grâce durant ce combat, vous perdez les bonus des attaques surprises, d'opportunité et dans le dos une fois repéré. Ballet + Chaque attaque qui vous rate vous donne +1 AC, jusqu'à +5. Le bonus disparaît dès qu'une attaque vous touche ou à la fin du combat. - Vous ne pouvez pas porter de bouclier.",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [
-          "Jeu/Règles 2.0/Règles de base.md",
-          "Jeu/Règles 2.0/Création et niveaux.md"
-        ],
-        "embeds": [],
-        "unresolved": [],
-        "anchors": [
-          "Jeu/Règles 2.0/Règles de base.md#Jets de compétence",
-          "Jeu/Règles 2.0/Création et niveaux.md#Au-delà de 20"
-        ]
-      },
-      "depsKey": "A Jeu/Règles 2.0/Création et niveaux.md#Au-delà de 20 au-dela-de-20\nA Jeu/Règles 2.0/Règles de base.md#Jets de compétence jets-de-competence\nL Jeu/Règles 2.0/Création et niveaux.md 1 e\nL Jeu/Règles 2.0/Règles de base.md 1 e"
-    },
-    "Jeu/Règles 2.0/Compétences/Force.md": {
-      "links": [
-        "/Jeu/Regles 2.0/Regles de base",
-        "/Jeu/Regles 2.0/Creation et niveaux"
-      ],
-      "text": "Les compétences sont des passifs et des actions sans lien avec une arme. Les techniques d'arme sont des styles. Seule la valeur de base de l'attribut compte : les bonus externes ne débloquent pas de compétence. Principales 1 tous les 5 points d'attribut (5, 10, 15, 20). Une principale est une maîtrise : +2 aux jets 1d20 de sa situation. Voir Règles de base > Jets de compétence. Compétence Situation Athlétisme Déplacement de soi-même Brutalité Capacité de destruction Endurance Résistance aux dégâts et contraintes physiques Lutteur Contrôle de créatures Secondaires 1 tous les 3 points d'attribut (3, 6, 9, 12, 15, 18), puis au-delà de 20 (21, 24, 27, 30, 33, 36). Voir Création et niveaux > Au-delà de 20. Seulement celles des principales possédées, dans n'importe quel ordre. Une secondaire est une expertise : en plus de son effet, +1 aux jets de sa principale (jusqu'à +5 avec la principale et ses 3 secondaires). Principale Secondaire Type Description Athlétisme Momentum Action Augmente vos dégâts du nombre de mètres parcourus. Si vous finissez votre tour sans attaquer et en ayant dépensé tout vos points de mouvement, votre distance de déplacement au tour suivant est doublé Mule Passif Ajoute Force(Athlétisme) aux PI maximum. Rattrapage Réaction Lorsque vous tombez ou êtes poussé, vous pouvez tenter de vous rattraper avant la chute. Brutalité Destructeur Passif Permet de casser ce qui ne devrait pas l'être (avec confirmation du MJ). Fracasseur Passif Double les dégâts contre les objets et structures. Briseur Action Appliquez une blessure légère à une cible sans baisser son énergie. Si elle a déjà une blessure légère, la transforme en blessure grave. Ne peut se faire qu'une fois par cible. Endurance Encaisser Réaction Une fois par combat, les dégâts d'un coup sont retirés de votre énergie à la fin de votre prochain tour (la blessure éventuelle est calculée à ce moment). Impénétrable Action Bonus Gagnez une résistance physique que vous n'avez pas (Contondant, Perforant ou Tranchant) jusqu'à votre prochain tour. Inébranlable Passif Les déplacements forcés et renversements sont ignorés si votre Force(Endurance) est supérieure ou égale à la Force de l'adversaire. Lutteur Contre-Lutte Réaction Lorsqu'une créature tente de vous agripper, vous pouvez directement utiliser Projection pour l'éloigner, sans lui infliger de dégâts. Étreinte Action Bonus Maintient une créature et lui inflige Force(Lutteur) dégâts au début de chacun de ses tours. Vous ne pouvez rien faire d'autre que vous déplacer tant que vous la maintenez. Pour sortir : 1d20 + Force(Athlétisme) >= 10 + Force(Lutteur) de celui qui tient. Projection Action Lancez une créature maintenue : elle subit 2d10 + Force(Lutteur) dégâts Contondants, sans jet pour toucher. Si elle heurte une autre créature, celle-ci subit la moitié des dégâts. Finales Au niveau 10, s'il s'agit de l'attribut le plus élevé, le joueur en choisit 1. Au niveau 20, il en choisit une deuxième ou annule 1 effet négatif de celle qu'il possède. Compétence Description Cafard + Vous ne tombez plus dans le comas après 3 blessures. - Si vous tirez 2 fois la même blessure légère, elle devient grave. - Si vous tirez 2 fois la même blessure grave, elle devient une cicatrice. Berserker + Chaque blessure que vous portez ajoute +5 dégâts fixes à vos attaques. - Tant que vous avez une blessure, vous ne pouvez ni fuir, ni Se concentrer, ni utiliser Esquive. Colosse + Les dégâts de chaque coup que vous subissez sont réduits de votre modificateur de Force, après votre défense. - Votre déplacement est divisé par 2 et Course est impossible.",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [
-          "Jeu/Règles 2.0/Règles de base.md",
-          "Jeu/Règles 2.0/Création et niveaux.md"
-        ],
-        "embeds": [],
-        "unresolved": [],
-        "anchors": [
-          "Jeu/Règles 2.0/Règles de base.md#Jets de compétence",
-          "Jeu/Règles 2.0/Création et niveaux.md#Au-delà de 20"
-        ]
-      },
-      "depsKey": "A Jeu/Règles 2.0/Création et niveaux.md#Au-delà de 20 au-dela-de-20\nA Jeu/Règles 2.0/Règles de base.md#Jets de compétence jets-de-competence\nL Jeu/Règles 2.0/Création et niveaux.md 1 e\nL Jeu/Règles 2.0/Règles de base.md 1 e"
-    },
-    "Jeu/Règles 2.0/Compétences/Mental.md": {
-      "links": [
-        "/Jeu/Regles 2.0/Regles de base",
-        "/Jeu/Regles 2.0/Creation et niveaux"
-      ],
-      "text": "Les compétences sont des passifs et des actions sans lien avec une arme. Les dégâts des sorts passent par les Maniements magiques. Seule la valeur de base de l'attribut compte : les bonus externes ne débloquent pas de compétence. Principales 1 tous les 5 points d'attribut (5, 10, 15, 20). Une principale est une maîtrise : +2 aux jets 1d20 de sa situation. Voir Règles de base > Jets de compétence. Compétence Situation Arcanes Connaissance, fusion et efficacité des magies Médecine Soigner, diagnostiquer, connaître le corps Religion Cultes, divinités et phénomènes planaires Volonté Contrôle intérieur et résistance mentale Secondaires 1 tous les 3 points d'attribut (3, 6, 9, 12, 15, 18), puis au-delà de 20 (21, 24, 27, 30, 33, 36). Voir Création et niveaux > Au-delà de 20. Seulement celles des principales possédées, dans n'importe quel ordre. Une secondaire est une expertise : en plus de son effet, +1 aux jets de sa principale (jusqu'à +5 avec la principale et ses 3 secondaires). Principale Secondaire Type Description Arcanes Amplification Action Renforcez le sort d'un allié proche qui utilise une magie que vous possédez : son P maximum augmente de la moitié de votre niveau dans cette magie. Vous payez l'énergie des P ajoutés. Ancrage Action Bonus Un sort que vous avez lancé ce tour persiste 1 tour : ses effets s'appliquent une seconde fois. Un sort d'attaque n'inflige que ses dégâts fixes la seconde fois. Catalyse Passif Vos catalyseurs ont 1 charge de plus par jour. Efficacité Passif Un sort raté vous rend la moitié de l'énergie dépensée. Redirection Réaction Redirigez entièrement ou partiellement, dans les 10m autour de vous, un sort qui vous vise. 1d20 + Mental(Arcanes) >= 10 + P du sort. Le résultat sont les dégâts que vous rediriger, le reste vous atteint quand même. Ricochet Passif Lorsqu'un sort d'attaque touche, vous pouvez le propager à une autre cible à portée en payant la moitié de son coût. Nouveau jet contre son AC. S'il touche, il peut être propagé de nouveau. Médecine Insensible Passif Les handicaps des blessures légères ne s'appliquent pas à vous. Religion Exorciste Action Renvoie une entité planaire dans l'ombre pendant 1 tour, où elle ne peut plus vous faire de mal. 1d20 + Mental(Religion) >= puissance de l'entité (5 à 30). Pactisant Action Invoque une entité planaire avec laquelle vous avez conclu un pacte. Elle peut refuser si elle est plus puissante que vous. Pièges magiques Passif Impossible de tomber dans un piège magique. Volonté Méditation Passif Se concentrer rend 5 + Mental(Volonté) énergie au lieu de 5. Dernier souffle Réaction Lorsqu'un coup rompt votre concentration, payez 5 énergie pour la garder. Imperturbable Passif Vous pouvez vous déplacer et utiliser une Réaction sans rompre Se concentrer. Esprit d'acier Réaction Avantage contre les effets mentaux. Finales Au niveau 10, s'il s'agit de l'attribut le plus élevé, le joueur en choisit 1. Au niveau 20, il en choisit une deuxième ou annule 1 effet négatif de celle qu'il possède. Compétence Description Archimage + Vous pouvez fusionner 2 magies d'une seule main, ou 3 magies avec les deux. Une fusion de 3 magies a les 3 types : la cible doit résister aux 3 pour subir / 2. - Le tour où vous lancez une fusion, vous ne pouvez rien faire d'autre. Plus ultra + Une fois par repos long, un sort d'attaque touche automatiquement et ses dés comptent comme maximum. - Vous subissez la moitié des dégâts infligés (vos défenses s'appliquent). Cette attaque ne peut pas vous faire tomber dans le coma. Potter + Les dés de vos sorts qui tombent sous la moitié de leur valeur maximum comptent comme la moitié (un d8 à 1, 2 ou 3 compte 4). - Si la cible résiste à la magie utilisée, tous les dégâts sont annulés.",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [
-          "Jeu/Règles 2.0/Règles de base.md",
-          "Jeu/Règles 2.0/Création et niveaux.md"
-        ],
-        "embeds": [],
-        "unresolved": [],
-        "anchors": [
-          "Jeu/Règles 2.0/Règles de base.md#Jets de compétence",
-          "Jeu/Règles 2.0/Création et niveaux.md#Au-delà de 20"
-        ]
-      },
-      "depsKey": "A Jeu/Règles 2.0/Création et niveaux.md#Au-delà de 20 au-dela-de-20\nA Jeu/Règles 2.0/Règles de base.md#Jets de compétence jets-de-competence\nL Jeu/Règles 2.0/Création et niveaux.md 1 e\nL Jeu/Règles 2.0/Règles de base.md 1 e"
-    },
-    "Jeu/Règles 2.0/Compétences/Perception.md": {
-      "links": [
-        "/Jeu/Regles 2.0/Regles de base",
-        "/Jeu/Regles 2.0/Competences/Perception",
-        "/Jeu/Regles 2.0/Creation et niveaux"
-      ],
-      "text": "Les compétences sont des passifs et des actions sans lien avec une arme. Les techniques d'arme sont des styles. Seule la valeur de base de l'attribut compte : les bonus externes ne débloquent pas de compétence. Principales 1 tous les 5 points d'attribut (5, 10, 15, 20). Une principale est une maîtrise : +2 aux jets 1d20 de sa situation. Voir Règles de base > Jets de compétence. Compétence Situation Métier Savoir-faire propre au personnage (voir Métier) Perception Détection proche, repérer un danger Perspicacité Lire une créature, exploiter ses faiblesses (dont Analyser) Survie Exploiter le terrain, pister, s'orienter Secondaires 1 tous les 3 points d'attribut (3, 6, 9, 12, 15, 18), puis au-delà de 20 (21, 24, 27, 30, 33, 36). Voir Création et niveaux > Au-delà de 20. Seulement celles des principales possédées, dans n'importe quel ordre. Une secondaire est une expertise : en plus de son effet, +1 aux jets de sa principale (jusqu'à +5 avec la principale et ses 3 secondaires). Principale Secondaire Type Description Perception Menace Passif Pas besoin de jet pour savoir qu'un danger immédiat vous menace. Pièges Passif Impossible de tomber dans un piège physique. Vigilance Réaction Lorsqu'une créature entre dans votre champ de vision, vous agissez avant le premier tour et avez l'effet de surprise. Perspicacité Anticipation Réaction Une créature que vous venez d'Analyser a un désavantage contre vous pour ce tour. Chemin parfait Action Bonus Une créature Analysée ne peut plus vous faire d'attaque surprise, dans le dos ou d'opportunité pour le reste du combat. Faille Passif Ajoute Perception(Perspicacité) aux dégâts contre une créature Analysée. Survie Ami de la nature Action Bonus Utilisez un élément de décor pendant une attaque pour augmenter ses dégâts de Perception(Survie). Grand pas Passif Après avoir passé un tour sur un terrain, vous ignorez tous ses malus. High Ground Passif Être plus haut qu'une créature augmente vos dégâts de Perception(Survie) contre elle. Métier Une principale propre à chaque personnage, choisie à la création avec le MJ selon son métier ou son passé (architecte, marin, médecin de rue, ...). Ses secondaires sont créées sur mesure, avec le MJ, au moment où elles sont débloquées. Elles suivent les mêmes règles : un effet et +1 aux jets de Métier. Métier : Architecte. Situation : bâtiments, matériaux, structures. Secondaires possibles : Matériaux (identifier un matériau et sa provenance), Bâtisseur (reconnaître l'auteur ou l'époque d'un ouvrage), Point faible (repérer où une structure cédera), Passages secrets (deviner l'emplacement d'une pièce ou d'un passage caché). Finales Au niveau 10, s'il s'agit de l'attribut le plus élevé, le joueur en choisit 1. Au niveau 20, il en choisit une deuxième ou annule 1 effet négatif de celle qu'il possède. Compétence Description Œil absolu + Une fois par tour, contre une cible Analysée, ignorez la DR de son bouclier ou une de ses résistances. - Vous ne pouvez attaquer que des cibles Analysées. Prémonition + Une fois par repos, demandez au MJ un événement important qui s'est déroulé ou va se dérouler dans le monde. - Si vous agissez contre cette information, vous subissez un malus. Troisième œil + Analyse toutes les créatures en début de combat. - En début de combat, annoncez l'énergie qu'il vous restera à la fin. Si vous vous trompez de plus de 5, vous perdez à nouveau l'énergie perdue pendant ce combat.",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [
-          "Jeu/Règles 2.0/Règles de base.md",
-          "Jeu/Règles 2.0/Compétences/Perception.md",
-          "Jeu/Règles 2.0/Création et niveaux.md"
-        ],
-        "embeds": [],
-        "unresolved": [],
-        "anchors": [
-          "Jeu/Règles 2.0/Règles de base.md#Jets de compétence",
-          "Jeu/Règles 2.0/Compétences/Perception.md#Métier",
-          "Jeu/Règles 2.0/Création et niveaux.md#Au-delà de 20"
-        ]
-      },
-      "depsKey": "A Jeu/Règles 2.0/Compétences/Perception.md#Métier metier\nA Jeu/Règles 2.0/Création et niveaux.md#Au-delà de 20 au-dela-de-20\nA Jeu/Règles 2.0/Règles de base.md#Jets de compétence jets-de-competence\nL Jeu/Règles 2.0/Compétences/Perception.md 1 e\nL Jeu/Règles 2.0/Création et niveaux.md 1 e\nL Jeu/Règles 2.0/Règles de base.md 1 e"
-    },
     "Jeu/Règles 2.0/Création et niveaux.md": {
       "links": [
         "/Jeu/Regles 2.0/Combat/Energie et blessures",
         "/Jeu/Regles 2.0/Combat/Maniements et styles",
         "/Jeu/Regles 2.0/Combat/Magie et crystaux",
         "/Jeu/Regles 2.0/Regles de base",
-        "/Jeu/Regles 2.0/Competences/Perception",
+        "/Jeu/Regles 2.0/Competences/Perception-2",
         "/Jeu/Regles 2.0/Creation et niveaux"
       ],
       "text": "Un personnage se crée au niveau 1 et monte jusqu'au niveau 20. Création Valeur Détail Attributs 50 points Répartis dans les 5 attributs, entre 6 et 14 chacun Énergie 31 30 + niveau, voir Énergie et blessures Compétences Selon les attributs Principales et secondaires débloquées par la valeur de chaque attribut Styles 1 Maniement + 1 style général 3 styles prêts, voir Maniements et styles Magie Non mage ou mage Voir ci-dessous Modificateur = (Attribut - 10) / 2 Magie Magies Implants Non mage 1 magie de niveau 0 (sorts P0 uniquement) 0 Mage 5 points à répartir dans 1 ou 2 magies 5 Voir Magie et crystaux > Apprentissage. Compétences Gain Principales 1 tous les 5 points d'attribut (5, 10, 15, 20) Secondaires 1 tous les 3 points d'attribut (3, 6, 9, 12, 15, 18, puis 21 à 36), seulement celles des principales possédées Une principale est une maîtrise (+2), chaque secondaire une expertise (+1) aux jets 1d20 de sa principale. Voir Règles de base > Jets de compétence. Le Métier se choisit à la création avec le MJ. Seule la valeur de base de l'attribut compte : les bonus externes ne débloquent pas de compétence. Force 13 : 2 principales de Force (5 et 10), 4 secondaires (3, 6, 9, 12). Monter de niveau Le groupe monte de niveau ensemble, en alternant histoires personnelles et avancée de la campagne. Voir Histoires personnelles. Gain À chaque niveau Paliers Attributs +1 point +2 aux niveaux 5, 10, 15 et 20 (23 points en tout). Le modificateur ne dépasse pas +5 avec les niveaux, voir Au-delà de 20 Énergie +1 maximum - Magie nombre de magies / 2 points (minimum 1), dans la moitié la plus faible Un point qui ne peut pas être placé est perdu Compétences Selon les nouveaux seuils d'attribut - Styles prêts - +1 aux niveaux 5, 10, 15 et 20 (7 au maximum) Finales - Niveau 10 : 1 finale de l'attribut le plus élevé. Niveau 20 : une deuxième, ou annuler 1 effet négatif de la première Histoires personnelles Une montée de niveau sur deux vient de l'histoire d'un personnage, l'autre de l'avancée de la campagne. Chaque histoire est l'intrigue d'un joueur, mais tout le groupe monte de niveau à la fin. Chacun son tour : les joueurs passent à tour de rôle, environ 2 histoires par personnage jusqu'au niveau 20. Les grandes lignes : le joueur remplit la fiche ci-dessous, le MJ en tire une intrigue courte (1 à 2 séances) et garde ses propres surprises. L'échec est possible : les jets restent réels. Réussie ou ratée, l'histoire fait monter le groupe de niveau. Son résultat change seulement la suite pour le personnage. Le joueur concerné gagne un bonus au choix du MJ : 1 token, une secondaire de Métier créée à partir de l'histoire, un objet ou un contact. Fiche d'histoire Question Exemple (architecte) Objectif Que veut accomplir le personnage ? Retrouver les plans de la tour de son ancien maître Enjeu Pourquoi est-ce important pour lui ? Il soupçonne que son maître a été assassiné pour ces plans Point de départ Un PNJ, un lieu ou un événement Le chantier abandonné de la tour, un ancien apprenti rival Risque Que peut-il perdre ? Sa réputation, ou un secret qui le concerne Zone libre Ce que le joueur laisse au MJ, sans vouloir le savoir Qui est le coupable Au-delà de 20 Pour se spécialiser : un attribut peut dépasser 20, mais le modificateur ne monte plus. Un attribut a deux valeurs : Le score de base, jusqu'à 37 (14 à la création + 23 points de niveau). Il sert seulement à débloquer les compétences. Le modificateur, calculé sur min(base, 20) + bonus externes, sans dépasser 30 (+10). Seuls les bonus externes font dépasser +5. À 20, un attribut a déjà ses 4 principales. Au-delà, les secondaires continuent tous les 3 points : 21, 24, 27, 30, 33 et 36. Score de base 20 21 24 27 30 33 36 Secondaires 6 7 8 9 10 11 12 Force de base 26, anneau +4. Compétences : comptées sur 26, soit 8 secondaires. Modificateur : (20 + 4 - 10) / 2 = +7. Arbre complet Un joueur qui a débloqué toutes les secondaires d'un attribut choisit à nouveau : une nouvelle finale de cet attribut, ou annuler 1 effet négatif d'une finale qu'il possède déjà. Avec 12 secondaires, l'arbre est complet à 36. Récapitulatif Niveau Énergie Total des points d'attribut Styles prêts Finales 1 31 50 3 - 5 35 55 4 - 10 40 61 5 1 15 45 67 6 1 20 50 73 7 2",
@@ -2697,7 +2574,7 @@
           "Jeu/Règles 2.0/Combat/Maniements et styles.md",
           "Jeu/Règles 2.0/Combat/Magie et crystaux.md",
           "Jeu/Règles 2.0/Règles de base.md",
-          "Jeu/Règles 2.0/Compétences/Perception.md",
+          "Jeu/Règles 2.0/Compétences/Perception-2.md",
           "Jeu/Règles 2.0/Création et niveaux.md"
         ],
         "embeds": [],
@@ -2705,12 +2582,12 @@
         "anchors": [
           "Jeu/Règles 2.0/Combat/Magie et crystaux.md#Apprentissage",
           "Jeu/Règles 2.0/Règles de base.md#Jets de compétence",
-          "Jeu/Règles 2.0/Compétences/Perception.md#Métier",
+          "Jeu/Règles 2.0/Compétences/Perception-2.md#Métier",
           "Jeu/Règles 2.0/Création et niveaux.md#Histoires personnelles",
           "Jeu/Règles 2.0/Création et niveaux.md#Au-delà de 20"
         ]
       },
-      "depsKey": "A Jeu/Règles 2.0/Combat/Magie et crystaux.md#Apprentissage apprentissage\nA Jeu/Règles 2.0/Compétences/Perception.md#Métier metier\nA Jeu/Règles 2.0/Création et niveaux.md#Au-delà de 20 au-dela-de-20\nA Jeu/Règles 2.0/Création et niveaux.md#Histoires personnelles histoires-personnelles\nA Jeu/Règles 2.0/Règles de base.md#Jets de compétence jets-de-competence\nL Jeu/Règles 2.0/Combat/Magie et crystaux.md 1 e\nL Jeu/Règles 2.0/Combat/Maniements et styles.md 1 e\nL Jeu/Règles 2.0/Combat/Énergie et blessures.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception.md 1 e\nL Jeu/Règles 2.0/Création et niveaux.md 1 e\nL Jeu/Règles 2.0/Règles de base.md 1 e"
+      "depsKey": "A Jeu/Règles 2.0/Combat/Magie et crystaux.md#Apprentissage apprentissage\nA Jeu/Règles 2.0/Compétences/Perception-2.md#Métier metier\nA Jeu/Règles 2.0/Création et niveaux.md#Au-delà de 20 au-dela-de-20\nA Jeu/Règles 2.0/Création et niveaux.md#Histoires personnelles histoires-personnelles\nA Jeu/Règles 2.0/Règles de base.md#Jets de compétence jets-de-competence\nL Jeu/Règles 2.0/Combat/Magie et crystaux.md 1 e\nL Jeu/Règles 2.0/Combat/Maniements et styles.md 1 e\nL Jeu/Règles 2.0/Combat/Énergie et blessures.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception-2.md 1 e\nL Jeu/Règles 2.0/Création et niveaux.md 1 e\nL Jeu/Règles 2.0/Règles de base.md 1 e"
     },
     "Jeu/Règles 2.0/Maisons.md": {
       "links": [
@@ -2838,10 +2715,10 @@
         "/Jeu/Regles 2.0/Regles de base",
         "/Jeu/Regles 2.0/Combat/Energie et blessures",
         "/Jeu/Regles 2.0/Exploration/Inventaire",
-        "/Jeu/Regles 2.0/Competences/Dexterite",
-        "/Jeu/Regles 2.0/Competences/Perception"
+        "/Jeu/Regles 2.0/Competences/Dexterite-2",
+        "/Jeu/Regles 2.0/Competences/Perception-2"
       ],
-      "text": "Un donjon se parcourt de salle en salle. Dans un donjon, le temps est une ressource : chaque action coûte du temps, et le temps fait avancer les clocks du donjon. Salles Le groupe avance de salle en salle : un couloir compte comme une salle. Les joueurs ne voient que la salle dans laquelle ils sont. Le MJ décrit ses sorties, mais ne montre jamais le plan du donjon. C'est aux joueurs de noter le chemin sur papier : une erreur dans leurs notes est une erreur dans le donjon. Les portes, passages secrets, pièges et objets cachés ne sont révélés qu'en les trouvant (voir Actions de donjon). Combat S'il y a un combat dans la salle, le MJ en dessine le plan à cases carrées (1 case = 2 m) et on utilise le déplacement par cases des règles de combat. Temps Hors combat, le temps se compte en tours de donjon de 10 minutes. 6 tours = 1h. En combat, on repasse aux règles de Règles de base > Déroulement du combat. Un combat compte pour 1 tour de donjon, quelle que soit sa durée. Énergie Chaque heure passée dans le donjon (6 tours) coûte 2 énergie à chaque joueur. Les heures de repos (court ou long) ne coûtent rien. Le groupe explore pendant 2h, fait un repos court, puis explore encore 1h. Chaque joueur perd 2 x 3 = 6 énergie, et le repos court en rend 5. Actions de donjon Le groupe annonce ce qu'il fait, le MJ compte les tours et fait avancer les clocks. Plusieurs joueurs peuvent faire des actions différentes pendant le même tour, tant qu'ils restent ensemble dans la même zone. Action Coût Effet Avancer 1 tour Entrer dans une salle inconnue. Avancer prudemment 2 tours Comme Avancer, mais le groupe n'est jamais surpris et ne fait pas de bruit. Traverser 1 tour Rejoindre une salle déjà visitée, jusqu'à 3 salles plus loin, en suivant ses notes. Si les notes sont fausses, le groupe arrive où le chemin mène vraiment. Fouiller 2 tours Une pièce : Perception(Perception). Révèle les objets, passages secrets et pièges de la pièce selon le DC atteint. Fouille rapide 1 tour Comme Fouiller, avec désavantage. Écouter - Coller l'oreille à une porte : Perception(Perception). Gratuit, une fois par porte. Crocheter / désamorcer 1 tour Dextérité(Escamotage) contre le DC de la serrure ou du piège. Un échec critique déclenche le piège. Forcer 1 tour Enfoncer une porte, déplacer un obstacle : Force(Brutalité). Bruyant. Étudier 1 tour Une inscription, un mécanisme, une magie : jet de la compétence adaptée (Arcanes, Religion, Métier, ...). Faire un feu de camp 1 tour Permet de cuisiner, de sécher l'équipement et de rallumer les torches. Un repos court au coin du feu rend +2 énergie supplémentaire. Fumée et lumière : avance l'alerte. Repos court 6 tours Voir Énergie et blessures > Repos. Impossible si une clock d'alerte est pleine. Repos long 48 tours Seulement dans un lieu barricadé ou caché. Le MJ fait avancer toutes les clocks de 1 par heure. Une Fouille révèle tout ce dont le DC est inférieur ou égal au résultat. Fouiller à nouveau la même pièce n'est possible qu'avec une autre méthode (magie, compétence de Métier, ...). Le groupe arrive devant une porte. Le roublard écoute (gratuit) : des grognements. Il crochète la serrure (1 tour) pendant que le mage étudie les runes du chambranle (même tour). Ils entrent, combattent (1 tour), puis fouillent la pièce (2 tours). Total : 4 tours, soit 40 minutes. Clocks Une clock est un cercle découpé en segments. Chaque déclencheur en remplit 1. Quand elle est pleine, sa conséquence arrive. Le MJ prépare 2 à 4 clocks par donjon, avec leur nombre de segments, leurs déclencheurs et leur conséquence. Les clocks sont visibles des joueurs, sauf si le MJ décide d'en cacher une (un rituel dont ils ignorent l'existence). Une fois pleine, une clock se vide et recommence, ou passe à une conséquence plus grave (au choix du MJ, annoncé à l'avance). Segments Rythme 4 Menace rapide, presque inévitable 6 Menace normale 8 Menace lente, qui pèse sur toute l'expédition Clocks courantes Clock Segments Déclencheurs Conséquence Lumière 6 Chaque tour de donjon La torche s'éteint : le groupe passe dans l'Obscurité. Allumer une nouvelle torche (consommable, voir Inventaire) vide la clock. Alerte 6 Combat, Forcer, feu de camp, échec bruyant, piège déclenché Des renforts arrivent dans la zone. Le prochain repos est impossible tant qu'ils ne sont pas vaincus. Faim et fatigue 8 Chaque heure (6 tours) Chaque joueur subit une blessure légère (voir Énergie et blessures). Manger une ration ou faire un repos long vide la clock. Donjon 4 à 8 Propre au lieu : chaque heure, chaque salle ouverte, chaque objet sacré déplacé, ... Le rituel s'achève, la marée inonde les galeries, le plafond s'effondre, le boss se réveille, ... Les actions Avancer prudemment et Discrétion (Dextérité) ne font pas avancer l'Alerte. Une attaque surprise qui tue sa cible non plus. Clocks de la Crypte d'Ostre : - Lumière (6) : chaque tour. - Alerte (6) : bruit et combat. Pleine → 1d4 goules arrivent par la salle la plus proche. - Le Réveil (8) : chaque sarcophage ouvert, chaque heure passée dans la crypte. Pleine → le seigneur de la crypte se lève et chasse le groupe. Le groupe fouille 2 sarcophages et passe 1h dans la crypte : le Réveil est à 3/8. Les joueurs savent qu'il leur reste peu de temps pour trouver la relique. Obscurité Sans lumière, le donjon devient plus dangereux, mais aussi plus généreux. Le groupe peut choisir d'éteindre ses torches pour tenter sa chance. Effet Vision En combat, 1 case autour de chaque joueur. Hors combat, le MJ ne décrit que ce qui se touche ou s'entend. Surprise Les ennemis surprennent toujours le groupe : ils jouent en premier et leurs attaques du premier round sont des attaques Surprise (voir Règles de base > Attaques spéciales). Joueurs Désavantage aux attaques et aux jets de Perception (Fouiller, Écouter, ...). Ennemis +2 au toucher et +3 dégâts. Trésors Les trésors trouvés sont plus intéressants : pièces doublées, et le MJ remplace un objet commun par un objet rare ou magique. Allumer une torche en plein combat demande une Action (Utiliser). Dès qu'elle est allumée, les joueurs perdent leur désavantage, les ennemis perdent leurs bonus, et les trésors de la salle redeviennent normaux. Un effet qui ignore la surprise (Vigilance, Perception > Secondaires) s'applique normalement. Une source de lumière magique compte comme une torche, mais attire l'attention : elle avance l'Alerte de 1 quand elle est allumée. La dernière torche du groupe s'éteint au milieu de la nécropole. Plutôt que de rebrousser chemin, ils avancent dans le noir. Une goule les attaque par surprise : avantage et +5 dégâts, plus +2 au toucher et +3 dégâts grâce à l'obscurité. Après le combat, ils fouillent la pièce avec désavantage, mais le coffre trouvé contient le double de pièces et un anneau enchanté au lieu d'un simple bijou. Guide MJ Dessiner la carte et placer les points d'intérêt, les pièges (avec leur DC) et les objets cachés. Choisir les clocks, leurs déclencheurs et leurs conséquences, et les montrer aux joueurs à l'entrée du donjon. Compter les tours à voix haute : les joueurs doivent sentir le temps passer et choisir ce qu'ils sacrifient (fouiller chaque pièce ou atteindre le cœur du donjon avant la fin d'une clock).",
+      "text": "Un donjon se parcourt de salle en salle. Dans un donjon, le temps est une ressource : chaque action coûte du temps, et le temps fait avancer les clocks du donjon. Salles Le groupe avance de salle en salle : un couloir compte comme une salle. Les joueurs ne voient que la salle dans laquelle ils sont. Le MJ décrit ses sorties, mais ne montre jamais le plan du donjon. C'est aux joueurs de noter le chemin sur papier : une erreur dans leurs notes est une erreur dans le donjon. Les portes, passages secrets, pièges et objets cachés ne sont révélés qu'en les trouvant (voir Actions de donjon). Combat S'il y a un combat dans la salle, le MJ en dessine le plan à cases carrées (1 case = 2 m) et on utilise le déplacement par cases des règles de combat. Temps Hors combat, le temps se compte en tours de donjon de 10 minutes. 6 tours = 1h. En combat, on repasse aux règles de Règles de base > Déroulement du combat. Un combat compte pour 1 tour de donjon, quelle que soit sa durée. Énergie Chaque heure passée dans le donjon (6 tours) coûte 2 énergie à chaque joueur. Les heures de repos (court ou long) ne coûtent rien. Le groupe explore pendant 2h, fait un repos court, puis explore encore 1h. Chaque joueur perd 2 x 3 = 6 énergie, et le repos court en rend 5. Actions de donjon Le groupe annonce ce qu'il fait, le MJ compte les tours et fait avancer les clocks. Plusieurs joueurs peuvent faire des actions différentes pendant le même tour, tant qu'ils restent ensemble dans la même zone. Action Coût Effet Avancer 1 tour Entrer dans une salle inconnue. Avancer prudemment 2 tours Comme Avancer, mais le groupe n'est jamais surpris et ne fait pas de bruit. Traverser 1 tour Rejoindre une salle déjà visitée, jusqu'à 3 salles plus loin, en suivant ses notes. Si les notes sont fausses, le groupe arrive où le chemin mène vraiment. Fouiller 2 tours Une pièce : Perception(Perception). Révèle les objets, passages secrets et pièges de la pièce selon le DC atteint. Fouille rapide 1 tour Comme Fouiller, avec désavantage. Écouter - Coller l'oreille à une porte : Perception(Perception). Gratuit, une fois par porte. Crocheter / désamorcer 1 tour Dextérité(Escamotage) contre le DC de la serrure ou du piège. Un échec critique déclenche le piège. Forcer 1 tour Enfoncer une porte, déplacer un obstacle : Force(Brutalité). Bruyant. Étudier 1 tour Une inscription, un mécanisme, une magie : jet de la compétence adaptée (Arcanes, Religion, Métier, ...). Faire un feu de camp 1 tour Permet de cuisiner, de sécher l'équipement et de rallumer les torches. Un repos court au coin du feu rend +2 énergie supplémentaire. Fumée et lumière : avance l'alerte. Repos court 6 tours Voir Énergie et blessures > Repos. Impossible si une clock d'alerte est pleine. Repos long 48 tours Seulement dans un lieu barricadé ou caché. Le MJ fait avancer toutes les clocks de 1 par heure. Une Fouille révèle tout ce dont le DC est inférieur ou égal au résultat. Fouiller à nouveau la même pièce n'est possible qu'avec une autre méthode (magie, compétence de Métier, ...). Le groupe arrive devant une porte. Le roublard écoute (gratuit) : des grognements. Il crochète la serrure (1 tour) pendant que le mage étudie les runes du chambranle (même tour). Ils entrent, combattent (1 tour), puis fouillent la pièce (2 tours). Total : 4 tours, soit 40 minutes. Clocks Une clock est un cercle découpé en segments. Chaque déclencheur en remplit 1. Quand elle est pleine, sa conséquence arrive. Le MJ prépare 2 à 4 clocks par donjon, avec leur nombre de segments, leurs déclencheurs et leur conséquence. Les clocks sont visibles des joueurs, sauf si le MJ décide d'en cacher une (un rituel dont ils ignorent l'existence). Une fois pleine, une clock se vide et recommence, ou passe à une conséquence plus grave (au choix du MJ, annoncé à l'avance). Segments Rythme 4 Menace rapide, presque inévitable 6 Menace normale 8 Menace lente, qui pèse sur toute l'expédition Clocks courantes Clock Segments Déclencheurs Conséquence Lumière 6 Chaque tour de donjon La torche s'éteint : le groupe passe dans l'Obscurité. Allumer une nouvelle torche (consommable, voir Inventaire) vide la clock. Alerte 6 Combat, Forcer, feu de camp, échec bruyant, piège déclenché Des renforts arrivent dans la zone. Le prochain repos est impossible tant qu'ils ne sont pas vaincus. Faim et fatigue 8 Chaque heure (6 tours) Chaque joueur subit une blessure légère (voir Énergie et blessures). Manger une ration ou faire un repos long vide la clock. Donjon 4 à 8 Propre au lieu : chaque heure, chaque salle ouverte, chaque objet sacré déplacé, ... Le rituel s'achève, la marée inonde les galeries, le plafond s'effondre, le boss se réveille, ... Les actions Avancer prudemment et Discrétion (Dextérité-2) ne font pas avancer l'Alerte. Une attaque surprise qui tue sa cible non plus. Clocks de la Crypte d'Ostre : - Lumière (6) : chaque tour. - Alerte (6) : bruit et combat. Pleine → 1d4 goules arrivent par la salle la plus proche. - Le Réveil (8) : chaque sarcophage ouvert, chaque heure passée dans la crypte. Pleine → le seigneur de la crypte se lève et chasse le groupe. Le groupe fouille 2 sarcophages et passe 1h dans la crypte : le Réveil est à 3/8. Les joueurs savent qu'il leur reste peu de temps pour trouver la relique. Obscurité Sans lumière, le donjon devient plus dangereux, mais aussi plus généreux. Le groupe peut choisir d'éteindre ses torches pour tenter sa chance. Effet Vision En combat, 1 case autour de chaque joueur. Hors combat, le MJ ne décrit que ce qui se touche ou s'entend. Surprise Les ennemis surprennent toujours le groupe : ils jouent en premier et leurs attaques du premier round sont des attaques Surprise (voir Règles de base > Attaques spéciales). Joueurs Désavantage aux attaques et aux jets de Perception (Fouiller, Écouter, ...). Ennemis +2 au toucher et +3 dégâts. Trésors Les trésors trouvés sont plus intéressants : pièces doublées, et le MJ remplace un objet commun par un objet rare ou magique. Allumer une torche en plein combat demande une Action (Utiliser). Dès qu'elle est allumée, les joueurs perdent leur désavantage, les ennemis perdent leurs bonus, et les trésors de la salle redeviennent normaux. Un effet qui ignore la surprise (Vigilance, Perception-2 > Secondaires) s'applique normalement. Une source de lumière magique compte comme une torche, mais attire l'attention : elle avance l'Alerte de 1 quand elle est allumée. La dernière torche du groupe s'éteint au milieu de la nécropole. Plutôt que de rebrousser chemin, ils avancent dans le noir. Une goule les attaque par surprise : avantage et +5 dégâts, plus +2 au toucher et +3 dégâts grâce à l'obscurité. Après le combat, ils fouillent la pièce avec désavantage, mais le coffre trouvé contient le double de pièces et un anneau enchanté au lieu d'un simple bijou. Guide MJ Dessiner la carte et placer les points d'intérêt, les pièges (avec leur DC) et les objets cachés. Choisir les clocks, leurs déclencheurs et leurs conséquences, et les montrer aux joueurs à l'entrée du donjon. Compter les tours à voix haute : les joueurs doivent sentir le temps passer et choisir ce qu'ils sacrifient (fouiller chaque pièce ou atteindre le cœur du donjon avant la fin d'une clock).",
       "plugins": [],
       "assets": [],
       "css": [],
@@ -2851,8 +2728,8 @@
           "Jeu/Règles 2.0/Règles de base.md",
           "Jeu/Règles 2.0/Combat/Énergie et blessures.md",
           "Jeu/Règles 2.0/Exploration/Inventaire.md",
-          "Jeu/Règles 2.0/Compétences/Dextérité.md",
-          "Jeu/Règles 2.0/Compétences/Perception.md"
+          "Jeu/Règles 2.0/Compétences/Dextérité-2.md",
+          "Jeu/Règles 2.0/Compétences/Perception-2.md"
         ],
         "embeds": [],
         "unresolved": [],
@@ -2862,19 +2739,19 @@
           "Jeu/Règles 2.0/Combat/Énergie et blessures.md#Repos",
           "Jeu/Règles 2.0/Exploration/Dungeon crawl.md#Obscurité",
           "Jeu/Règles 2.0/Règles de base.md#Attaques spéciales",
-          "Jeu/Règles 2.0/Compétences/Perception.md#Secondaires"
+          "Jeu/Règles 2.0/Compétences/Perception-2.md#Secondaires"
         ]
       },
-      "depsKey": "A Jeu/Règles 2.0/Combat/Énergie et blessures.md#Repos repos\nA Jeu/Règles 2.0/Compétences/Perception.md#Secondaires secondaires\nA Jeu/Règles 2.0/Exploration/Dungeon crawl.md#Actions de donjon actions-de-donjon\nA Jeu/Règles 2.0/Exploration/Dungeon crawl.md#Obscurité obscurite\nA Jeu/Règles 2.0/Règles de base.md#Attaques spéciales attaques-speciales\nA Jeu/Règles 2.0/Règles de base.md#Déroulement du combat deroulement-du-combat\nL Jeu/Règles 2.0/Combat/Énergie et blessures.md 1 e\nL Jeu/Règles 2.0/Compétences/Dextérité.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception.md 1 e\nL Jeu/Règles 2.0/Exploration/Dungeon crawl.md 1 e\nL Jeu/Règles 2.0/Exploration/Inventaire.md 1 e\nL Jeu/Règles 2.0/Règles de base.md 1 e"
+      "depsKey": "A Jeu/Règles 2.0/Combat/Énergie et blessures.md#Repos repos\nA Jeu/Règles 2.0/Compétences/Perception-2.md#Secondaires secondaires\nA Jeu/Règles 2.0/Exploration/Dungeon crawl.md#Actions de donjon actions-de-donjon\nA Jeu/Règles 2.0/Exploration/Dungeon crawl.md#Obscurité obscurite\nA Jeu/Règles 2.0/Règles de base.md#Attaques spéciales attaques-speciales\nA Jeu/Règles 2.0/Règles de base.md#Déroulement du combat deroulement-du-combat\nL Jeu/Règles 2.0/Combat/Énergie et blessures.md 1 e\nL Jeu/Règles 2.0/Compétences/Dextérité-2.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception-2.md 1 e\nL Jeu/Règles 2.0/Exploration/Dungeon crawl.md 1 e\nL Jeu/Règles 2.0/Exploration/Inventaire.md 1 e\nL Jeu/Règles 2.0/Règles de base.md 1 e"
     },
     "Jeu/Règles 2.0/Exploration/Hexcrawl.md": {
       "links": [
         "/Jeu/Regles 2.0/Exploration/Hexcrawl",
         "/Jeu/Regles 2.0/Exploration/Inventaire",
-        "/Jeu/Regles 2.0/Competences/Perception",
+        "/Jeu/Regles 2.0/Competences/Perception-2",
         "/Jeu/Regles 2.0/Combat/Energie et blessures"
       ],
-      "text": "Le monde se parcourt sur 2 cartes à cases hexagonales : une carte régionale pour voyager vite, une carte locale pour explorer. Ce que le groupe voit dépend de son élévation : c'est en regardant au loin qu'il choisit où aller. Les 2 cartes Carte régionale (dézoomée) Carte locale (zoomée) Taille d'une case 40 km 5 km Temps pour traverser Celui mis la première fois sur la carte locale (voir Voyage rapide (carte régionale)) 1h (modifié par le terrain) Visibilité Entièrement visible : le monde est creux, ses grands repères se voient de partout Révélée case par case (voir Vision et élévation) Points d'intérêt Les plus gros, visibles et reconnaissables de loin : villes, statues géantes, arbres géants, volcans, ... Tous : donjons, ponts, fontaines, ruines, campements, grottes, ... Terrain Type dominant seulement Difficulté et élévation de chaque case Usage Choisir où aller, puis voyager rapidement entre des cases déjà traversées Exploration, découverte Une case régionale contient environ 8 cases locales de large. Découverte La carte régionale est connue dès le départ : les joueurs voient où sont les grands repères, mais pas comment y aller. Une case locale est découverte lorsque le groupe la traverse ou la voit. Une case vue mais jamais traversée ne révèle que ce qui se voit de loin : les points d'intérêt cachés (entrée de grotte, piège, campement discret) demandent d'y entrer. Une case régionale est traversée lorsque le groupe l'a traversée de part en part sur la carte locale. Elle devient alors utilisable en voyage rapide. Une carte achetée, volée ou dessinée par un PNJ peut révéler des cases locales, sans garantie qu'elle soit juste. Voyage rapide (carte régionale) Sert à rejoindre un lieu connu sans jouer chaque heure de marche. Uniquement à travers des cases régionales déjà traversées. Dès que le trajet entre dans une case jamais traversée, on passe sur la carte locale. Le temps mis pour traverser une case régionale sur la carte locale devient son temps de voyage rapide. Si le groupe la retraverse plus vite (par une route, une rivière, un raccourci), le nouveau temps remplace l'ancien. Une journée compte 8h de marche, comme en exploration : un trajet peut s'étaler sur plusieurs jours. Le voyage rapide ne coûte pas d'énergie par heure (voir Énergie) : la fatigue est comprise dans la journée de voyage. Le groupe consomme 1 ration par personne et par jour (voir Inventaire) et fait un repos long chaque nuit. Le MJ peut interrompre le voyage par une rencontre par jour au maximum : on joue alors la scène sur la carte locale. Le groupe a traversé la case régionale de la Forêt d'Ambre en 11h, en coupant à travers bois. Plus tard, il la retraverse en suivant la route : 8h. Son temps de voyage rapide passe de 11h à 8h. Exploration (carte locale) Le temps se compte en heures. Une journée normale compte 8h de marche. Terrain Difficulté Exemples Temps par case Facile Route, plaine, prairie 1h Difficile Forêt, colline, désert, neige 2h Très difficile Marais, jungle, montagne, éboulis 3h Infranchissable Falaise, gouffre, lave, eau profonde Demande un moyen (corde, bateau, pont, magie, ...) Une route traversant une case la rend toujours Facile. Une monture divise le temps par 2 sur un terrain Facile, mais pas sur les autres. Grand pas (Perception > Secondaires) : un personnage qui la possède ignore le malus du terrain d'une case qu'il a déjà traversée. Le groupe avance au rythme du plus lent. Énergie Plus un personnage porte, plus il se fatigue. Chaque heure de marche coûte à chaque joueur PI portés / 8 énergie, arrondi vers le haut (exception à la règle générale). On compte tous les PI portés, y compris l'armure et les armes équipées, qui ne comptent d'habitude pas (voir Inventaire). Ce qui est porté par une monture ou une charrette ne compte pas. L'énergie se récupère normalement avec les repos (voir Énergie et blessures > Repos). PI portés Énergie par heure 1 à 8 1 9 à 16 2 17 à 24 3 25 à 32 4 Mon sac et son contenu font 14 PI, mon armure 2 PI et mes 2 armes 1 PI chacune : 18 PI. 18 / 8 = 2.25, arrondi à 3 : chaque heure de marche me coûte 3 énergie. En confiant le sac à la mule du groupe, je ne porte plus que 4 PI : 1 énergie par heure. Élévation Chaque case locale a un niveau d'élévation, de 0 à 4. Niveau Élévation Exemples 0 Creux Vallée encaissée, canyon, cuvette, forêt dense 1 Bas Plaine, lac, côte 2 Moyen Collines, plateau 3 Haut Montagne, haute tour 4 Sommet Pic, sommet d'une statue géante, arbre géant Monter d'un niveau ajoute +1h au temps de la case. Descendre ne coûte rien de plus. Descendre de 2 niveaux ou plus d'un coup (falaise, pente raide) demande un jet de Force(Athlétisme) ou Dextérité(Acrobatie) de DC niveaux descendus x 5. Descente DC 2 niveaux 10 3 niveaux 15 4 niveaux 20 Vision et élévation On ne voit pas loin parce qu'on est haut, mais parce que le terrain descend devant soi. Ce qui est vu est révélé sur la carte locale. La vision se calcule ligne par ligne, depuis la case du personnage vers chaque case qu'il veut voir. On part avec une portée égale au modificateur de Perception du personnage qui regarde. On avance d'une case sur la ligne. La portée change selon la hauteur de cette case par rapport à la précédente : Case suivante Portée Même hauteur -1 Plus basse -1 + la différence de hauteur Plus haute -1 - la différence de hauteur Plus haute que la case de départ Tombe à 0 La case est vue tant que la portée est à 0 ou plus. Quand elle tombe à 0, la case est vue, mais rien au-delà sur cette ligne. Les 6 cases adjacentes sont toujours vues. Pour une case qui n'est pas dans l'une des 6 directions droites, on suit le chemin de cases le plus direct. S'il y en a deux, on prend le plus favorable. Le temps et la lumière réduisent la vision : brouillard, pluie forte ou nuit = seulement les cases adjacentes. Prendre 1h pour observer permet un jet de Perception(Survie) : en cas de réussite, le MJ révèle aussi les points d'intérêt discrets des cases vues (fumée d'un campement, entrée de ruine, ...). Modificateur de Perception +3. Le personnage est sur une case de hauteur 3. Sur une ligne, les hauteurs sont : 3, 2, 0, 1, 1. - Case 3 (même hauteur) : 3 - 1 = 2. - Case 2 (1 plus bas) : 2 - 1 + 1 = 2. - Case 0 (2 plus bas) : 2 - 1 + 2 = 3. - Case 1 (1 plus haut) : 3 - 1 - 1 = 1. - Case 1 (même hauteur) : 1 - 1 = 0. Vue, mais la vision s'arrête là. Même personnage, autre ligne : 3, 0, 4, 1. - Case 3 (même hauteur) : 3 - 1 = 2. - Case 0 (3 plus bas) : 2 - 1 + 3 = 4. - Case 4 (plus haute que la case de départ) : 0. On voit le flanc de la montagne, mais pas la case 1 derrière. Nuit blanche Le groupe peut renoncer à dormir pour continuer à avancer. La nuit se joue comme une journée de marche, avec la vision de nuit (cases adjacentes seulement) et le coût d'énergie par heure normal. Le groupe voit toujours les points d'intérêts qui émettent de la lumière. Le groupe ne fait pas de repos long : il ne récupère ni énergie ni blessures légères. Nuits blanches consécutives Effet, jusqu'au prochain repos long 1 Désavantage aux jets de compétence. 2 et plus Comme ci-dessus, et chaque joueur subit une blessure légère par nuit (voir Énergie et blessures).",
+      "text": "Le monde se parcourt sur 2 cartes à cases hexagonales : une carte régionale pour voyager vite, une carte locale pour explorer. Ce que le groupe voit dépend de son élévation : c'est en regardant au loin qu'il choisit où aller. Les 2 cartes Carte régionale (dézoomée) Carte locale (zoomée) Taille d'une case 40 km 5 km Temps pour traverser Celui mis la première fois sur la carte locale (voir Voyage rapide (carte régionale)) 1h (modifié par le terrain) Visibilité Entièrement visible : le monde est creux, ses grands repères se voient de partout Révélée case par case (voir Vision et élévation) Points d'intérêt Les plus gros, visibles et reconnaissables de loin : villes, statues géantes, arbres géants, volcans, ... Tous : donjons, ponts, fontaines, ruines, campements, grottes, ... Terrain Type dominant seulement Difficulté et élévation de chaque case Usage Choisir où aller, puis voyager rapidement entre des cases déjà traversées Exploration, découverte Une case régionale contient environ 8 cases locales de large. Découverte La carte régionale est connue dès le départ : les joueurs voient où sont les grands repères, mais pas comment y aller. Une case locale est découverte lorsque le groupe la traverse ou la voit. Une case vue mais jamais traversée ne révèle que ce qui se voit de loin : les points d'intérêt cachés (entrée de grotte, piège, campement discret) demandent d'y entrer. Une case régionale est traversée lorsque le groupe l'a traversée de part en part sur la carte locale. Elle devient alors utilisable en voyage rapide. Une carte achetée, volée ou dessinée par un PNJ peut révéler des cases locales, sans garantie qu'elle soit juste. Voyage rapide (carte régionale) Sert à rejoindre un lieu connu sans jouer chaque heure de marche. Uniquement à travers des cases régionales déjà traversées. Dès que le trajet entre dans une case jamais traversée, on passe sur la carte locale. Le temps mis pour traverser une case régionale sur la carte locale devient son temps de voyage rapide. Si le groupe la retraverse plus vite (par une route, une rivière, un raccourci), le nouveau temps remplace l'ancien. Une journée compte 8h de marche, comme en exploration : un trajet peut s'étaler sur plusieurs jours. Le voyage rapide ne coûte pas d'énergie par heure (voir Énergie) : la fatigue est comprise dans la journée de voyage. Le groupe consomme 1 ration par personne et par jour (voir Inventaire) et fait un repos long chaque nuit. Le MJ peut interrompre le voyage par une rencontre par jour au maximum : on joue alors la scène sur la carte locale. Le groupe a traversé la case régionale de la Forêt d'Ambre en 11h, en coupant à travers bois. Plus tard, il la retraverse en suivant la route : 8h. Son temps de voyage rapide passe de 11h à 8h. Exploration (carte locale) Le temps se compte en heures. Une journée normale compte 8h de marche. Terrain Difficulté Exemples Temps par case Facile Route, plaine, prairie 1h Difficile Forêt, colline, désert, neige 2h Très difficile Marais, jungle, montagne, éboulis 3h Infranchissable Falaise, gouffre, lave, eau profonde Demande un moyen (corde, bateau, pont, magie, ...) Une route traversant une case la rend toujours Facile. Une monture divise le temps par 2 sur un terrain Facile, mais pas sur les autres. Grand pas (Perception-2 > Secondaires) : un personnage qui la possède ignore le malus du terrain d'une case qu'il a déjà traversée. Le groupe avance au rythme du plus lent. Énergie Plus un personnage porte, plus il se fatigue. Chaque heure de marche coûte à chaque joueur PI portés / 8 énergie, arrondi vers le haut (exception à la règle générale). On compte tous les PI portés, y compris l'armure et les armes équipées, qui ne comptent d'habitude pas (voir Inventaire). Ce qui est porté par une monture ou une charrette ne compte pas. L'énergie se récupère normalement avec les repos (voir Énergie et blessures > Repos). PI portés Énergie par heure 1 à 8 1 9 à 16 2 17 à 24 3 25 à 32 4 Mon sac et son contenu font 14 PI, mon armure 2 PI et mes 2 armes 1 PI chacune : 18 PI. 18 / 8 = 2.25, arrondi à 3 : chaque heure de marche me coûte 3 énergie. En confiant le sac à la mule du groupe, je ne porte plus que 4 PI : 1 énergie par heure. Élévation Chaque case locale a un niveau d'élévation, de 0 à 4. Niveau Élévation Exemples 0 Creux Vallée encaissée, canyon, cuvette, forêt dense 1 Bas Plaine, lac, côte 2 Moyen Collines, plateau 3 Haut Montagne, haute tour 4 Sommet Pic, sommet d'une statue géante, arbre géant Monter d'un niveau ajoute +1h au temps de la case. Descendre ne coûte rien de plus. Descendre de 2 niveaux ou plus d'un coup (falaise, pente raide) demande un jet de Force(Athlétisme) ou Dextérité(Acrobatie) de DC niveaux descendus x 5. Descente DC 2 niveaux 10 3 niveaux 15 4 niveaux 20 Vision et élévation On ne voit pas loin parce qu'on est haut, mais parce que le terrain descend devant soi. Ce qui est vu est révélé sur la carte locale. La vision se calcule ligne par ligne, depuis la case du personnage vers chaque case qu'il veut voir. On part avec une portée égale au modificateur de Perception du personnage qui regarde. On avance d'une case sur la ligne. La portée change selon la hauteur de cette case par rapport à la précédente : Case suivante Portée Même hauteur -1 Plus basse -1 + la différence de hauteur Plus haute -1 - la différence de hauteur Plus haute que la case de départ Tombe à 0 La case est vue tant que la portée est à 0 ou plus. Quand elle tombe à 0, la case est vue, mais rien au-delà sur cette ligne. Les 6 cases adjacentes sont toujours vues. Pour une case qui n'est pas dans l'une des 6 directions droites, on suit le chemin de cases le plus direct. S'il y en a deux, on prend le plus favorable. Le temps et la lumière réduisent la vision : brouillard, pluie forte ou nuit = seulement les cases adjacentes. Prendre 1h pour observer permet un jet de Perception(Survie) : en cas de réussite, le MJ révèle aussi les points d'intérêt discrets des cases vues (fumée d'un campement, entrée de ruine, ...). Modificateur de Perception +3. Le personnage est sur une case de hauteur 3. Sur une ligne, les hauteurs sont : 3, 2, 0, 1, 1. - Case 3 (même hauteur) : 3 - 1 = 2. - Case 2 (1 plus bas) : 2 - 1 + 1 = 2. - Case 0 (2 plus bas) : 2 - 1 + 2 = 3. - Case 1 (1 plus haut) : 3 - 1 - 1 = 1. - Case 1 (même hauteur) : 1 - 1 = 0. Vue, mais la vision s'arrête là. Même personnage, autre ligne : 3, 0, 4, 1. - Case 3 (même hauteur) : 3 - 1 = 2. - Case 0 (3 plus bas) : 2 - 1 + 3 = 4. - Case 4 (plus haute que la case de départ) : 0. On voit le flanc de la montagne, mais pas la case 1 derrière. Nuit blanche Le groupe peut renoncer à dormir pour continuer à avancer. La nuit se joue comme une journée de marche, avec la vision de nuit (cases adjacentes seulement) et le coût d'énergie par heure normal. Le groupe voit toujours les points d'intérêts qui émettent de la lumière. Le groupe ne fait pas de repos long : il ne récupère ni énergie ni blessures légères. Nuits blanches consécutives Effet, jusqu'au prochain repos long 1 Désavantage aux jets de compétence. 2 et plus Comme ci-dessus, et chaque joueur subit une blessure légère par nuit (voir Énergie et blessures).",
       "plugins": [],
       "assets": [],
       "css": [],
@@ -2882,7 +2759,7 @@
         "links": [
           "Jeu/Règles 2.0/Exploration/Hexcrawl.md",
           "Jeu/Règles 2.0/Exploration/Inventaire.md",
-          "Jeu/Règles 2.0/Compétences/Perception.md",
+          "Jeu/Règles 2.0/Compétences/Perception-2.md",
           "Jeu/Règles 2.0/Combat/Énergie et blessures.md"
         ],
         "embeds": [],
@@ -2891,11 +2768,11 @@
           "Jeu/Règles 2.0/Exploration/Hexcrawl.md#Voyage rapide (carte régionale)",
           "Jeu/Règles 2.0/Exploration/Hexcrawl.md#Vision et élévation",
           "Jeu/Règles 2.0/Exploration/Hexcrawl.md#Énergie",
-          "Jeu/Règles 2.0/Compétences/Perception.md#Secondaires",
+          "Jeu/Règles 2.0/Compétences/Perception-2.md#Secondaires",
           "Jeu/Règles 2.0/Combat/Énergie et blessures.md#Repos"
         ]
       },
-      "depsKey": "A Jeu/Règles 2.0/Combat/Énergie et blessures.md#Repos repos\nA Jeu/Règles 2.0/Compétences/Perception.md#Secondaires secondaires\nA Jeu/Règles 2.0/Exploration/Hexcrawl.md#Vision et élévation vision-et-elevation\nA Jeu/Règles 2.0/Exploration/Hexcrawl.md#Voyage rapide (carte régionale) voyage-rapide-carte-regionale\nA Jeu/Règles 2.0/Exploration/Hexcrawl.md#Énergie energie\nL Jeu/Règles 2.0/Combat/Énergie et blessures.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception.md 1 e\nL Jeu/Règles 2.0/Exploration/Hexcrawl.md 1 e\nL Jeu/Règles 2.0/Exploration/Inventaire.md 1 e"
+      "depsKey": "A Jeu/Règles 2.0/Combat/Énergie et blessures.md#Repos repos\nA Jeu/Règles 2.0/Compétences/Perception-2.md#Secondaires secondaires\nA Jeu/Règles 2.0/Exploration/Hexcrawl.md#Vision et élévation vision-et-elevation\nA Jeu/Règles 2.0/Exploration/Hexcrawl.md#Voyage rapide (carte régionale) voyage-rapide-carte-regionale\nA Jeu/Règles 2.0/Exploration/Hexcrawl.md#Énergie energie\nL Jeu/Règles 2.0/Combat/Énergie et blessures.md 1 e\nL Jeu/Règles 2.0/Compétences/Perception-2.md 1 e\nL Jeu/Règles 2.0/Exploration/Hexcrawl.md 1 e\nL Jeu/Règles 2.0/Exploration/Inventaire.md 1 e"
     },
     "Jeu/Règles 2.0/Exploration/Inventaire.md": {
       "links": [],
@@ -3023,7 +2900,7 @@
         "anchors": []
       },
       "depsKey": "",
-      "part": "[[31723,31747]]"
+      "part": "[[25193,25217]]"
     },
     "Jeu/Sessions du Masque/Scenes/02. Campement de Nyx et Salomé.md": {
       "links": [],
@@ -3043,6 +2920,124 @@
       },
       "depsKey": "E Jeu/Sessions du Masque/Scenes/Images/2-Campement-de-Nyx-et-Salome.jpg 1784704737742 -",
       "part": "[[0,1149],[4601,9007199254740991]]"
+    },
+    "Jeu/Règles 2.0/Compétences/Charisme-2.md": {
+      "links": [
+        "/Jeu/Regles 2.0/Regles de base",
+        "/Jeu/Regles 2.0/Creation et niveaux"
+      ],
+      "text": "Les compétences sont des passifs et des actions sans lien avec une arme. Les techniques d'arme sont des styles. Seule la valeur de base de l'attribut compte : les bonus externes ne débloquent pas de compétence. Principales 1 tous les 5 points d'attribut (5, 10, 15, 20). Une principale est une maîtrise : +2 aux jets 1d20 de sa situation. Voir Règles de base > Jets de compétence. Compétence Situation Persuasion Convaincre, négocier, apaiser Tromperie Mensonge, déguisement, bluff Intimidation Peur, menace, rapport de force Représentation Art, musique, comédie, inspirer une foule Secondaires 1 tous les 3 points d'attribut (3, 6, 9, 12, 15, 18), puis au-delà de 20 (21, 24, 27, 30, 33, 36). Voir Création et niveaux > Au-delà de 20. Seulement celles des principales possédées, dans n'importe quel ordre. Une secondaire est une expertise : en plus de son effet, +1 aux jets de sa principale (jusqu'à +5 avec la principale et ses 3 secondaires). Principale Secondaire Type Description Persuasion Apaisement Action Bonus Une entité perd son état agressif jusqu'à son prochain tour, ou subit un désavantage à sa prochaine action offensive. Non cumulable avec Encouragement. Encouragement Action Bonus Une entité a un avantage à son prochain jet. Non cumulable avec Apaisement. Médiation Réaction Lorsqu'une créature attaque, vous pouvez détourner son attaque vers une autre créature proche d'elle. 1d20 + Charisme(Persuasion) >= 10 + Mental(Volonté) de la cible. Trêve Action Deux créatures ne peuvent pas s'attaquer jusqu'au début de votre prochain tour. 1d20 + Charisme(Persuasion) >= 10 + Mental(Volonté) de chaque cible. Intimidation Défi Action Bonus Si la créature désignée attaque une autre cible que vous, elle a un désavantage. Terreur Passif Les créatures dont Mental(Volonté) est inférieur à votre Charisme(Intimidation) ne vous choisissent pas comme première cible tant qu'une autre menace existe. Soumission Passif Lorsqu'un ennemi meurt ou abandonne, les créatures proches de niveau inférieur dont Mental(Volonté) est inférieur à votre Charisme(Intimidation) fuient ou se rendent. Regard noir Action Bonus Une créature proche perd son Action Bonus. 1d20 + Charisme(Intimidation) >= 10 + Mental(Volonté) de la cible. Représentation Coordination Réaction Lorsqu'un allié proche rate un jet, ajoutez votre Charisme(Représentation) à son jet. Formation Passif Si au moins un allié est à 2m ou moins de vous, vous et ces alliés gagnez +2 AC (non cumulable entre plusieurs Formations). Inspiration Action Une condition négative que vous subissez devient un bonus équivalent jusqu'à la fin de votre prochain tour. Ralliement Action Bonus Transférez une condition négative d'un allié vers vous. Tromperie Diversion Action Bonus Une créature détourne son attention de vous vers un allié de votre choix jusqu'au prochain tour. Faux espoir Action Bonus Une cible croit qu'une action ou un événement lui est favorable : désavantage à sa prochaine action offensive. Manipulation Action Une fois par tour, transférez une condition entre deux entités, consentantes ou non, si la situation le permet. Mortel Réaction Une fois par combat, en tombant à 0 énergie, simulez le coma pour perdre l'attention des ennemis. Vous vous relevez quand vous le souhaitez. Finales Au niveau 10, s'il s'agit de l'attribut le plus élevé, le joueur en choisit 1. Au niveau 20, il en choisit une deuxième ou annule 1 effet négatif de celle qu'il possède. Compétence Description Veinard + Utilisez 1 token pour transformer un échec en réussite. - Vous ne pouvez pas utiliser vos tokens pour éviter le coma. Epicentre + Les alliés proches bénéficient de vos réussites critiques. - Les effets négatifs que vous subissez sont doublés. Tyran Par défaut, les créatures faibles évitent de vous attaquer et les créatures puissantes vous prennent pour cible. Utilisez 1 token pour inverser cet effet pour le combat en cours. Symbole Votre parole peut créer un engagement magique ou social (serment, promesse, pacte). Celui qui le rompt volontairement subit une pénalité. S'il est contraint et ne peut pas tenir parole, il n'est pas pénalisé. Utilisez 4 tokens pour créer cet engagement.",
+      "plugins": [],
+      "assets": [],
+      "css": [],
+      "deps": {
+        "links": [
+          "Jeu/Règles 2.0/Règles de base.md",
+          "Jeu/Règles 2.0/Création et niveaux.md"
+        ],
+        "embeds": [],
+        "unresolved": [],
+        "anchors": [
+          "Jeu/Règles 2.0/Règles de base.md#Jets de compétence",
+          "Jeu/Règles 2.0/Création et niveaux.md#Au-delà de 20"
+        ]
+      },
+      "depsKey": "A Jeu/Règles 2.0/Création et niveaux.md#Au-delà de 20 au-dela-de-20\nA Jeu/Règles 2.0/Règles de base.md#Jets de compétence jets-de-competence\nL Jeu/Règles 2.0/Création et niveaux.md 1 e\nL Jeu/Règles 2.0/Règles de base.md 1 e"
+    },
+    "Jeu/Règles 2.0/Compétences/Dextérité-2.md": {
+      "links": [
+        "/Jeu/Regles 2.0/Regles de base",
+        "/Jeu/Regles 2.0/Creation et niveaux"
+      ],
+      "text": "Les compétences sont des passifs et des actions sans lien avec une arme. Les techniques d'arme sont des styles. Seule la valeur de base de l'attribut compte : les bonus externes ne débloquent pas de compétence. Principales 1 tous les 5 points d'attribut (5, 10, 15, 20). Une principale est une maîtrise : +2 aux jets 1d20 de sa situation. Voir Règles de base > Jets de compétence. Compétence Situation Acrobaties Mobilité, esquive, équilibre, sauts périlleux Assassin Attaque surprise Discrétion Se cacher, bouger silencieusement Escamotage Vol, crochetage, tours de passe-passe Secondaires 1 tous les 3 points d'attribut (3, 6, 9, 12, 15, 18), puis au-delà de 20 (21, 24, 27, 30, 33, 36). Voir Création et niveaux > Au-delà de 20. Seulement celles des principales possédées, dans n'importe quel ordre. Une secondaire est une expertise : en plus de son effet, +1 aux jets de sa principale (jusqu'à +5 avec la principale et ses 3 secondaires). Principale Secondaire Type Description Acrobaties Dérobade Action Bonus Jusqu'au début de votre prochain tour, les attaques d'opportunité contre vous échouent. Réception Réaction Après avoir été projeté ou être tombé, vous retombez sur vos pieds et ignorez les effets de renversement. Voltige Passif Se relever, grimper ou franchir un obstacle ne coûte pas de déplacement supplémentaire. Assassin Coup précis Passif Une attaque surprise ignore la résistance de la cible (pas l'immunité ni l'absorption). Exécution Action Bonus Contre une cible surprise, effectuez immédiatement une seconde attaque si la première touche. Cette seconde attaque ne bénéficie plus de la surprise. Disparition Passif Après avoir tué une cible surprise, vous pouvez utiliser Discrétion gratuitement. Discrétion Embuscade Réaction Si un ennemi s'approche de vous, vous pouvez lui faire une attaque d'opportunité. Repli Action Bonus Après une attaque, vous pouvez immédiatement vous déplacer de quelques mètres sans déclencher d'attaque d'opportunité. Silencieux Passif Vos déplacements ne produisent aucun bruit perceptible tant que vous ne courez pas ou n'attaquez pas. Escamotage Dissimulation Passif Les petits objets cachés sur vous ne peuvent pas être découverts. Main légère Passif Un échec de larcin ne révèle pas votre présence. Ne fonctionne qu'une seule fois par cible. Opportuniste Réaction Lorsqu'une créature proche rate une attaque, échangez son arme avec une arme de même type que vous tenez. S'applique également aux boss s'ils font un échec critique. 1d20 + Dextérité(Escamotage) >= AC de la cible. Impossible avec une arme à 2 mains ou une arme à distance lourde. Finales Au niveau 10, s'il s'agit de l'attribut le plus élevé, le joueur en choisit 1. Au niveau 20, il en choisit une deuxième ou annule 1 effet négatif de celle qu'il possède. Compétence Description Fantôme + Les attaques surprises et d'opportunité contre vous échouent automatiquement. + Vous pouvez traverser les espaces occupés par des ennemis. - Votre armure ne peut contenir aucun matériau lourd. Fatality + Après avoir porté le coup de grâce à un ennemi, votre prochaine attaque de ce combat est critique. Si elle ne touche pas, le critique est perdu. - Tant que vous n'avez pas porté de coup de grâce durant ce combat, vous perdez les bonus des attaques surprises, d'opportunité et dans le dos une fois repéré. Ballet + Chaque attaque qui vous rate vous donne +1 AC, jusqu'à +5. Le bonus disparaît dès qu'une attaque vous touche ou à la fin du combat. - Vous ne pouvez pas porter de bouclier.",
+      "plugins": [],
+      "assets": [],
+      "css": [],
+      "deps": {
+        "links": [
+          "Jeu/Règles 2.0/Règles de base.md",
+          "Jeu/Règles 2.0/Création et niveaux.md"
+        ],
+        "embeds": [],
+        "unresolved": [],
+        "anchors": [
+          "Jeu/Règles 2.0/Règles de base.md#Jets de compétence",
+          "Jeu/Règles 2.0/Création et niveaux.md#Au-delà de 20"
+        ]
+      },
+      "depsKey": "A Jeu/Règles 2.0/Création et niveaux.md#Au-delà de 20 au-dela-de-20\nA Jeu/Règles 2.0/Règles de base.md#Jets de compétence jets-de-competence\nL Jeu/Règles 2.0/Création et niveaux.md 1 e\nL Jeu/Règles 2.0/Règles de base.md 1 e"
+    },
+    "Jeu/Règles 2.0/Compétences/Force-2.md": {
+      "links": [
+        "/Jeu/Regles 2.0/Regles de base",
+        "/Jeu/Regles 2.0/Creation et niveaux"
+      ],
+      "text": "Les compétences sont des passifs et des actions sans lien avec une arme. Les techniques d'arme sont des styles. Seule la valeur de base de l'attribut compte : les bonus externes ne débloquent pas de compétence. Principales 1 tous les 5 points d'attribut (5, 10, 15, 20). Une principale est une maîtrise : +2 aux jets 1d20 de sa situation. Voir Règles de base > Jets de compétence. Compétence Situation Athlétisme Déplacement de soi-même Brutalité Capacité de destruction Endurance Résistance aux dégâts et contraintes physiques Lutteur Contrôle de créatures Secondaires 1 tous les 3 points d'attribut (3, 6, 9, 12, 15, 18), puis au-delà de 20 (21, 24, 27, 30, 33, 36). Voir Création et niveaux > Au-delà de 20. Seulement celles des principales possédées, dans n'importe quel ordre. Une secondaire est une expertise : en plus de son effet, +1 aux jets de sa principale (jusqu'à +5 avec la principale et ses 3 secondaires). Principale Secondaire Type Description Athlétisme Momentum Action Augmente vos dégâts du nombre de mètres parcourus. Si vous finissez votre tour sans attaquer et en ayant dépensé tout vos points de mouvement, votre distance de déplacement au tour suivant est doublé Mule Passif Ajoute Force(Athlétisme) aux PI maximum. Rattrapage Réaction Lorsque vous tombez ou êtes poussé, vous pouvez tenter de vous rattraper avant la chute. Brutalité Destructeur Passif Permet de casser ce qui ne devrait pas l'être (avec confirmation du MJ). Fracasseur Passif Double les dégâts contre les objets et structures. Briseur Action Appliquez une blessure légère à une cible sans baisser son énergie. Si elle a déjà une blessure légère, la transforme en blessure grave. Ne peut se faire qu'une fois par cible. Endurance Encaisser Réaction Une fois par combat, les dégâts d'un coup sont retirés de votre énergie à la fin de votre prochain tour (la blessure éventuelle est calculée à ce moment). Impénétrable Action Bonus Gagnez une résistance physique que vous n'avez pas (Contondant, Perforant ou Tranchant) jusqu'à votre prochain tour. Inébranlable Passif Les déplacements forcés et renversements sont ignorés si votre Force(Endurance) est supérieure ou égale à la Force de l'adversaire. Lutteur Contre-Lutte Réaction Lorsqu'une créature tente de vous agripper, vous pouvez directement utiliser Projection pour l'éloigner, sans lui infliger de dégâts. Étreinte Action Bonus Maintient une créature et lui inflige Force(Lutteur) dégâts au début de chacun de ses tours. Vous ne pouvez rien faire d'autre que vous déplacer tant que vous la maintenez. Pour sortir : 1d20 + Force(Athlétisme) >= 10 + Force(Lutteur) de celui qui tient. Projection Action Lancez une créature maintenue : elle subit 2d10 + Force(Lutteur) dégâts Contondants, sans jet pour toucher. Si elle heurte une autre créature, celle-ci subit la moitié des dégâts. Finales Au niveau 10, s'il s'agit de l'attribut le plus élevé, le joueur en choisit 1. Au niveau 20, il en choisit une deuxième ou annule 1 effet négatif de celle qu'il possède. Compétence Description Cafard + Vous ne tombez plus dans le comas après 3 blessures. - Si vous tirez 2 fois la même blessure légère, elle devient grave. - Si vous tirez 2 fois la même blessure grave, elle devient une cicatrice. Berserker + Chaque blessure que vous portez ajoute +5 dégâts fixes à vos attaques. - Tant que vous avez une blessure, vous ne pouvez ni fuir, ni Se concentrer, ni utiliser Esquive. Colosse + Les dégâts de chaque coup que vous subissez sont réduits de votre modificateur de Force, après votre défense. - Votre déplacement est divisé par 2 et Course est impossible.",
+      "plugins": [],
+      "assets": [],
+      "css": [],
+      "deps": {
+        "links": [
+          "Jeu/Règles 2.0/Règles de base.md",
+          "Jeu/Règles 2.0/Création et niveaux.md"
+        ],
+        "embeds": [],
+        "unresolved": [],
+        "anchors": [
+          "Jeu/Règles 2.0/Règles de base.md#Jets de compétence",
+          "Jeu/Règles 2.0/Création et niveaux.md#Au-delà de 20"
+        ]
+      },
+      "depsKey": "A Jeu/Règles 2.0/Création et niveaux.md#Au-delà de 20 au-dela-de-20\nA Jeu/Règles 2.0/Règles de base.md#Jets de compétence jets-de-competence\nL Jeu/Règles 2.0/Création et niveaux.md 1 e\nL Jeu/Règles 2.0/Règles de base.md 1 e"
+    },
+    "Jeu/Règles 2.0/Compétences/Mental-2.md": {
+      "links": [
+        "/Jeu/Regles 2.0/Regles de base",
+        "/Jeu/Regles 2.0/Creation et niveaux"
+      ],
+      "text": "Les compétences sont des passifs et des actions sans lien avec une arme. Les dégâts des sorts passent par les Maniements magiques. Seule la valeur de base de l'attribut compte : les bonus externes ne débloquent pas de compétence. Principales 1 tous les 5 points d'attribut (5, 10, 15, 20). Une principale est une maîtrise : +2 aux jets 1d20 de sa situation. Voir Règles de base > Jets de compétence. Compétence Situation Arcanes Connaissance, fusion et efficacité des magies Médecine Soigner, diagnostiquer, connaître le corps Religion Cultes, divinités et phénomènes planaires Volonté Contrôle intérieur et résistance mentale Secondaires 1 tous les 3 points d'attribut (3, 6, 9, 12, 15, 18), puis au-delà de 20 (21, 24, 27, 30, 33, 36). Voir Création et niveaux > Au-delà de 20. Seulement celles des principales possédées, dans n'importe quel ordre. Une secondaire est une expertise : en plus de son effet, +1 aux jets de sa principale (jusqu'à +5 avec la principale et ses 3 secondaires). Principale Secondaire Type Description Arcanes Amplification Action Renforcez le sort d'un allié proche qui utilise une magie que vous possédez : son P maximum augmente de la moitié de votre niveau dans cette magie. Vous payez l'énergie des P ajoutés. Ancrage Action Bonus Un sort que vous avez lancé ce tour persiste 1 tour : ses effets s'appliquent une seconde fois. Un sort d'attaque n'inflige que ses dégâts fixes la seconde fois. Catalyse Passif Vos catalyseurs ont 1 charge de plus par jour. Efficacité Passif Un sort raté vous rend la moitié de l'énergie dépensée. Redirection Réaction Redirigez entièrement ou partiellement, dans les 10m autour de vous, un sort qui vous vise. 1d20 + Mental(Arcanes) >= 10 + P du sort. Le résultat sont les dégâts que vous rediriger, le reste vous atteint quand même. Ricochet Passif Lorsqu'un sort d'attaque touche, vous pouvez le propager à une autre cible à portée en payant la moitié de son coût. Nouveau jet contre son AC. S'il touche, il peut être propagé de nouveau. Médecine Insensible Passif Les handicaps des blessures légères ne s'appliquent pas à vous. Religion Exorciste Action Renvoie une entité planaire dans l'ombre pendant 1 tour, où elle ne peut plus vous faire de mal. 1d20 + Mental(Religion) >= puissance de l'entité (5 à 30). Pactisant Action Invoque une entité planaire avec laquelle vous avez conclu un pacte. Elle peut refuser si elle est plus puissante que vous. Pièges magiques Passif Impossible de tomber dans un piège magique. Volonté Méditation Passif Se concentrer rend 5 + Mental(Volonté) énergie au lieu de 5. Dernier souffle Réaction Lorsqu'un coup rompt votre concentration, payez 5 énergie pour la garder. Imperturbable Passif Vous pouvez vous déplacer et utiliser une Réaction sans rompre Se concentrer. Esprit d'acier Réaction Avantage contre les effets mentaux. Finales Au niveau 10, s'il s'agit de l'attribut le plus élevé, le joueur en choisit 1. Au niveau 20, il en choisit une deuxième ou annule 1 effet négatif de celle qu'il possède. Compétence Description Archimage + Vous pouvez fusionner 2 magies d'une seule main, ou 3 magies avec les deux. Une fusion de 3 magies a les 3 types : la cible doit résister aux 3 pour subir / 2. - Le tour où vous lancez une fusion, vous ne pouvez rien faire d'autre. Plus ultra + Une fois par repos long, un sort d'attaque touche automatiquement et ses dés comptent comme maximum. - Vous subissez la moitié des dégâts infligés (vos défenses s'appliquent). Cette attaque ne peut pas vous faire tomber dans le coma. Potter + Les dés de vos sorts qui tombent sous la moitié de leur valeur maximum comptent comme la moitié (un d8 à 1, 2 ou 3 compte 4). - Si la cible résiste à la magie utilisée, tous les dégâts sont annulés.",
+      "plugins": [],
+      "assets": [],
+      "css": [],
+      "deps": {
+        "links": [
+          "Jeu/Règles 2.0/Règles de base.md",
+          "Jeu/Règles 2.0/Création et niveaux.md"
+        ],
+        "embeds": [],
+        "unresolved": [],
+        "anchors": [
+          "Jeu/Règles 2.0/Règles de base.md#Jets de compétence",
+          "Jeu/Règles 2.0/Création et niveaux.md#Au-delà de 20"
+        ]
+      },
+      "depsKey": "A Jeu/Règles 2.0/Création et niveaux.md#Au-delà de 20 au-dela-de-20\nA Jeu/Règles 2.0/Règles de base.md#Jets de compétence jets-de-competence\nL Jeu/Règles 2.0/Création et niveaux.md 1 e\nL Jeu/Règles 2.0/Règles de base.md 1 e"
+    },
+    "Jeu/Règles 2.0/Compétences/Perception-2.md": {
+      "links": [
+        "/Jeu/Regles 2.0/Regles de base",
+        "/Jeu/Regles 2.0/Competences/Perception-2",
+        "/Jeu/Regles 2.0/Creation et niveaux"
+      ],
+      "text": "Les compétences sont des passifs et des actions sans lien avec une arme. Les techniques d'arme sont des styles. Seule la valeur de base de l'attribut compte : les bonus externes ne débloquent pas de compétence. Principales 1 tous les 5 points d'attribut (5, 10, 15, 20). Une principale est une maîtrise : +2 aux jets 1d20 de sa situation. Voir Règles de base > Jets de compétence. Compétence Situation Métier Savoir-faire propre au personnage (voir Métier) Perception Détection proche, repérer un danger Perspicacité Lire une créature, exploiter ses faiblesses (dont Analyser) Survie Exploiter le terrain, pister, s'orienter Secondaires 1 tous les 3 points d'attribut (3, 6, 9, 12, 15, 18), puis au-delà de 20 (21, 24, 27, 30, 33, 36). Voir Création et niveaux > Au-delà de 20. Seulement celles des principales possédées, dans n'importe quel ordre. Une secondaire est une expertise : en plus de son effet, +1 aux jets de sa principale (jusqu'à +5 avec la principale et ses 3 secondaires). Principale Secondaire Type Description Perception Menace Passif Pas besoin de jet pour savoir qu'un danger immédiat vous menace. Pièges Passif Impossible de tomber dans un piège physique. Vigilance Réaction Lorsqu'une créature entre dans votre champ de vision, vous agissez avant le premier tour et avez l'effet de surprise. Perspicacité Anticipation Réaction Une créature que vous venez d'Analyser a un désavantage contre vous pour ce tour. Chemin parfait Action Bonus Une créature Analysée ne peut plus vous faire d'attaque surprise, dans le dos ou d'opportunité pour le reste du combat. Faille Passif Ajoute Perception(Perspicacité) aux dégâts contre une créature Analysée. Survie Ami de la nature Action Bonus Utilisez un élément de décor pendant une attaque pour augmenter ses dégâts de Perception(Survie). Grand pas Passif Après avoir passé un tour sur un terrain, vous ignorez tous ses malus. High Ground Passif Être plus haut qu'une créature augmente vos dégâts de Perception(Survie) contre elle. Métier Une principale propre à chaque personnage, choisie à la création avec le MJ selon son métier ou son passé (architecte, marin, médecin de rue, ...). Ses secondaires sont créées sur mesure, avec le MJ, au moment où elles sont débloquées. Elles suivent les mêmes règles : un effet et +1 aux jets de Métier. Métier : Architecte. Situation : bâtiments, matériaux, structures. Secondaires possibles : Matériaux (identifier un matériau et sa provenance), Bâtisseur (reconnaître l'auteur ou l'époque d'un ouvrage), Point faible (repérer où une structure cédera), Passages secrets (deviner l'emplacement d'une pièce ou d'un passage caché). Finales Au niveau 10, s'il s'agit de l'attribut le plus élevé, le joueur en choisit 1. Au niveau 20, il en choisit une deuxième ou annule 1 effet négatif de celle qu'il possède. Compétence Description Œil absolu + Une fois par tour, contre une cible Analysée, ignorez la DR de son bouclier ou une de ses résistances. - Vous ne pouvez attaquer que des cibles Analysées. Prémonition + Une fois par repos, demandez au MJ un événement important qui s'est déroulé ou va se dérouler dans le monde. - Si vous agissez contre cette information, vous subissez un malus. Troisième œil + Analyse toutes les créatures en début de combat. - En début de combat, annoncez l'énergie qu'il vous restera à la fin. Si vous vous trompez de plus de 5, vous perdez à nouveau l'énergie perdue pendant ce combat.",
+      "plugins": [],
+      "assets": [],
+      "css": [],
+      "deps": {
+        "links": [
+          "Jeu/Règles 2.0/Règles de base.md",
+          "Jeu/Règles 2.0/Compétences/Perception-2.md",
+          "Jeu/Règles 2.0/Création et niveaux.md"
+        ],
+        "embeds": [],
+        "unresolved": [],
+        "anchors": [
+          "Jeu/Règles 2.0/Règles de base.md#Jets de compétence",
+          "Jeu/Règles 2.0/Compétences/Perception-2.md#Métier",
+          "Jeu/Règles 2.0/Création et niveaux.md#Au-delà de 20"
+        ]
+      },
+      "depsKey": "A Jeu/Règles 2.0/Compétences/Perception-2.md#Métier metier\nA Jeu/Règles 2.0/Création et niveaux.md#Au-delà de 20 au-dela-de-20\nA Jeu/Règles 2.0/Règles de base.md#Jets de compétence jets-de-competence\nL Jeu/Règles 2.0/Compétences/Perception-2.md 1 e\nL Jeu/Règles 2.0/Création et niveaux.md 1 e\nL Jeu/Règles 2.0/Règles de base.md 1 e"
     }
   },
   "runtimeCss": {
