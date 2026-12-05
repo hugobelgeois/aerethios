@@ -47,6 +47,16 @@ export const load: PageLoad = () => ({
       "id": "06-antre-de-bayle",
       "text": "06. Antre de Bayle",
       "level": 3
+    },
+    {
+      "id": "07---retour-de-zaldera",
+      "text": "07 - Retour de Zaldera",
+      "level": 3
+    },
+    {
+      "id": "08---domaine",
+      "text": "08 - Domaine",
+      "level": 3
     }
   ],
 });

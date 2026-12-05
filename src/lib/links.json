@@ -259,7 +259,8 @@
     "/Jeu/Sessions du Masque/Scenes/04. Ville du Dragon",
     "/Jeu/Sessions du Masque/Scenes/05. Troupes dHavel",
     "/Jeu/Sessions du Masque/Scenes/06. Antre de Bayle",
-    "/Jeu/Sessions du Masque/Scenes/07. Retour de Zaledra"
+    "/Jeu/Sessions du Masque/Scenes/07. Retour de Zaledra",
+    "/Jeu/Sessions du Masque/Scenes/08. Domaine du Masque"
   ],
   "/Jeu/Sessions du Masque/Joueurs/Arek": [
     "/Jeu/Regles/Competences/Attributs/Force",
@@ -511,5 +512,6 @@
     "/Jeu/Regles 2.0/Regles de base",
     "/Jeu/Regles 2.0/Competences/Perception-2",
     "/Jeu/Regles 2.0/Creation et niveaux"
-  ]
+  ],
+  "/Jeu/Sessions du Masque/Scenes/08. Domaine du Masque": []
 }
