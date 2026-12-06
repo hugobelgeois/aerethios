@@ -19,18 +19,18 @@ export const load: PageLoad = () => ({
       "level": 2
     },
     {
-      "id": "jeuregles-30apprentissagesartisanat---new",
-      "text": "[[Jeu/Règles 3.0/Apprentissages/Artisanat - New]]",
+      "id": "artisanat---new",
+      "text": "[[Artisanat - New]]",
       "level": 3
     },
     {
-      "id": "jeuregles-30apprentissagesalchimie---new",
-      "text": "[[Jeu/Règles 3.0/Apprentissages/Alchimie - New]]",
+      "id": "alchimie---new",
+      "text": "[[Alchimie - New]]",
       "level": 3
     },
     {
-      "id": "jeuregles-30apprentissageserudition",
-      "text": "[[Jeu/Règles 3.0/Apprentissages/Érudition]]",
+      "id": "erudition",
+      "text": "[[Érudition]]",
       "level": 3
     },
     {

@@ -14,8 +14,8 @@ export const load: PageLoad = () => ({
       "level": 2
     },
     {
-      "id": "runild---wip",
-      "text": "Runild - WIP",
+      "id": "runild",
+      "text": "Runild",
       "level": 2
     },
     {
@@ -24,8 +24,8 @@ export const load: PageLoad = () => ({
       "level": 2
     },
     {
-      "id": "templis---wip",
-      "text": "Templis - WIP",
+      "id": "templis",
+      "text": "Templis",
       "level": 2
     }
   ],

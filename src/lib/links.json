@@ -389,45 +389,38 @@
   "/Jeu/Sessions du Masque/Scenes/05. Troupes dHavel": [],
   "/Jeu/Sessions du Masque/Scenes/06. Antre de Bayle": [],
   "/Jeu/Regles 2.0/Apprentissages/Misc/Rappel": [],
-  "/Jeu/Regles 2.0/Combat/Armes de melee": [
-    "/Jeu/Regles 2.0/Regles de base",
-    "/Jeu/Regles 2.0/Combat/Maniements et styles",
-    "/Jeu/Regles 2.0/Combat/Preparation de lequipement"
-  ],
-  "/Jeu/Regles 2.0/Combat/Armes a distance": [
-    "/Jeu/Regles 2.0/Regles de base",
-    "/Jeu/Regles 2.0/Combat/Maniements et styles"
-  ],
-  "/Jeu/Regles 2.0/Combat/Armures et boucliers": [],
-  "/Jeu/Regles 2.0/Combat/Magie et crystaux": [
-    "/Jeu/Regles 2.0/Combat/Types de magie",
-    "/Jeu/Regles 2.0/Combat/Magie et crystaux",
-    "/Jeu/Regles 2.0/Combat/Maniements et styles",
-    "/Jeu/Regles 2.0/Combat/Energie et blessures"
-  ],
   "/Jeu/Regles 2.0/Combat/Maniements et styles": [
-    "/Jeu/Regles 2.0/Combat/Armes de melee"
+    "/Jeu/Regles 2.0/Combat/Equipement/Armes de melee"
   ],
-  "/Jeu/Regles 2.0/Combat/Preparation de lequipement": [],
   "/Jeu/Regles 2.0/Apprentissages/Alchimie - New": [
     "/Jeu/Regles 2.0/Apprentissages/Misc/Rappel",
-    "/Jeu/Regles 2.0/Combat/Magie et crystaux",
+    "/Jeu/Regles 2.0/Apprentissages/Artisanat - New",
+    "/Jeu/Regles 2.0/Combat/Magie/Magie et crystaux",
     "/Jeu/Regles 2.0/Creation et niveaux",
-    "/Jeu/Regles 2.0/Combat/Preparation de lequipement"
+    "/Jeu/Regles 2.0/Apprentissages/Erudition",
+    "/Jeu/Regles 2.0/Combat/Equipement/Preparation de lequipement",
+    "/Jeu/Regles 2.0/Combat/Effets"
   ],
-  "/Jeu/Regles 2.0/Combat/Types de magie": [
-    "/Jeu/Regles 2.0/Combat/Magie et crystaux"
+  "/Jeu/Regles 2.0/Apprentissages/Apprentissages - New": [
+    "/Jeu/Regles 2.0/Apprentissages/Misc/Rappel",
+    "/Jeu/Regles 2.0/Apprentissages/Artisanat - New",
+    "/Jeu/Regles 2.0/Apprentissages/Alchimie - New",
+    "/Jeu/Regles 2.0/Apprentissages/Erudition"
   ],
-  "/Jeu/Regles 2.0/Apprentissages/Apprentissages - New": [],
-  "/Jeu/Regles 2.0/Apprentissages/Artisanat - New": [],
+  "/Jeu/Regles 2.0/Apprentissages/Artisanat - New": [
+    "/Jeu/Regles 2.0/Apprentissages/Misc/Rappel",
+    "/Jeu/Regles 2.0/Apprentissages/Alchimie - New",
+    "/Jeu/Regles 2.0/Apprentissages/Erudition"
+  ],
   "/Jeu/Regles 2.0/Apprentissages/Erudition": [
-    "/Jeu/Regles 2.0/Combat/Preparation de lequipement"
+    "/Jeu/Regles 2.0/Apprentissages/Misc/Rappel",
+    "/Jeu/Regles 2.0/Combat/Equipement/Preparation de lequipement"
   ],
   "/Jeu/Regles 2.0/Combat/Energie et blessures": [],
   "/Jeu/Regles 2.0/Creation et niveaux": [
     "/Jeu/Regles 2.0/Combat/Energie et blessures",
     "/Jeu/Regles 2.0/Combat/Maniements et styles",
-    "/Jeu/Regles 2.0/Combat/Magie et crystaux",
+    "/Jeu/Regles 2.0/Combat/Magie/Magie et crystaux",
     "/Jeu/Regles 2.0/Regles de base",
     "/Jeu/Regles 2.0/Competences/Perception-2",
     "/Jeu/Regles 2.0/Creation et niveaux"
@@ -439,12 +432,8 @@
     "/Jeu/Regles 2.0/Combat/Maniements et styles",
     "/Jeu/Regles 2.0/Regles de base",
     "/Jeu/Regles 2.0/Combat/Energie et blessures",
-    "/Jeu/Regles 2.0/Tokens"
-  ],
-  "/Jeu/Regles 2.0/Tokens": [
-    "/Jeu/Regles 2.0/Regles de base",
-    "/Jeu/Regles 2.0/Combat/Energie et blessures",
-    "/Jeu/Regles 2.0/Guide MJ - Ennemis"
+    "/Jeu/Regles 2.0/Combat/Tokens",
+    "/Jeu/Regles 2.0/Combat/Effets"
   ],
   "/Jeu/Sessions du Masque/Hub": [
     "/Jeu/Sessions du Masque/Joueurs/Arek",
@@ -454,7 +443,8 @@
     "/Jeu/Sessions du Masque/Joueurs/Leoric"
   ],
   "/Jeu/Regles 2.0/Guide MJ - Ennemis": [
-    "/Jeu/Regles 2.0/Tokens"
+    "/Jeu/Regles 2.0/Combat/Tokens",
+    "/Jeu/Regles 2.0/Combat/Effets"
   ],
   "/Jeu/Regles 2.0/Exploration/Dungeon crawl": [
     "/Jeu/Regles 2.0/Exploration/Dungeon crawl",
@@ -475,6 +465,7 @@
     "/Jeu/Regles 2.0/Caravane/Caravane",
     "/Jeu/Regles 2.0/Exploration/Dungeon crawl",
     "/Jeu/Regles 2.0/Guide MJ - Ennemis",
+    "/Jeu/Regles 2.0/Caravane/Compagnons",
     "/Jeu/Regles 2.0/Combat/Energie et blessures",
     "/Jeu/Regles 2.0/Exploration/Inventaire",
     "/Jeu/Regles 2.0/Apprentissages/Apprentissages - New"
@@ -513,5 +504,46 @@
     "/Jeu/Regles 2.0/Competences/Perception-2",
     "/Jeu/Regles 2.0/Creation et niveaux"
   ],
-  "/Jeu/Sessions du Masque/Scenes/08. Domaine du Masque": []
+  "/Jeu/Sessions du Masque/Scenes/08. Domaine du Masque": [],
+  "/Jeu/Regles 2.0/Caravane/Compagnons": [],
+  "/Jeu/Regles 2.0/Combat/Effets": [
+    "/Jeu/Regles 2.0/Regles de base",
+    "/Jeu/Regles 2.0/Combat/Effets",
+    "/Jeu/Regles 2.0/Combat/Magie/Magie et crystaux",
+    "/Jeu/Regles 2.0/Competences/Dexterite-2",
+    "/Jeu/Regles 2.0/Competences/Force-2",
+    "/Jeu/Regles 2.0/Combat/Energie et blessures",
+    "/Jeu/Regles 2.0/Combat/Magie/Types de magie",
+    "/Jeu/Regles 2.0/Combat/Equipement/Preparation de lequipement",
+    "/Jeu/Regles 2.0/Combat/Tokens"
+  ],
+  "/Jeu/Regles 2.0/Combat/Equipement/Armes de melee": [
+    "/Jeu/Regles 2.0/Regles de base",
+    "/Jeu/Regles 2.0/Combat/Maniements et styles",
+    "/Jeu/Regles 2.0/Combat/Equipement/Preparation de lequipement"
+  ],
+  "/Jeu/Regles 2.0/Combat/Equipement/Armes a distance": [
+    "/Jeu/Regles 2.0/Regles de base",
+    "/Jeu/Regles 2.0/Combat/Maniements et styles"
+  ],
+  "/Jeu/Regles 2.0/Combat/Equipement/Armures et boucliers": [],
+  "/Jeu/Regles 2.0/Combat/Equipement/Preparation de lequipement": [
+    "/Jeu/Regles 2.0/Apprentissages/Erudition",
+    "/Jeu/Regles 2.0/Combat/Effets"
+  ],
+  "/Jeu/Regles 2.0/Combat/Magie/Magie et crystaux": [
+    "/Jeu/Regles 2.0/Combat/Magie/Types de magie",
+    "/Jeu/Regles 2.0/Combat/Magie/Magie et crystaux",
+    "/Jeu/Regles 2.0/Combat/Maniements et styles",
+    "/Jeu/Regles 2.0/Combat/Energie et blessures"
+  ],
+  "/Jeu/Regles 2.0/Combat/Magie/Types de magie": [
+    "/Jeu/Regles 2.0/Combat/Magie/Magie et crystaux",
+    "/Jeu/Regles 2.0/Combat/Effets"
+  ],
+  "/Jeu/Regles 2.0/Combat/Tokens": [
+    "/Jeu/Regles 2.0/Regles de base",
+    "/Jeu/Regles 2.0/Combat/Energie et blessures",
+    "/Jeu/Regles 2.0/Guide MJ - Ennemis"
+  ]
 }
