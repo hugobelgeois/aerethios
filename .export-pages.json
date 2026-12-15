@@ -5,36 +5,45 @@
   "pages": {
     "Bestiaire/Bestiaire.md": {
       "links": [],
-      "text": "Les créatures du monde se regroupent en différentes catégories. Un Arvens ou un Templis se doit de connaître les catégories qui le concernent s'il souhaite être efficace dans son domaine. Créatures Terrestres Entités combattues par les Arvens à l'aide de méthodes de combat conventionnelles. Créatures Planaires Entités combattues par les Templis Altérations Imbibé de magie (développe des abilités magiques posistives) Renforcé (les os sortent du corps pour faire un exo-squelette) Nécrosé de magie (comportement anormaux, régénération rapide, sorte de cancer) Parasité/ Symbioté Sacré Totémique (lié à un culte, sa force croît avec le nombre d’adorateurs ou de sacrifices) Cyclique (change d’apparence et de pouvoirs selon un cycle) Tailles Minuscule (rat, chauve-souris, familier) Petit (chien, gobelin, loup) Normal (humain, orc, ogre jeune) Grand (ours, troll, wyverne) Énorme (hydre, éléphant, ogroides puissants) Titanesque (dragons anciens, colosses, avatars des dieux)",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [],
-        "embeds": [],
-        "unresolved": [
-          "aerethios/docs/Jeu/Règles/Compétences/Compétences de Maisons/Arvens",
-          "aerethios/docs/Jeu/Règles/Compétences/Compétences de Maisons/Templis"
-        ],
-        "anchors": []
-      },
-      "depsKey": "U aerethios/docs/Jeu/Règles/Compétences/Compétences de Maisons/Arvens \nU aerethios/docs/Jeu/Règles/Compétences/Compétences de Maisons/Templis "
-    },
-    "Bestiaire/Planaires/Planaires.md": {
-      "links": [
-        "/Bestiaire/Planaires/Dieux/Dieux"
-      ],
-      "text": "Vampires Gobelins Esprits Spectres une âme libre non dangereuse dans cet état Dieux Possédés une âme possède un vivant et remplace son âme Ressuscités une âme récupère son corps d'origine Liches sorcier qui s'est séparé de son âme Vampires",
+      "text": "Les créatures du monde se regroupent en différentes catégories. Un Arvens ou un Templis se doit de connaître les catégories qui le concernent s'il souhaite être efficace dans son domaine. Créatures Terrestres Entités combattues par les Arvens à l'aide de méthodes de combat conventionnelles. Humanoïdes Humain Nain Elfe Orc Calico Hybrides Mutations / Maladies Vampire Evolutifs Naga Symbiotiques Hommes-bêtes Chimères Magiques Invocation Elémentaire Mimics Mythiques Ange Démon Draconide Naturels Bête Insectoïde Nécrophages Plantes Fixées Animées Parasites Créatures Planaires Entités combattues par les Templis Gobelins Esprits Spectres Dieux Possédés Ressuscités Liches Altérations Imbibé de magie (développe des abilités magiques posistives) Renforcé (les os sortent du corps pour faire un exo-squelette) Nécrosé de magie (comportement anormaux, régénération rapide, sorte de cancer) Parasité/ Symbioté Sacré Totémique (lié à un culte, sa force croît avec le nombre d’adorateurs ou de sacrifices) Cyclique (change d’apparence et de pouvoirs selon un cycle) Tailles Minuscule (rat, chauve-souris, familier) Petit (chien, gobelin, loup) Normal (humain, orc, ogre jeune) Grand (ours, troll, wyverne) Énorme (hydre, éléphant, ogroides puissants) Titanesque (dragons anciens, colosses, avatars des dieux)",
       "plugins": [],
       "assets": [],
       "css": [],
       "deps": {
         "links": [
+          "Bestiaire/Terrestres/Humanoïdes/Humanoïdes.md",
+          "Bestiaire/Terrestres/Humanoïdes/Humain.md",
+          "Bestiaire/Terrestres/Humanoïdes/Nain.md",
+          "Bestiaire/Terrestres/Humanoïdes/Elfe.md",
+          "Bestiaire/Terrestres/Humanoïdes/Orc.md",
+          "Bestiaire/Terrestres/Humanoïdes/Calico.md",
+          "Bestiaire/Terrestres/Hybrides/Hybrides.md",
+          "Bestiaire/Terrestres/Hybrides/Vampire.md",
+          "Bestiaire/Terrestres/Hybrides/Naga.md",
+          "Bestiaire/Terrestres/Mythiques/Mythiques.md",
+          "Bestiaire/Terrestres/Naturels/Naturels.md",
+          "Bestiaire/Terrestres/Plantes/Plantes.md",
           "Bestiaire/Planaires/Dieux/Dieux.md"
         ],
         "embeds": [],
         "unresolved": [
-          "Vampires",
+          "aerethios/docs/Jeu/Règles/Compétences/Compétences de Maisons/Arvens",
+          "aerethios/docs/Jeu/Règles/Compétences/Compétences de Maisons/Templis",
+          "Mutations",
+          "Evolutifs",
+          "Symbiotiques",
+          "Hommes-bêtes",
+          "Chimères",
+          "Magiques",
+          "Invocation",
+          "Elémentaire",
+          "Mimics",
+          "Ange",
+          "Démon",
+          "Draconide",
+          "Bête",
+          "Insectoïde",
+          "Nécrophages",
           "Gobelins",
           "Esprits",
           "Spectres",
@@ -44,248 +53,10 @@
         ],
         "anchors": []
       },
-      "depsKey": "L Bestiaire/Planaires/Dieux/Dieux.md 1 e\nU Esprits \nU Gobelins \nU Liches \nU Possédés \nU Ressuscités \nU Spectres \nU Vampires "
-    },
-    "Bestiaire/Terrestres/Humanoïdes/Calico.md": {
-      "links": [],
-      "text": "Les Calicos sont des animaux ayant vécu durant plusieurs générations à proximité de crystaux magiques. L'énergie magique a progressivement modifié leur organisme, développant leurs capacités cognitives jusqu'à leur permettre d'acquérir une conscience comparable à celle des humanoïdes. Leur corps contient naturellement de nombreux micro-crystaux qui continuent d'alimenter leur développement intellectuel et leurs aptitudes magiques. Lore Apparence Les Calicos mesurent généralement autour d'un mètre de haut et conservent les caractéristiques physiques de leur espèce d'origine. Leur croissance dépend directement de la manière dont la magie est utilisée durant leur jeunesse : Si leur cerveau est stimulé par l'apprentissage et l'observation, la magie se concentre dans leurs connexions neuronales, favorisant leur intelligence et limitant leur croissance physique. Si cette stimulation est insuffisante, la magie se répand dans l'ensemble du corps, produisant des créatures beaucoup plus massives, puissantes et dangereuses. Société On distingue généralement deux grands groupes : Calicos civilisés Ayant grandi au contact des humanoïdes, ils marchent sur deux pattes, utilisent des outils et adoptent souvent les comportements des peuples qu'ils ont observés. Calicos sauvages Plus proches de leur nature animale, ils possèdent une intelligence variable mais ne cherchent pas nécessairement à reproduire les modes de vie humanoïdes. Culture Chaque culture Calico est influencée par deux facteurs : Les sociétés humanoïdes qu'elle a observées. Les instincts propres à l'animal dont elle est issue. Ainsi, deux communautés Calicos peuvent avoir très peu de points communs malgré leur origine commune. Particularités Grande affinité avec la magie. Corps naturellement imprégné de micro-crystaux. Forte diversité culturelle et comportementale.",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [],
-        "embeds": [],
-        "unresolved": [],
-        "anchors": []
-      },
-      "depsKey": ""
-    },
-    "Bestiaire/Terrestres/Humanoïdes/Elfe.md": {
-      "links": [],
-      "text": "Les Elfes sont les descendants directs d'une union entre une divinité et un humanoïde. Bien qu'ils possèdent du sang divin, celui-ci ne leur confère qu'un seul véritable don : l'immortalité. Nature Les Elfes ne vieillissent pas et ne peuvent pas se reproduire. Ils ne ressentent que très peu d'émotions et peinent à comprendre les préoccupations des autres peuples, notamment leur obsession pour la survie, la famille ou l'amélioration de leur condition. Obsession Chaque Elfe développe très tôt une obsession unique qui définit l'intégralité de son existence. Cette obsession est fortement influencée par la divinité dont il descend. Toute sa vie sera consacrée à cet unique objectif. Un Elfe peut ainsi passer plusieurs siècles : à perfectionner son art ; à étudier un sujet ; à mener une guerre ; à poursuivre une découverte. Tout le reste devient secondaire. Société Les Elfes ne ressentent aucun besoin naturel de vivre en communauté. Ils fréquentent d'autres individus uniquement lorsque cela sert leur obsession. Même les communautés elfiques sont rares et généralement temporaires. Réputation Les autres peuples se méfient souvent des Elfes. Un Elfe est incapable d'abandonner son obsession, même lorsque cela implique : de trahir un allié ; de provoquer une catastrophe ; de sacrifier des innocents. Leur parole n'est donc jamais considérée comme totalement fiable. Particularités Immortels. Stériles. Faible compréhension émotionnelle. Dévouement absolu à une obsession unique.",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [],
-        "embeds": [],
-        "unresolved": [],
-        "anchors": []
-      },
-      "depsKey": ""
-    },
-    "Bestiaire/Terrestres/Humanoïdes/Humain.md": {
-      "links": [],
-      "text": "Les Humains constituent l'espèce la plus répandue d'Aerethios. Ils ne possèdent ni dons innés remarquables ni faiblesses majeures. Nature Les Humains sont capables de s'adapter à presque toutes les situations. Là où les autres peuples sont définis par leur origine ou leur nature, les Humains sont définis par leur capacité à évoluer. Mentalité Ils cherchent constamment à : explorer ; créer ; apprendre ; dépasser leurs limites. Leur volonté est réputée particulièrement difficile à briser. Même face à des obstacles insurmontables, ils continuent souvent à avancer. Réputation Les autres peuples considèrent souvent les Humains comme imprévisibles. Ils sont capables de transformer des idées impossibles en réalités, parfois au prix de leur propre sécurité. Particularités Grande capacité d'adaptation. Forte volonté. Curiosité naturelle. Présents dans toutes les régions du monde.",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [],
-        "embeds": [],
-        "unresolved": [],
-        "anchors": []
-      },
-      "depsKey": ""
-    },
-    "Bestiaire/Terrestres/Humanoïdes/Humanoïdes.md": {
-      "links": [
-        "/Bestiaire/Terrestres/Humanoides/Humain",
-        "/Bestiaire/Terrestres/Humanoides/Nain",
-        "/Bestiaire/Terrestres/Humanoides/Elfe",
-        "/Bestiaire/Terrestres/Humanoides/Orc",
-        "/Bestiaire/Terrestres/Humanoides/Calico"
-      ],
-      "text": "Définit les entités se tenant debout dotées d'une intelligence sociale inter-espèce Humain Nain Elfe Orc Calico",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [
-          "Bestiaire/Terrestres/Humanoïdes/Humain.md",
-          "Bestiaire/Terrestres/Humanoïdes/Nain.md",
-          "Bestiaire/Terrestres/Humanoïdes/Elfe.md",
-          "Bestiaire/Terrestres/Humanoïdes/Orc.md",
-          "Bestiaire/Terrestres/Humanoïdes/Calico.md"
-        ],
-        "embeds": [],
-        "unresolved": [],
-        "anchors": []
-      },
-      "depsKey": "L Bestiaire/Terrestres/Humanoïdes/Calico.md 1 e\nL Bestiaire/Terrestres/Humanoïdes/Elfe.md 1 e\nL Bestiaire/Terrestres/Humanoïdes/Humain.md 1 e\nL Bestiaire/Terrestres/Humanoïdes/Nain.md 1 e\nL Bestiaire/Terrestres/Humanoïdes/Orc.md 1 e"
-    },
-    "Bestiaire/Terrestres/Humanoïdes/Nain.md": {
-      "links": [],
-      "text": "Originaires des profondeurs de Nirina, les Nains ont passé la majeure partie de leur histoire sous terre. Pendant des siècles, ils exploitèrent les immenses réseaux miniers situés sous la capitale, fournissant minerais et innovations à la couronne en échange de nourriture et de protection. Apparence Leur petite taille résulte de plusieurs générations passées dans les profondeurs : espaces confinés ; faible exposition à la lumière ; ressources limitées. Leur morphologie compacte est parfaitement adaptée à la vie souterraine. Histoire Avant la Grande Fracture, leur existence était tenue secrète afin d'éviter les tensions avec la population humaine. Lorsque les mines s'effondrèrent durant la Grande Fracture, un immense nuage de cendres apparut au-dessus de la capitale. Protégés par cette obscurité permanente, les Nains purent enfin vivre à la surface. Aujourd'hui, la capitale est composée d'environ : 60 % d'humains ; 30 % de nains; 10 % d'autres races. Bien qu'ils aient été pleinement accepté dans la capitale, le reste du continent possède un certain dégout des nains, les chassant dans les lieux les moins accueillant du pays. Le Nuage Les Nains restent extrêmement sensibles à la lumière solaire. Pour survivre en surface, ils ont développé de vastes technologies industrielles produisant d'importantes quantités de fumée et de pollution afin d'étendre les zones habitables. Cela a réduit les jours de clarté à un dizaine par mois. Le déplacement du grand nuage de cendres rythme également leur calendrier et leurs traditions. Des lois ont été créées pour interdire toute forme de lumière lors de leur célébration, afin qu'ils puissent profiter pleinement de leur culture. L'Armure Pour un Nain, l'armure ne constitue pas un simple équipement. Elle est considérée comme une seconde peau. Montrer son visage à quelqu'un est un acte d'une immense confiance. De nombreuses cérémonies utilisent ce symbole : mariages ; funérailles ; serments ; adoubements. Religion Les Nains vénèrent principalement Obel, le Dieu Affamé. À leurs yeux, il est celui qui leur a permis de quitter les profondeurs et de grandir aux côtés des humains. Cette relation dépasse souvent la simple foi religieuse et s'apparente à une profonde gratitude historique. Particularités Grande tradition d'ingénierie. Culture fortement liée à l'armure. Vulnérabilité au soleil. Maîtrise des machines et automates.",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [],
-        "embeds": [],
-        "unresolved": [],
-        "anchors": []
-      },
-      "depsKey": ""
-    },
-    "Bestiaire/Terrestres/Humanoïdes/Orc.md": {
-      "links": [],
-      "text": "Les Orcs naissent de l'union entre un Humain et un animal. Semblables aux humains, ils sont cependant généralement plus grands et plus musclés que ceux-ci. Ils conservent cependant certains traits de leur parent animal, et la couleur de leur peau tire généralement sur le vert, le brun ou le gris. Nature Les Orcs sont guidés par un instinct particulier qui les pousse naturellement vers les Humains. Ils perçoivent inconsciemment chez eux une forme d'autorité naturelle, souvent décrite comme une aura de domination. Cette fascination est purement biologique et ne dépend d'aucune religion. Société Les Orcs respectent profondément les Humains. Ils ne leur obéissent pas systématiquement, mais cherchent généralement leur approbation et évitent de leur nuire. Un Orc n'attaquera presque jamais un Humain sans provocation préalable. Tribus Lorsqu'aucun Humain n'est présent, les Orcs se regroupent en tribus composées d'individus partageant le même héritage animal. Les relations entre tribus sont souvent marquées par la compétition, l'agressivité et les conflits territoriaux. Influence animale L'animal dont l'Orc descend influence fortement : son tempérament ; ses instincts ; ses aptitudes physiques. Quelques exemples : Orc-ours : force et endurance. Orc-loup : esprit de groupe et coordination. Orc-sanglier : agressivité et résistance. Religion Les Orcs accordent peu d'importance aux dieux. Pour beaucoup d'entre eux, les Humains occupent déjà une place suffisamment proche du divin pour rendre le reste secondaire. Particularités Hybrides entre humains et animaux. Respect instinctif envers l'humanité. Organisation tribale. Capacités influencées par leur héritage animal.",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [],
-        "embeds": [],
-        "unresolved": [],
-        "anchors": []
-      },
-      "depsKey": ""
-    },
-    "Bestiaire/Terrestres/Hybrides/Hybrides.md": {
-      "links": [
-        "/Bestiaire/Terrestres/Hybrides/Vampire",
-        "/Bestiaire/Terrestres/Hybrides/Naga"
-      ],
-      "text": "Définit les créatures ayant des origines venant d'au moins 2 espèces différentes. Mutations / Maladies Vampire Evolutifs Naga Symbiotiques Hommes-bêtes Chimères",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [
-          "Bestiaire/Terrestres/Hybrides/Vampire.md",
-          "Bestiaire/Terrestres/Hybrides/Naga.md"
-        ],
-        "embeds": [],
-        "unresolved": [
-          "Mutations",
-          "Evolutifs",
-          "Symbiotiques",
-          "Hommes-bêtes",
-          "Chimères"
-        ],
-        "anchors": []
-      },
-      "depsKey": "L Bestiaire/Terrestres/Hybrides/Naga.md 1 e\nL Bestiaire/Terrestres/Hybrides/Vampire.md 1 e\nU Chimères \nU Evolutifs \nU Hommes-bêtes \nU Mutations \nU Symbiotiques "
-    },
-    "Bestiaire/Terrestres/Hybrides/Vampire.md": {
-      "links": [],
-      "text": "Maladie du corps (et plus précisément du sang). Leurs cellules sont fortement ralenties, ce qui fait qu'ils vieillissent et se régénèrent très lentement (une coupure qui se cicatrise en 1 jour peut prendre 1 an pour un vampire). Ils ne peuvent pas produire leur propre sang. Ils sont obligés de récupérer le sang d'autres entités pour se soigner et devenir plus forts. Pour convertir quelqu'un en vampire, le vampire doit mordre cette personne et injecter son sang depuis ses dents (comme du venin de serpent). A moins d'être un vampire très puissant avec déjà beaucoup d'acolytes en soutient, cela représente souvent un risque mortel pour le vampire. Il y a plusieurs grandes classes de vampires; ceux qui sont agressifs et qui veulent consommer le plus de sang de haute qualité afin de devenir plus fort, ceux qui n'ont pas voulu de cette maladie et qui essaie d'être accepté par le reste de la société, ceux qui veulent devenir plus fort sans consommer du sang. Les vampires en quête de pouvoir vont infecter des gens contre leur gré pour agrandir leur rang. Généralement ces gens n'apprécient pas d'être infecté contre leur gré, donc les vampires les engrossent pour que leur progéniture naisse vampire. Ils se débarrassent ensuite du parent pour éduquer l'enfant avec leur valeur. Les vampires malades sont des humains normaux, mais les enfants vampires sont des sortes d'aliens qui se nourrissent de l'essence de leur mère avant de la tuer en naissant. Ils grandissent plus vite qu'un enfant humain, et peuvent se transformer en vampire comme dans skyrim (la nuit). Les vampires ont automatiquement accès à la magie de ténèbres, mais ne peuvent pas se servir de la magie lorsqu'ils sont sous le soleil.",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [],
-        "embeds": [],
-        "unresolved": [],
-        "anchors": []
-      },
-      "depsKey": ""
-    },
-    "Bestiaire/Terrestres/Magiques/Magiques.md": {
-      "links": [],
-      "text": "Invocation Elémentaire Mimics Draconide",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [],
-        "embeds": [],
-        "unresolved": [
-          "Invocation",
-          "Elémentaire",
-          "Mimics",
-          "Draconide"
-        ],
-        "anchors": []
-      },
-      "depsKey": "U Draconide \nU Elémentaire \nU Invocation \nU Mimics "
-    },
-    "Bestiaire/Terrestres/Mythiques/Mythiques.md": {
-      "links": [],
-      "text": "Définit les entités dont les pouvoirs peuvent côtoyer celui des dieux. issus des dieux ou de la Fracture Ange Démon",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [],
-        "embeds": [],
-        "unresolved": [
-          "Ange",
-          "Démon"
-        ],
-        "anchors": []
-      },
-      "depsKey": "U Ange \nU Démon "
-    },
-    "Bestiaire/Terrestres/Naturels/Naturels.md": {
-      "links": [],
-      "text": "Toutes les créatures qui existent dans le vrai monde mais dont la taille peut avoir été modifiée Bête Insectoïde Nécrophages",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [],
-        "embeds": [],
-        "unresolved": [
-          "Bête",
-          "Insectoïde",
-          "Nécrophages"
-        ],
-        "anchors": []
-      },
-      "depsKey": "U Bête \nU Insectoïde \nU Nécrophages "
-    },
-    "Bestiaire/Terrestres/Plantes/Plantes.md": {
-      "links": [],
-      "text": "Définit les créatures dont le sang est remplacé par de la sève (entre autre) et qui ne possèdent pas d'organes. Fixées agissent lentement, ex. carnivores, lianes constricteurs Animées formes animales ou humanoïdes, ex. homme-champignon, dryades Parasites",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [],
-        "embeds": [],
-        "unresolved": [],
-        "anchors": []
-      },
-      "depsKey": ""
-    },
-    "Bestiaire/Terrestres/Terrestres.md": {
-      "links": [
-        "/Bestiaire/Terrestres/Humanoides/Humanoides",
-        "/Bestiaire/Terrestres/Hybrides/Hybrides",
-        "/Bestiaire/Terrestres/Magiques/Magiques",
-        "/Bestiaire/Terrestres/Mythiques/Mythiques",
-        "/Bestiaire/Terrestres/Naturels/Naturels",
-        "/Bestiaire/Terrestres/Plantes/Plantes"
-      ],
-      "text": "Humanoïdes Hybrides Magiques Mythiques Naturels Plantes",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [
-          "Bestiaire/Terrestres/Humanoïdes/Humanoïdes.md",
-          "Bestiaire/Terrestres/Hybrides/Hybrides.md",
-          "Bestiaire/Terrestres/Magiques/Magiques.md",
-          "Bestiaire/Terrestres/Mythiques/Mythiques.md",
-          "Bestiaire/Terrestres/Naturels/Naturels.md",
-          "Bestiaire/Terrestres/Plantes/Plantes.md"
-        ],
-        "embeds": [],
-        "unresolved": [],
-        "anchors": []
-      },
-      "depsKey": "L Bestiaire/Terrestres/Humanoïdes/Humanoïdes.md 1 e\nL Bestiaire/Terrestres/Hybrides/Hybrides.md 1 e\nL Bestiaire/Terrestres/Magiques/Magiques.md 1 e\nL Bestiaire/Terrestres/Mythiques/Mythiques.md 1 e\nL Bestiaire/Terrestres/Naturels/Naturels.md 1 e\nL Bestiaire/Terrestres/Plantes/Plantes.md 1 e"
+      "depsKey": "L Bestiaire/Planaires/Dieux/Dieux.md 1 -\nL Bestiaire/Terrestres/Humanoïdes/Calico.md 1 -\nL Bestiaire/Terrestres/Humanoïdes/Elfe.md 1 -\nL Bestiaire/Terrestres/Humanoïdes/Humain.md 1 -\nL Bestiaire/Terrestres/Humanoïdes/Humanoïdes.md 1 -\nL Bestiaire/Terrestres/Humanoïdes/Nain.md 1 -\nL Bestiaire/Terrestres/Humanoïdes/Orc.md 1 -\nL Bestiaire/Terrestres/Hybrides/Hybrides.md 1 -\nL Bestiaire/Terrestres/Hybrides/Naga.md 1 -\nL Bestiaire/Terrestres/Hybrides/Vampire.md 1 -\nL Bestiaire/Terrestres/Mythiques/Mythiques.md 1 -\nL Bestiaire/Terrestres/Naturels/Naturels.md 1 -\nL Bestiaire/Terrestres/Plantes/Plantes.md 1 -\nU Ange \nU Bête \nU Chimères \nU Draconide \nU Démon \nU Elémentaire \nU Esprits \nU Evolutifs \nU Gobelins \nU Hommes-bêtes \nU Insectoïde \nU Invocation \nU Liches \nU Magiques \nU Mimics \nU Mutations \nU Nécrophages \nU Possédés \nU Ressuscités \nU Spectres \nU Symbiotiques \nU aerethios/docs/Jeu/Règles/Compétences/Compétences de Maisons/Arvens \nU aerethios/docs/Jeu/Règles/Compétences/Compétences de Maisons/Templis "
     },
     "Jeu/Campagne 2/Joueurs/Aldrich.md": {
-      "links": [
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Force",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Dexterite",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Mental",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Perception",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Charisme"
-      ],
+      "links": [],
       "text": "Personnage tmp Vie 50 Armure - Crystal - Points à attribuer 55 Force 0 -5 Dextérité 0 -5 Mental 0 -5 Perception 0 -5 Charisme 0 -5 Air 0 (-) Eau 0 (-) Roche 0 (-) Feu 0 (-) Foudre 0 (-) Lumière 0 (-) Ténèbres 0 (-) Compétences Force Dextérité Mental Perception Charisme Inventaire Inventory 0 pc 0 (1) / 20 PI 1× Hache 1 Equipped Not in catalog 1 PI Banque Bank 0 pc 1× Armure Not in catalog 1 PI Notes Objectif court terme : Maîtriser la magie Objectifs Long terme : Abattre Zaledra à qui il doit sa maladie et sa dette Soigner/ Atténuer la maladie vampirique à l'aide de la magie/ de mécanismes Trouver le vampire qui aurait contré sa maladie pour en savoir plus Histoire Nain solitaire de Kothula de 113 ans Est devenu vampire pour pouvoir rembourser une dette sur le très long terme auprès de Zaledra S'adonne aux recherches sur cette maladie pour atténuer ses effets/ la soigner Il fabrique des machines (dont il est fier) qui analysent et filtrent le sang sans tuer, mais commence à atteindre les limites et doit se pencher sur la magie pour aller plus loin Profite de sa faiblesse de nain face à la lumière pour cacher sa maladie sous une armure Sa maladie l'a rendu solitaire pour éviter les dérapages, et il est ainsi devenu discret et ne parle pas sans raison Honte d'être un vampire et méfiance envers eux Il ment pour ne pas qu'on le sache, ni qu'on sache qu'il a consommé des vivants avant de maitriser sa maladie Il est connu localement et répare les objets des villageois par moment Il connait Loïc, chez qui il va régulièrement demander un verre de sang Connaissances : +++Vampire (lore, relation magique(eau + ténèbres = sang), fonctionnement, ...) ++Artificier/ Ingénieur (pratique & théorique) +Architecte (théorique) +Nain Justifier qu'il soit lvl 0/1 Il est resté dans les études longtemps, stagne et pense que voyager pourrait aider à débloquer des choses + Apprendre la magie Accompagnera les joueurs s'ils ont un objectif commun et qu'ils le convainquent Étape 0 : Inspiration Quel personnage existant de n'importe quel média t'inspire Quel musique d'ambiance (sans/ peu de paroles) représente ton personnage Quel est LE trait de caractère qui peut représenter à lui seul ton personnage (un extrême peut faciliter le RP) Ex : une voix, un accent, une émotion, ...",
       "plugins": [
         "obsidian-5e-statblocks"
@@ -306,16 +77,10 @@
         "unresolved": [],
         "anchors": []
       },
-      "depsKey": "L Jeu/Archives/Règles - Old/Compétences/Attributs/Charisme.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Dextérité.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Force.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Mental.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Perception.md 1 e"
+      "depsKey": "L Jeu/Archives/Règles - Old/Compétences/Attributs/Charisme.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Dextérité.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Force.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Mental.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Perception.md 1 -"
     },
     "Jeu/Campagne 2/Joueurs/Ligolas.md": {
-      "links": [
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Force",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Dexterite",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Mental",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Perception",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Charisme"
-      ],
+      "links": [],
       "text": "Personnage tmp Vie 50 Armure - Crystal - Points à attribuer 55 Force 0 -5 Dextérité 0 -5 Mental 0 -5 Perception 0 -5 Charisme 0 -5 Air 0 (-) Eau 0 (-) Roche 0 (-) Feu 0 (-) Foudre 0 (-) Lumière 0 (-) Ténèbres 0 (-) Compétences Force Dextérité Mental Perception Charisme Inventaire Inventory 0 pc 0 (1) / 20 PI 1× Hache 1 Equipped Not in catalog 1 PI Banque Bank 0 pc 1× Armure Not in catalog 1 PI Notes Elfe de Kothula, enfant du Dieu Dormant. Mémoire perdue depuis un accident om on a dû lui recoudre la jambe avec un bijoux magique (~collier). Obsession sur les bijoux pour comprendre comment on l'a soignée et comment elle peut aider d'autres personnes ayant le même mal. Alas Veritas - Alan Sivestri Maison, Guildes et Organisations Arvens Runild Scienctes Templis Relations Nom Relation",
       "plugins": [
         "obsidian-5e-statblocks"
@@ -336,16 +101,10 @@
         "unresolved": [],
         "anchors": []
       },
-      "depsKey": "L Jeu/Archives/Règles - Old/Compétences/Attributs/Charisme.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Dextérité.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Force.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Mental.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Perception.md 1 e"
+      "depsKey": "L Jeu/Archives/Règles - Old/Compétences/Attributs/Charisme.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Dextérité.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Force.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Mental.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Perception.md 1 -"
     },
     "Jeu/Campagne 2/Joueurs/Ronronov.md": {
-      "links": [
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Force",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Dexterite",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Mental",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Perception",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Charisme"
-      ],
+      "links": [],
       "text": "Personnage tmp Vie 50 Armure - Crystal - Points à attribuer 55 Force 0 -5 Dextérité 0 -5 Mental 0 -5 Perception 0 -5 Charisme 0 -5 Air 0 (-) Eau 0 (-) Roche 0 (-) Feu 0 (-) Foudre 0 (-) Lumière 0 (-) Ténèbres 0 (-) Compétences Force Dextérité Mental Perception Charisme Inventaire Inventory 0 pc 0 (1) / 20 PI 1× Hache 1 Equipped Not in catalog 1 PI Banque Bank 0 pc 1× Armure Not in catalog 1 PI Notes Calico (Meowscular Chef MHW) de Kothula Ancien prêtre, il a été réquisitionné par l'armée pour soigner les arrières troupes, avant de devenir cuisinier Il connait déjà Diego qui est un habitué de son restaurant",
       "plugins": [
         "obsidian-5e-statblocks"
@@ -366,49 +125,10 @@
         "unresolved": [],
         "anchors": []
       },
-      "depsKey": "L Jeu/Archives/Règles - Old/Compétences/Attributs/Charisme.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Dextérité.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Force.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Mental.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Perception.md 1 e"
-    },
-    "Bestiaire/Planaires/Dieux/Dieux.md": {
-      "links": [],
-      "text": "Gamesh, Dieu Scintillant Dieu de la possession et du partage. Aerel, Grande Mère Déesse de la fertilité et du plaisir. Radeon, Dieu Dormant Dieu des rêves et des ambitions. Obel, Dieu Affamé Dieu d'élévation et de grandeur Kira, Dieu Pourpre Dieu de la guerre et de l'amour. Imet, Dieu Patient Dieu de la vie et de la mort.",
-      "plugins": [],
-      "assets": [
-        "C:\\Users\\hfr\\Documents\\Vaults\\Aerethios\\Images\\dieu-scintillant.png",
-        "C:\\Users\\hfr\\Documents\\Vaults\\Aerethios\\Images\\grande-mère.png",
-        "C:\\Users\\hfr\\Documents\\Vaults\\Aerethios\\Images\\dieu-dormant.png",
-        "C:\\Users\\hfr\\Documents\\Vaults\\Aerethios\\Images\\dieu-dormant-2.png",
-        "C:\\Users\\hfr\\Documents\\Vaults\\Aerethios\\Images\\dieu-pourpre.png"
-      ],
-      "css": [],
-      "deps": {
-        "links": [],
-        "embeds": [
-          "Images/dieu-scintillant.png",
-          "Images/grande-mère.png",
-          "Images/dieu-dormant.png",
-          "Images/dieu-dormant-2.png",
-          "Images/dieu-pourpre.png"
-        ],
-        "unresolved": [
-          "Gamesh, Dieu Scintillant",
-          "Aerel, Grande Mère",
-          "Radeon, Dieu Dormant",
-          "Obel, Dieu Affamé",
-          "Kira, Dieu Pourpre",
-          "Imet, Dieu Patient"
-        ],
-        "anchors": []
-      },
-      "depsKey": "E Images/dieu-dormant-2.png 1775225629721 -\nE Images/dieu-dormant.png 1775225629732 -\nE Images/dieu-pourpre.png 1775225629737 -\nE Images/dieu-scintillant.png 1775225629745 -\nE Images/grande-mère.png 1775225629813 -\nU Aerel, Grande Mère \nU Gamesh, Dieu Scintillant \nU Imet, Dieu Patient \nU Kira, Dieu Pourpre \nU Obel, Dieu Affamé \nU Radeon, Dieu Dormant "
+      "depsKey": "L Jeu/Archives/Règles - Old/Compétences/Attributs/Charisme.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Dextérité.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Force.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Mental.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Perception.md 1 -"
     },
     "Jeu/Campagne 2/Joueurs/Strauss.md": {
-      "links": [
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Force",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Dexterite",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Mental",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Perception",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Charisme"
-      ],
+      "links": [],
       "text": "Personnage tmp Vie 50 Armure - Crystal - Points à attribuer 55 Force 0 -5 Dextérité 0 -5 Mental 0 -5 Perception 0 -5 Charisme 0 -5 Air 0 (-) Eau 0 (-) Roche 0 (-) Feu 0 (-) Foudre 0 (-) Lumière 0 (-) Ténèbres 0 (-) Compétences Force Dextérité Mental Perception Charisme Inventaire Inventory 0 pc 0 (1) / 20 PI 1× Hache 1 Equipped Not in catalog 1 PI Banque Bank 0 pc 1× Armure Not in catalog 1 PI Notes Humain d'Ovliin Issu d'une fratrie de 4 enfants, l'aînée est une femme, ensuite un grand-frère, Strauss et puis une petite sœur (le premier homme est l'héritier légitime) Fort intraverti avec les inconnus, devient très à l'aise avec ses amis Ma famille c'est les Silvermane, les crinières d'argent. Le symbole de la famille qui est sur mon armure est un pégase en argent. J'ai été envoyé à Kothula parce que mon père en avait marre de ma timidité et que je devais embrasser mon statut plus fièrement parce que, même si je ne suis pas héritier, il attend de moi que je devienne une figure importante dans le monde, ce qui pèse sur mes épaules. Il va toujours se forcer pour les autres, il prend peu de décisions car on ne lui a jamais appris à avoir l'esprit d'un chef par peur qu'il se retourne contre son frère pour devenir l'héritier",
       "plugins": [
         "obsidian-5e-statblocks"
@@ -429,16 +149,10 @@
         "unresolved": [],
         "anchors": []
       },
-      "depsKey": "L Jeu/Archives/Règles - Old/Compétences/Attributs/Charisme.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Dextérité.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Force.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Mental.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Perception.md 1 e"
+      "depsKey": "L Jeu/Archives/Règles - Old/Compétences/Attributs/Charisme.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Dextérité.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Force.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Mental.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Perception.md 1 -"
     },
     "Jeu/Campagne 2/Joueurs/Urzok.md": {
-      "links": [
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Force",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Dexterite",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Mental",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Perception",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Charisme"
-      ],
+      "links": [],
       "text": "Personnage tmp Vie 50 Armure - Crystal - Points à attribuer 55 Force 0 -5 Dextérité 0 -5 Mental 0 -5 Perception 0 -5 Charisme 0 -5 Air 0 (-) Eau 0 (-) Roche 0 (-) Feu 0 (-) Foudre 0 (-) Lumière 0 (-) Ténèbres 0 (-) Compétences Force Dextérité Mental Perception Charisme Inventaire Inventory 0 pc 0 (1) / 20 PI 1× Hache 1 Equipped Not in catalog 1 PI Banque Bank 0 pc 1× Armure Not in catalog 1 PI Notes Orc (ascendant loup-mousse) de Kothula Est parti dans une forêt pour faire des recherches sur les ingrédients alchimiques qui recouvraient son parent animal Il était au croisement de plusieurs villages qu'il aidait en leur vendant des remèdes La forêt a fini par prendre feu, et il est parti pour d'autres aventures ? Étape 0 : Inspiration Quel personnage existant de n'importe quel média t'inspire Quel musique d'ambiance (sans/ peu de paroles) représente ton personnage Quel est LE trait de caractère qui peut représenter à lui seul ton personnage (un extrême peut faciliter le RP) Ex : une voix, un accent, une émotion, ... Étape 1 : Identité D'où viens-tu (Kothula, Ovliin, Nirina, Suraja) Si c'est ailleurs que Kothula, pourquoi as-tu voyagé jusque là (fuite, voyage, immigration, aventures, ..) Quel âge as-tu As-tu fait des études ou as-tu directement travaillé (voir les métiers) Quel est ton statut social (économies & réputation locale) Quel sont tes objectifs actuels (court et long terme) Quelle est ta plus grande fierté Quelle est ta plus grande honte Que refuses-tu de faire Quelle sont tes phobies Quel est ton plus grand mensonge Étape 2 : Relations As tu des proches (parents, partenaire, enfants, amis, ..) Leur statut (vivant, quel continent/ville, actif dans la société, métier, ..) Sous quelle occasion pourrait-on les croiser Est-ce qu'ils te manquent et inversement À qui dois-tu une dette Quel personnage que tu as rencontré/ entendu parler t'a marqué et pour quelle raison As-tu fait des promesses, possèdes-tu des objets qui sont précieux pour quelqu'un d'autre Étape 3 : Monde Quel lieu de ton enfance existe encore Quel lieu a disparu/ été grandement modifié Par quoi, pour quelle raison Dans quel groupe/ organisation as-tu travaillé/ étudié A-t'il eu des conflits avec un autre groupe A quel événement incroyable du monde as-tu assisté (procession d'un Doigt, bénédiction d'un dieu, destruction/ édification d'un bâtiment historique, ..) Comment cela t'a-t-il impacté Étape 4 : Intrigues Quel secret connais-tu ? Qui voudrait t'empêcher de le révéler Que risques-tu si la vérité éclate Quelle rumeur as-tu entendu",
       "plugins": [
         "obsidian-5e-statblocks"
@@ -461,7 +175,7 @@
         ],
         "anchors": []
       },
-      "depsKey": "L Jeu/Archives/Règles - Old/Compétences/Attributs/Charisme.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Dextérité.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Force.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Mental.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Perception.md 1 e\nU Jeu/Règles 2.0 WIP/Apprentissages/Apprentissages - New "
+      "depsKey": "L Jeu/Archives/Règles - Old/Compétences/Attributs/Charisme.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Dextérité.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Force.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Mental.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Perception.md 1 -\nU Jeu/Règles 2.0 WIP/Apprentissages/Apprentissages - New "
     },
     "Jeu/Campagne 2/Scenes/00a. 13-06-26.md": {
       "links": [],
@@ -493,30 +207,6 @@
       },
       "depsKey": "U Jeu/Règles 2.0 WIP/Apprentissages/Apprentissages - New "
     },
-    "Bestiaire/Terrestres/Hybrides/Naga.md": {
-      "links": [],
-      "text": "Ne maîtrise qu'une seule magie, qu'ils peuvent imprégner dans un artefact d'invocation d'élémentaire Grandit infiniment, les plus grands ont été obligé de se retirer dans les océans Après 100 ans, la partie humaine de leur corps devient plus massive qu'un humain normal De ce fait, ils font peur et sont souvent chassés, ce qui les force à vivre en petits groupes souvent en mouvement Ils vivaient dans une communauté avant la Grande Fracture mais la magie a rendu les hommes plus forts et ils ont été chassés à partir de ce moment là",
-      "plugins": [],
-      "assets": [
-        "C:\\Users\\hfr\\Documents\\Vaults\\Aerethios\\Images\\naga-water.png",
-        "C:\\Users\\hfr\\Documents\\Vaults\\Aerethios\\Images\\naga-sand.png",
-        "C:\\Users\\hfr\\Documents\\Vaults\\Aerethios\\Images\\naga-warrior.png",
-        "C:\\Users\\hfr\\Documents\\Vaults\\Aerethios\\Images\\naga-adult.png"
-      ],
-      "css": [],
-      "deps": {
-        "links": [],
-        "embeds": [
-          "Images/naga-water.png",
-          "Images/naga-sand.png",
-          "Images/naga-warrior.png",
-          "Images/naga-adult.png"
-        ],
-        "unresolved": [],
-        "anchors": []
-      },
-      "depsKey": "E Images/naga-adult.png 1775225629823 -\nE Images/naga-sand.png 1775225629825 -\nE Images/naga-warrior.png 1775225629833 -\nE Images/naga-water.png 1775225629840 -"
-    },
     "Jeu/Règles/Mini-Jeux/Commerçant.md": {
       "links": [
         "/Jeu/Regles/Mini-Jeux/Commercant",
@@ -542,334 +232,6 @@
         ]
       },
       "depsKey": "A Jeu/Règles/Mini-Jeux/Commerçant.md#Complications complications\nA Jeu/Règles/Mini-Jeux/Commerçant.md#Dépenses supplémentaires depenses-supplementaires\nA Jeu/Règles/Mini-Jeux/Commerçant.md#Main-d'œuvre main-dœuvre\nA Jeu/Règles/Mini-Jeux/Commerçant.md#Transports transports\nL Jeu/Règles/Economie.md 1 -\nL Jeu/Règles/Exploration/Inventaire.md 1 e\nL Jeu/Règles/Mini-Jeux/Commerçant.md 1 e"
-    },
-    "Jeu/Archives/Règles - Old/Apprentissages/Alchimie/Alchimie.md": {
-      "links": [
-        "/Jeu/Archives/Regles - Old/Apprentissages/Alchimie/Cuisinier",
-        "/Jeu/Archives/Regles - Old/Apprentissages/Alchimie/Invocateur",
-        "/Jeu/Archives/Regles - Old/Apprentissages/Alchimie/Potionniste"
-      ],
-      "text": "L’alchimie a pour objectif de transformer des composants en résultats. Les composants peuvent être de nature minérale, végétale ou magique. Selon son savoir-faire et son procédé, un alchimiste peut produire des substances, des objets consommables, ou même des formes de vie artificielles. Spécialisations Cuisinier Un Cuisinier combine des ingrédients de rareté basse (déchets) sans effets apparents pour en tirer le meilleur. Ses plats permettent de se nourrir tout en octroyant des bonus, le tout de façon économe. Invocateur Un Invocateur (également nommé Transmutateur ou Synthétiste) insuffle la magie vitale dans les composants pour leur donner forme et volonté. Ses œuvres peuvent aller de simples familiers alchimiques à de véritables entités conscientes, liées à leur créateur. L’invocateur se situe à la frontière entre l’alchimie et la magie ancienne, manipulant les lois de la vie plutôt que la matière seule. Potionniste Un Potionniste combine différents ingrédients pour créer des substances consommables. Ses créations prennent souvent la forme de potions, pommades ou huiles, capables d’altérer le corps, l’esprit ou l’environnement. Son art repose sur la précision, le dosage et la pureté des éléments employés. Fabrication Fabrication S’il s’agit d’une préparation dont le joueur ne connaît pas encore la recette, il doit d’abord réussir le Recherche Alchimique. Une fois la recette connue, il peut tenter une préparation à l’aide d’un jet de D20 + Niveau d'Alchimie. Pour réussir, le résultat final doit être supérieur à la difficulté totale de la création. Les chances de réussite dépendent : du niveau d’alchimie du joueur, du nombre total d’ingrédients utilisés, et de la rareté de chacun d’eux. Les malus de difficulté s’additionnent pour chaque ingrédient. Difficulté par ingrédient A chaque montée de niveau d'alchimie, le joueur obtient 3 points à répartir dans une ou plusieurs rareté pour laquelle/lesquelles il gagnera de l'affinité, réduisant ainsi sa difficulté de 1 par point. La difficulté va également baisser tous les 2 niveaux jusqu'au niveau 6. Déchet Commun Peu commun Rare Légendaire Niveau 0 10 15 20 25 30 Niveau 2 8 12 16 20 26 Niveau 4 6 8 12 16 22 Niveau 6 4 6 8 12 18 Amélioration maximale (score minimum) 3 (1) 4 (2) 4 (4) 6 (6) 10 (8) A chaque fois que le joueur utilise un ingrédient, il réduit sa difficulté de 2 s'il réussit la fabrication, sinon il la réduit de 1. A force d'utiliser un ingrédient il peut diminuer la difficulté jusqu'à 0 et réussir en permanence. Exemple : un alchimiste de niveau 3 utilisant un ingrédient rare (20) et un commun (12) devrait faire 32. Mais étant niveau 3, il a eu 9 points à répartir. Il en a mis 4 en commun (12-4) et 5 en rare (20-5), et doit donc faire un minimum 23 à son D20+3 Difficulté par emplacement Les chances de réussite augmentent si le joueur travaille dans un lieu dédié à son travail (laboratoire stérile, cuisine). Ces lieux peuvent être loués pour 1 journée. Lieu Bonus Prix (pa) En pleine nature - - Salle des Arvens -2 40 - 60 Salle des Scienctes -4 1 00 - 2 00 Salle naturelle envigorée de magie aménagée -6 1 00 - 10% du prix de la création Occurrence rare d'alignement d'énergies magiques -8 - Prix indicatifs des ingrédients (pa) Déchet Commun Peu Commun Rare Légendaire 0.01 – 0.2 0.5 – 2 10 – 30 1 00 - 2 00 5 00 – 10 00 Récolte Lors d’un voyage, une journée de récolte permet de découvrir divers composants. Le joueur lance : 1D100 pour déterminer la rareté du matériau trouvé. Pour connaître la quantité obtenue : D10 pour les déchets, D8 pour les communs, D6 pour les peu communs, D4 pour les rares, D2 pour les légendaires. 1D4 pour connaître le type d'ingrédient parmi cette liste : des minerais, des plantes, des champignons, des crystaux. Déchet Commun Peu Commun Rare Légendaire Alchimiste 1 - 30 31 - 60 61 - 85 86 - 96 97 - 100 Non Alchimiste 1 - 50 51 - 90 91 - 97 98 - 100 -",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [
-          "Jeu/Archives/Règles - Old/Apprentissages/Alchimie/Cuisinier.md",
-          "Jeu/Archives/Règles - Old/Apprentissages/Alchimie/Invocateur.md",
-          "Jeu/Archives/Règles - Old/Apprentissages/Alchimie/Potionniste.md"
-        ],
-        "embeds": [],
-        "unresolved": [
-          "Recherche Alchimique"
-        ],
-        "anchors": []
-      },
-      "depsKey": "L Jeu/Archives/Règles - Old/Apprentissages/Alchimie/Cuisinier.md 1 e\nL Jeu/Archives/Règles - Old/Apprentissages/Alchimie/Invocateur.md 1 e\nL Jeu/Archives/Règles - Old/Apprentissages/Alchimie/Potionniste.md 1 e\nU Recherche Alchimique "
-    },
-    "Jeu/Archives/Règles - Old/Apprentissages/Alchimie/Cuisinier.md": {
-      "links": [
-        "/Jeu/Archives/Regles - Old/Apprentissages/Alchimie/Alchimie"
-      ],
-      "text": "Cuisinier est une spécialité dérivée de l’Alchimie qui sublime les ingrédients les plus simples — parfois sans valeur apparente — pour en tirer le meilleur. Là où l’alchimiste transforme, le cuisinier révèle. Matériel Pour cuisiner, il faut disposer : du matériel de base, (poids total ≈ 5 kg, coût : 1 PO) des ingrédients frais, en quantité suffisante pour chaque convive. Résultat de Fabrication Réussite critique : le repas est parfait et dure 3 jours. Réussite : le repas est créé normalement. Échec : le repas nourrit mais donne -1 dans les compétences ciblées. Échec critique : le repas ne nourrit pas (il faut refaire à manger) et inverse le bonus en malus. Ingrédients Les repas offrent des bonus journaliers selon leur composition. Chaque ingrédient utilisé doit être multiplié par le nombre de convives. Les effets ne sont ni cumulatifs, ni stockables — le plat doit être consommé immédiatement, sinon il se transforme en simple ration sans effet. Les ingrédients se conservent 7 jours avant de pourrir. Chaque ingrédient accorde un bonus de 2 dans une sous-compétence liée à son type. La sous-compétence est sélectionnée par un D4. Si le dé tombe sur 4, l'ingrédient n'a aucun effet. Viandes — bonus physiques Aliment Bonus principal Poids (kg) Prix (pb) Viande rouge Force 1 15 Viande blanche Dextérité 1 12 Viande noire Perception 1 10 Poisson Mental 1 7 Exemple : Viande rouge (Force) → Athlétisme, Bagarre ou Impénétrable. Accompagnements — bonus magiques Aliment Bonus magique Poids (kg) Prix (pb) Légumes Magie Élétiste 0.5 5 Fruits Magie Croitiste 0.5 5 Fruits de mer Magie Mixte 0.5 10 Épices Magie de Feu 0.1 25 Exemple : Fruits (Magie Croitiste) → Lumière, Foudre ou Ténèbres. Touche du Chef À partir du niveau 3, le cuisinier peut créer une Touche du Chef : Il choisit un ingrédient \"mystère\" à incorporer. Il lance un dé lié au tableau qui l'intéresse pour déterminer l’effet conféré. Il peut aussi acheter ou échanger les Touches d’autres chefs afin d'avoir un effet préétablit. Jet (D12) Effet spécial 1 Mule 2 Insensible 3 Intimidant 4 Veinard 5 Réflexe 6 Négociateur 7 Assidu 8 Imperturbable 9 Charismatique 10 Nyctalope 11 Intuition 12 Mentaliste Jet (D8) Effet spécial 1 Maîtrise d'armes +1 2 Maîtrise magique +1 3 Régénération Magique D100% 4 Imperturbable 5 Réflexe 6 Insensible 7 Intuition 8 Régénère 2 crystaux",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [
-          "Jeu/Archives/Règles - Old/Apprentissages/Alchimie/Alchimie.md"
-        ],
-        "embeds": [],
-        "unresolved": [],
-        "anchors": []
-      },
-      "depsKey": "L Jeu/Archives/Règles - Old/Apprentissages/Alchimie/Alchimie.md 1 e"
-    },
-    "Jeu/Archives/Règles - Old/Apprentissages/Alchimie/Invocateur.md": {
-      "links": [
-        "/Jeu/Archives/Regles - Old/Apprentissages/Alchimie/Alchimie"
-      ],
-      "text": "Invocateur est une spécialité de l'Alchimie qui insuffle la magie vitale dans les composants pour leur donner forme et volonté. Matériel Pour faire des invocations, il faut disposer : du matériel de base, (poids total ≈ 5 kg, coût : 2 PO) et des ingrédients nécessaires à la préparation. Résultat de Fabrication Réussite critique : l'invocation est parfaite et possède les statistiques maximales. Réussite : l'invocation est créée normalement et ses statistiques sont tirées aux dés. Échec : l'invocation échoue et les ingrédients sont perdus. Échec critique : l'invocation est instable, elle possède les statistiques minimales et agresse son créateur. Statistiques de l'invocation Le joueur jette 1D20 + Magie + Maîtrise magique pour chaque ingrédient utilisé afin de déterminer la stat associée à cet ingrédient. La valeur maximale d’une statistique ne peut pas dépasser la somme des trois ingrédients les plus rares. La création reste active 1 jour, sauf mention contraire. Types d'invocations Elles ont une fonction de base d'auto destruction Force Statistique Min | Max Force 3 | 6 Dextérité 1 | 2 Mental Celui de maître Perception 0 (+3 pour détecter son élément) Vie 50 | 100 Armure 20 | 25 Attaque D6 + Force 4 | D8 + Force 4 Magie D10 | D12 Agilité Force 1 | 2 Dextérité 3 | 6 Mental Celui de maître Perception 0 (+3 pour détecter son élément) Vie 30 | 60 Armure 10 | 15 Attaque D12 + Force | D20 + Force Magie D10 | D12 Magicien Force 1 | 2 Dextérité 1 | 2 Mental Celui de maître Perception 0 (+7 pour détecter son élément) Vie 30 | 50 Armure 10 | 15 Attaque D8 + Force | D10 + Force Magie D10 + 10 | D10 + 20 Types d’ingrédients et effets La création tire ses propriétés des ingrédients utilisés. Pour chaque type d'ingrédient, la statistique maximale ne peut pas être plus grande que la somme des 3 ingrédients les plus rares. Les minerais lui donnent de l'Armure Les plantes améliorent sa Dextérité Les champignons augmentent sa Vie Les cristaux lui donne accès à la Magie employée par le joueur pour le fabriquer Les morceaux de créatures augmentent son Attaque Type d’effet Déchet Commun Peu Commun Rare Légendaire Minerai +0 +5 +10 +15 +20 Plante +0 +2 +4 +6 +8 Champignon +0 +1 +2 +30 +50 Crystal +0 +1 +2 +3 +4 Créature +0 +2 +4 +6 +8 Durée et stabilité Rareté dominante Durée moyenne Stabilité Déchet 1 jour Très faible Commun 3 jours Faible Peu Commun 15 jours Moyenne Rare 70 jours Élevée Légendaire Permanente (ou liée à l’invocateur) Parfaite",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [
-          "Jeu/Archives/Règles - Old/Apprentissages/Alchimie/Alchimie.md"
-        ],
-        "embeds": [],
-        "unresolved": [],
-        "anchors": []
-      },
-      "depsKey": "L Jeu/Archives/Règles - Old/Apprentissages/Alchimie/Alchimie.md 1 e"
-    },
-    "Jeu/Archives/Règles - Old/Apprentissages/Alchimie/Potionniste.md": {
-      "links": [
-        "/Jeu/Archives/Regles - Old/Apprentissages/Alchimie/Alchimie"
-      ],
-      "text": "Potionniste est une spécialité de l'Alchimie qui combine différents ingrédients pour créer des substances consommables. Matériel Pour faire des concoctions, il faut disposer : du matériel de base, (poids total ≈ 10 kg, coût : 3 PO) d'un diluant, et des ingrédients nécessaires à la préparation. Utilisation des concoctions Le diluant détermine comment la concoction s’applique et comment elle agit. Diluant Application Effet principal Eau déionisée À boire Effet généralisé sur le corps Huile Sur une arme Effet appliqué pendant 1 journée Slime Sur la peau Effet ciblé et durable Poudre noire Jetée ou brûlée Effet explosif ou de zone Toute création alchimique est une concoction. Sa forme finale (potion, pommade, huile, poudre…) dépend du diluant utilisé. Résultat de Fabrication Réussite critique : la préparation est parfaite et produite en double. Réussite : la préparation est créée normalement. Échec : la préparation échoue et les ingrédients sont perdus. Échec critique : une concoction mystère est créée. Une concoction mystère est instable et imprévisible. Son effet exact est déterminé au moment de l’utilisation : Lancez 1d20 → • Résultat < 5 : effet négatif • Résultat > 15 : effet positif • Résultat 5 < 15 : effet aléatoire Plus on s’éloigne de 10, plus l’effet est puissant. Il est possible de faire analyser la concoction contre un certain prix. Consommation et Intoxication Chaque concoction consommée augmente l’intoxication du buveur. Le seuil maximal tolérable pour un humain est 100. Dormir réduit l’intoxication de 50 points. Rareté de l’ingrédient le plus rare Intoxication Déchet +0 Commun +20 Peu commun +40 Rare +60 Légendaire +80 Au-delà de 100, le joueur perd 10HP par pallier de 10 intoxications. Il existe des potions rares qui réduisent l'intoxication de 100, mais elles divisent également les effets actifs par 2. Prix indicatif par nombre d'ingrédients (pa) Objet Déchet Commun Peu Commun Rare Légendaire Ingrédients 0.01 – 0.2 0.5 – 2 10 – 30 1 00 - 2 00 5 00 – 10 00 Concoction finie 0.01 – 0.2 1 – 5 30 – 1 00 5 00 – 10 00 40 00 – 80 00 Types d’ingrédients et effets Lorsqu’une concoction est fabriquée avec un seul ingrédient, son effet agit directement sur les statistiques du joueur. Ces effets durent 1 jour, sauf mention contraire. Force Dextérité Mental Perception Charisme AC Max HP Minerais Plantes Crystaux Champignons Morceaux de créatures Déchet Commun Peu Commun Rare Légendaire +0 +1 +2 +4 +6 C’est en combinant plusieurs ingrédients que les effets deviennent plus complexes, ouvrant la voie à des concoctions expérimentales aux propriétés uniques. Attention qu'à partir de 3 ingrédients, les effets deviennent instables.",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [
-          "Jeu/Archives/Règles - Old/Apprentissages/Alchimie/Alchimie.md"
-        ],
-        "embeds": [],
-        "unresolved": [],
-        "anchors": []
-      },
-      "depsKey": "L Jeu/Archives/Règles - Old/Apprentissages/Alchimie/Alchimie.md 1 e"
-    },
-    "Jeu/Archives/Règles - Old/Apprentissages/Artisanat/Enchanteur.md": {
-      "links": [],
-      "text": "Spécialité de l'Artisanat qui améliore magiquement les caractéristiques des équipements d'aventuriers. Apprentissage Chaque continent possède sa technique d'enchantement. Pour l'apprendre, il faut se rendre sur le continent concerné. Composants Pour enchanter, il faut : l'objet à enchanter, un crystal purgé, qui facilite l'apport magique de l'enchanteur vers l'enchantement. Ce crystal coûte 5po et a 20% de chance de casser à chaque utilisation. Au niveau 4, le crystal a 10% de chance de casser, une réserve de magie sur soi, 8h de travail continu. Prix du marché pour enchanter (po) Kothula Nirina Ovliin Suraja 40 - 60 20 - 40 2 - 5 * Rareté de l'Os (Commun = 1) Nombre d'enchantements * niveau actuel Kothula (WIP) Enchanter des parties du corps pour fluidifier les flux magiques qui circulent dedans et améliorer l'utilisation de la magie. Les parties du corps enchantables sont les bras, le dos et les jambes. Rater le processus d'enchantement le rend juste temporaire (1 semaine) Un échec critique (95 - 99) affaiblit le corps et réduit les chances de tatouage pendant 100 jours. (-50% de réussite) Un échec super critique (100) empêche de se faire tatouer sur cette partie du corps à l'avenir. Un objet rare permet d'empêcher cet échec (20 po au marché ou trouvable en expédition) L'effet dépend de l'architecture du tatouage (non cumulables sans conséquences) : Anneau Lignes X Points Maîtrise Magique +2 Régénération x2 +X crystaux Nirina Enchanter les métaux pour augmenter leur efficacité. Rater l'enchantement donne un malus au lieu d'un bonus. Une réussite critique fait que le montant minimum est la moitié de la valeur du dé. Une armure possède 2 \"slots\" à enchanter, et une arme en possède 1. Pour nettoyer les slots, il faut faire fondre et reforger l'équipement (la magie de métal n'est pas suffisante). En fonction du bonus souhaité, les chances de réussites varient : D4 D6 D8 D10 Taux de Réussite -0% -20% -40% -60% Malus d'Echec -1 -2 -3 -4 Ovliin Enchanter les os pour en extraire la puissance élémentaire de son ancien \"propriétaire\". Une armure en os ou une arme avec le manche en os peuvent bénéficier de cette puissance. Pour enchanter, le joueur lance 1d20 + Niveau d'enchanteur (le bonus obtenu varie selon le résultat et la rareté de l'os). Un échec diminue la rareté de l'os de 1. Un échec critique rend l'os inutilisable. Arme Arme +1 +2 +3 +4 +5 Normal 2 - 9 10 - 16 17 + - - Commun 2 - 7 8 - 14 14 - 19 20 + - Peu Commun 2 - 4 5 - 9 10 - 16 17 - 19 20 + Rare - 2 - 6 7 - 13 14 - 18 19 + Légendaire - - 2 - 10 11 - 17 18 + Armure Bonus +1 +2 +3 +4 +5 Normal 2 - 9 10 - 16 17 + - - Commun 2 - 7 8 - 14 14 - 19 20 + - Peu Commun 2 - 4 5 - 9 10 - 16 17 - 19 20 + Rare - 2 - 6 7 - 13 14 - 18 19 + Légendaire - - 2 - 10 11 - 17 18 + Suraja Enchanter les tissus pour augmenter leur résistance aux éléments magiques. Un tissu peut cumuler plusieurs enchantements (le maximum dépend du type de tissu). Le joueur peut ajouter de nouveaux enchantements (au risque d'en perdre d'autres), ou améliorer ceux déjà présents. Ajouter Le joueur lance 1d20 + Niveau d'enchanteur. La difficulté de réussite change selon le nombre d'enchantements déjà présents : Nombre d'enchantements présents sur le tissu 0 1 2 3 4 5 6 Valeur minimale à obtenir (<) 10 12 14 16 18 20 22 Résultats : réussite critique, l'enchantement est créé et a une valeur de 2, réussite, l'enchantement est créé et a une valeur de 1, échec, le tissu perd le dernier enchantement ajouté, échec critique, le tissu perd les 2 derniers enchantements ajoutés. Améliorer Le joueur lance 1d6, la valeur de l'enchantement est le résultat obtenu. Si le dé fait 6, la valeur devient 0 (l'enchantement est désactivé mais pas supprimé). L'enchantement disparaît si le joueur fait 6 ou un nombre inférieur à la valeur actuelle deux fois de suite.",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [
-          "Géographie/Kothula/Kothula.md",
-          "Géographie/Nirina/Nirina.md",
-          "Géographie/Ovliin/Ovliin.md",
-          "Géographie/Suraja/Suraja.md"
-        ],
-        "embeds": [],
-        "unresolved": [
-          "Artisanat"
-        ],
-        "anchors": []
-      },
-      "depsKey": "L Géographie/Kothula/Kothula.md 1 -\nL Géographie/Nirina/Nirina.md 1 -\nL Géographie/Ovliin/Ovliin.md 1 -\nL Géographie/Suraja/Suraja.md 1 -\nU Artisanat "
-    },
-    "Jeu/Archives/Règles - Old/Apprentissages/Artisanat/Forgeron.md": {
-      "links": [],
-      "text": "Spécialité de l'Artisanat qui travaille les métaux pour en fabriquer des armes et armures. Raffinage Une fois que le joueur a lancé les dés pour connaitre la rareté du matériau qu'il a obtenu, il doit lancer les dés pour savoir précisément l'effet de ce matériau. Déchet Métaux ou minerais bruts de faible qualité, oxydés, ou trop impurs pour produire un bon acier sans traitement lourd. Souvent recyclés ou fondus en alliage. Type Matériau Utilité Poids (kg) Prix Pièces Cuivre Malléable 2 40 pc Alliage Étain Alliage Chrome Anti Corrosion Anti Acide Métal Fonte Equipement Métal Plomb Malléable Munitions Poison lent Réduction de magie Communs Métaux courants, faciles à extraire et à travailler, base de la forge classique. Type Matériau Utilité Poids (kg) Prix Pièces Argent Malléable Revêtement 2 50 pa Alliage Carbone Statut Solide Métal Fer Equipement Métal Bronze Cuivre + Etain Equipement Métal Acier Fer + Carbone Equipement Métal Obsidienne Couteau/ Flèche Statut Délicat Non fusionnable Laiton (cuivre + zinc, semblable à l'or, utilisé pour faire des pièces pendant l'empire Romain) Peu communs Métaux plus résistants ou nécessitant un savoir-faire supérieur pour le travail à chaud. Type Matériau Utilité Poids (kg) Prix Pièces Électrum Argent + Or Malléable 3 25 po Alliage Nickel Non altérable par la magie Alliage Cobalt Outils Métal Titane Equipement 1 50 pa Métal Tungstène Revêtement Acier trempé (carbone maîtrisé, haute dureté) Tungstène (utilisé pour renforts ou tranchants fins, non forgé pur) Rares Métaux à haute valeur technique, demandant extraction et forge complexes. Type Matériau Utilité Poids (kg) Prix Pièces Or Malléable 4 50 po Alliage Molybdène Métal Osmium plus dense que l’or, extrêmement rare + Platine/ Iridium = bio compatible Métal Iridium ultra-dense, très dur, résistant à la chaleur Métal Poudre noire Poudre à canon pour fusil (50 tirs) Molybdène (alliage haute température) Acier inoxydable (alliage nickel + chrome) Vanadium (pour acier élastique et tranchant durable) Légendaires Métaux exceptionnellement rares, difficiles à fondre ou forger sans technologie avancée. Historiquement utilisés pour symboliser la perfection métallurgique. Type Matériau Utilité Poids (kg) Prix Pièces Platine Malléable 2 500 po Métal Mythril Equipement Absorbe les impacts -> +5 Impénétrable Léger -> +2 Acrobatie 10 po Métal Palladium Equipement Métal Adamantite Equipement Vs Anges Métal Orichalque Equipement VS Démons Tantale (ultra-résistant, presque inoxydable) Rhodium (dur, brillant, excellent conducteur) Technique de forge Damassé",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [],
-        "embeds": [],
-        "unresolved": [
-          "Artisanat"
-        ],
-        "anchors": []
-      },
-      "depsKey": "U Artisanat "
-    },
-    "Jeu/Archives/Règles - Old/Bénédictions.md": {
-      "links": [],
-      "text": "Lorsqu'une divinité le souhaite, elle peut accorder une bénédiction à une entité, lui offrant un incroyable pouvoir, ainsi qu'une lourde responsabilité. Cette entité ne peut avoir qu'une bénédiction et se doit d'accomplir le souhait du dieu s'il ne veut en subir les représailles. Le type de souhait ne dépend pas du type de bénédiction reçu. Bénédictions Complexes Les bénédictions complexes sont très rares et ne possède aucune règle particulière, empêchant leur recensement correct. Bénédictions Simples Les bénédictions simples offrent un pouvoir précis, régis par des lois, permettant leur recensement. Bénédiction Conservatrice Le joueur lance 1d20 et conserve le résultat. A chaque fois qu'il lance 1d20, il peut échanger son résultat avec celui qui est conservé. Bénédiction Opportune A chaque réussite critique sur 1d20, le joueur peut conserver pour l'échanger avec un futur jet. Il peut stocker autant de D20 d'opportunités qu'il veut, mais ne peut en utiliser que 1 par repos dans une lieu sécurisé. Il peut ensuite utiliser ces D20 d'opportunité pour échanger des jets de dés de son choix. Que ce soit entre ennemis, entre alliés, ou entre les deux. Bénédiction Explosive A chaque fois que tous les dés du joueur roulent leur valeur maximale, le joueur peut relancer ses dés et accumuler les résultats. Cela ne marche que pour les jets d'attaque et si on jette au moins 2 dés. Bénédiction Hasardeuse Le joueur peut lancer 1d10 pour modifier ses dégâts : 1 = Diviser par 2 2-5 = Soustraire par 1d4 x 10% 5-9 = Additionner par 1d4 x 10% 10 = Multiplier par 2 Bénédiction Double Le joueur peut doubler 1 dé par jet et accumuler les résultats. Lorsqu'il fait cela, les modificateurs du jet sont réduits de la valeur sélectionnée. Ex : 4d6 + (12) = 1,2,3,5 (on double le 5) -> 1,2,3,5,5 + (12 - 5) = 16 + 7 Bénédiction Fratricide Lorsque le joueur fait un échec critique, il peut le transformer en réussite critique, mais transforme les jets de ses alliés en échec pour ce tour. Bénédiction de Moyenne Le joueur lance 2D10 au lieu de 1D20. L'échec critique devient 2 au lieu de 1 sur le résultat total. Bénédiction de la pièce Le joueur peut remplacer n'importe quel d20 en pile ou face critique. Cette compétence se recharge lors d'un repos dans un lieu sécurisée.",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [],
-        "embeds": [],
-        "unresolved": [],
-        "anchors": []
-      },
-      "depsKey": ""
-    },
-    "Jeu/Archives/Règles - Old/Combat/Armes.md": {
-      "links": [
-        "/Jeu/Archives/Regles - Old/Apprentissages/Artisanat/Enchanteur"
-      ],
-      "text": "Dégâts L'arme permet de se focaliser sur les dégâts rapides (vs AC) ou les dégâts lourds (vs DR). Utiliser la faiblesse de l'ennemi ne prend en compte que 50% de sa DR. Exemple avec X = 12 (Orichalque) Modifications Courte 1 Main 2 Mains Haste Arcs Arbalètes Armes à feu Léger/ Petit - 3d8 +12 [15-36 -> 22-60] 4d4 +18 [22-34 -> 25-50] 4d6 +6 [10-30 -> 15-54] - 3d8 +12 [15-36 -> 22-60] 4d4 +18 [22-34 -> 25-50] Normal 2d12 +12 [14-36 -> 25-60] 2d8 +24 [26-40 -> 33-56] 3d4 +36 [39-48 -> 42-60] 3d6 +12 [15-30 -> 20-48] 2d12 +12 [14-36 -> 25-60] 2d8 +24 [26-40 -> 33-56] 3d4 +36 [39-48 -> 42-60] Lourd/ Grand 1d12 +24 [25-36 -> 38-60] 1d8 +36 [37-44 -> 45-52] 2d4 +48 [50-56 -> 53-64] 2d6 +24 [26-36 -> 31-48] 1d12 +24 [25-36 -> 38-60] 1d8 +36 [37-44 -> 45-52] 2d4 +48 [50-56 -> 53-64] Colossal - - 1d4 +72 [73-76 -> 77-80] 1d6 + 48 [49-54 -> 55-60] - - 1d4 +72 [73-76 -> 77-80] Critiques -> Permet de relancer un dé qui a fait le maximum pour cumuler les points Le nombre de relance disponible de l'enchantement de Nirina Le maximum de relance est égal au nombre de dés disponibles (ex: 3d4 = 3dés de relance max) Armes Mêlée: Dé >= AC -> DR - (dé +X) = Dégâts au HP ? Distance ? : 1d20 +Dex +Maîtrise >= AC -> DR - dégâts = Dégâts au HP X = Matériau Si le dé de dégâts atteint l'AC de la cible, on déduit de DR la somme du dé et de X, et ce qui reste réduit les HP. Catégorie Dégâts Prix main d'œuvre Propriétés Matériaux Courte 2d12 +X 5 pa Léger Critique 1 1 Main 2d8 +2X 10 pa Léger 2 2 Mains 3d4 +3X 20 pa --- 3 Haste 3d6 +X 40 pa Portée 5 Arcs 2d12 +X 5 * Puissance pa --- 1 Arbalètes 2d8 +2X 20 * Puissance pa Lent 2 Armes à feu 3d4 +3X 1 * Puissance po Instable 3 Modifications Léger/ Petit Normal Lourd/ Grand Colossal -1 Matériau --- +1 Matériaux +3 Matériaux Dextérité > 14 pour s'en servir --- Force > 14 pour s'en servir Force > 17 pour s'en servir +1 dé +Dextérité(Ranger), X/2 --- -1 dé, +X +Force(Monk) -2 dés, +3(X +Force(Monk)) Enchantements Enchanter une arme permet d'augmenter son dé de dégâts. Si une arme est en métal, seuls les Enchantements de Nirina sont efficaces. -> Permettent de faire des coups critiques Si une arme est en os, seul les Enchantements d'Ovliin sont efficaces (en plus de lui ajouter un effet magique). Spécificités Styles Précision Type d'arme Armes de mêlée Armes à distance Condition Niveau de maîtrise Jet supérieur au double de l'AC Résultat Multiplicateur du style Double les dégâts Matériaux La propriété VS (il faudra choisir) : ajoute un dé de dégâts lorsque l'attaque touche le bon type de cible (ne s'applique pas sur les armes à distance), double les dégâts finaux, annule la DR, divise la DR par 2. Principaux Effets + Se répare dans une forge/ avec la magie de métal Matériau Prix/ unité Dégâts Propriétés Poids/ unité Os 3 ^ rareté pa rareté (1-5) + 2 Accepte toutes les magies 0.75 kg Fonte 2 pa 3 VS Nécrophages 1.5 kg Fer 10 pa 4 VS Bêtes 1 kg Bronze 25 pa 5 VS Insectoides 1.5 kg Acier 50 pa 6 VS Mutants 1 kg Titane 1 po 7 VS Invocations 1.5 kg Mythril 5 po 8 VS Elementaires 1 kg Palladium 7 po 10 VS Anges 2 kg Adamantite 7 po 10 VS Draconides 2 kg Orichalque 10 po 12 VS Démons 2.5 kg Revêtements Le revêtement retire les propriétés du matériau principal et applique le sien à la place. Matériau Prix/ unité Propriétés Poids/ unité Cuivre 50 pc VS Plantes 2 kg Argent 50 pa VS Hybrides 2 kg Sombronce 1 po VS Naturels 1 kg Electrum 10 po VS Magiques 2 kg Or 50 po VS Mythiques 4 kg Platine 500 po Vs Humanoides 3 kg Munitions Les munitions utilisées avec une arme à distance possèdent leur propre propriété. Type Prix/ unité Arme Propriétés Nombre de munition/ matériau Minerai -- Tout --- 2d4 +12 Plomb 5 pa Tout Antimagie 2d6 + 8 Crystal 1 po Tout Surcharge 5 munitions 2d4 + 2 Potion -- Tout Zone d'effet de 5ft de rayon 1 Tissu 10 pa Armes à corde Enflammé 2d6 + 8 Obsidienne Armes à corde Lacération 2d6 + 8 Shrapnel 20 pa Armes à feu Lacération Portée Max = 10ft 2d4 +4 Boulet 50 pa Armes à feu (lourde) La cible touchée est Couchée 1",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [
-          "Jeu/Archives/Règles - Old/Apprentissages/Artisanat/Enchanteur.md"
-        ],
-        "embeds": [],
-        "unresolved": [
-          "Propriétés",
-          "Afflictions",
-          "Conditions"
-        ],
-        "anchors": [
-          "Jeu/Archives/Règles - Old/Apprentissages/Artisanat/Enchanteur.md#Nirina",
-          "Jeu/Archives/Règles - Old/Apprentissages/Artisanat/Enchanteur.md#Ovliin"
-        ]
-      },
-      "depsKey": "A Jeu/Archives/Règles - Old/Apprentissages/Artisanat/Enchanteur.md#Nirina nirina\nA Jeu/Archives/Règles - Old/Apprentissages/Artisanat/Enchanteur.md#Ovliin ovliin\nL Jeu/Archives/Règles - Old/Apprentissages/Artisanat/Enchanteur.md 1 e\nU Afflictions \nU Conditions \nU Propriétés "
-    },
-    "Jeu/Archives/Règles - Old/Combat/Armures.md": {
-      "links": [
-        "/Jeu/Archives/Regles - Old/Apprentissages/Artisanat/Enchanteur"
-      ],
-      "text": "AC (Armor Class) = Mobilité d'esquive naturelle DR (Damage Reduction) = Réduction des dégâts AC total AC total = AC + Modificateurs Tissu, Cuir, Peaux Écailles, Os Métal (plate, mailles) Dextérité(Acrobatie) Dextérité - Matériaux Le prix de main d'œuvre vaut 10% du prix des tous les matériaux requis. Une armure nécessite 24 matériaux pour être fabriquée. Sans armure, l'AC de base est de 18. Faiblesse = 50% DR Les HP ne se régénèrent pas naturellement lorsqu'une armure est équipée. Tissus et Fourrures Effets + Enchantements de Suraja Matériau AC DR Prix Propriétés Poids (kg) Coton 18 2 10 pa Air = 2 crystaux bonus par attaque 0.25 Chanvre 18 2 10 pa Eau = 2 crystaux bonus par attaque 0.25 Lin 18 2 10 pa Roche = 2 crystaux bonus par attaque 0.25 Soie 18 2 10 pa Lumière = 2 crystaux bonus par attaque 0.25 Suède/ Daim 18 2 10 pa Ténèbres = 2 crystaux bonus par attaque 0.25 Laine 18 2 10 pa Foudre = 2 crystaux bonus par attaque 0.25 Cachemire 16 3 25 pa Elétistes = 1 crystal gratuit par action 0.25 Alpaga 16 3 25 pa Croitistes = 1 crystal gratuit par action 0.25 Fourrure 16 3 40 pa Fusion = 1 crystal gratuit par action 0.25 Les crystaux bonus par attaque nécessite d'en consommer au moins 1 pour s'appliquer (ex : 1 consommer +2 gratuits). Cuirs et Peaux Faiblesse : Tranchant Effets + Enchantements de Kothula + Se répare auprès d'un tanneur La rareté varie entre 1 et 5 (Déchet, Commun, Peu commun, Rare, Légendaire) Matériau AC DR Prix Propriétés Poids (kg) Peau 14 2 * rareté 2 ^ rareté pa Résiste à Saignement 0.5 Cuir (bouilli) 12 3 * rareté 4 ^ rareté pa Résiste à Poison 0.5 Écailles et Os Faiblesse : Perforant Effets + Enchantements d'Ovliin + Se répare auprès d'un potionniste - Désavantage en Dextérité (Discrétion) - Désavantage en Magies en combat Matériau AC DR Prix Force >= Propriétés Poids (kg) Écaille 10 5 * rareté 6 ^ rareté pc 2 * rareté Résistance aux conditions 0.75 Os 8 8 * rareté 8 ^ rareté pc 3 * rareté 1 invulnérabilité magique 0.75 Métaux Faiblesse : Contondant Effets + Enchantements de Nirina + Se répare dans une forge/ avec la magie de métal - Dextérité (Discrétion) impossible - Magies impossibles en combat Matériau AC DR Prix Force >= Propriétés Poids (kg) Mailles ACx1.25 50% 50% --- --- 50% Fonte 10 15 2 pa 10 --- 1.25 Fer 9 18 10 pa 11 --- 1 Bronze 8 21 25 pa 12 --- 1.25 Acier 7 24 50 pa 13 --- 1 Titane 6 27 1 po 14 --- 1.5 Mythril 7 30 5 po 12 Dextérité (Discrétion) possible avec désavantage 1.25 Palladium 5 35 7 po 16 Magies (Croititiste) possibles avec désavantage 1.5 Adamantite 5 35 7 po 16 Magies (Élétiste) possibles avec désavantage 1.5 Orichalque 4 40 10 po 18 --- 2 Boucliers Effets - La DR du bouclier ne s'ajoute que si le bouclier fait face à la source de l'attaque (attaque de front/ dans le dos) Armure AC DR Matériaux Force >= Propriétés Dégats Buckler -1 25% 2 --- Parade 1d4 Bouclier -2 50% 4 --- --- 1d4 +2 Bouclier d'Estoc -3 75% 6 14 Charge 1d4 +4 Pavois -4 100% 8 17 Charge Lent 1d6 +4",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [
-          "Jeu/Archives/Règles - Old/Apprentissages/Artisanat/Enchanteur.md"
-        ],
-        "embeds": [],
-        "unresolved": [
-          "Conditions",
-          "Propriétés"
-        ],
-        "anchors": [
-          "Jeu/Archives/Règles - Old/Apprentissages/Artisanat/Enchanteur.md#Suraja",
-          "Jeu/Archives/Règles - Old/Apprentissages/Artisanat/Enchanteur.md#Kothula",
-          "Jeu/Archives/Règles - Old/Apprentissages/Artisanat/Enchanteur.md#Ovliin",
-          "Jeu/Archives/Règles - Old/Apprentissages/Artisanat/Enchanteur.md#Nirina"
-        ]
-      },
-      "depsKey": "A Jeu/Archives/Règles - Old/Apprentissages/Artisanat/Enchanteur.md#Kothula \nA Jeu/Archives/Règles - Old/Apprentissages/Artisanat/Enchanteur.md#Nirina nirina\nA Jeu/Archives/Règles - Old/Apprentissages/Artisanat/Enchanteur.md#Ovliin ovliin\nA Jeu/Archives/Règles - Old/Apprentissages/Artisanat/Enchanteur.md#Suraja suraja\nL Jeu/Archives/Règles - Old/Apprentissages/Artisanat/Enchanteur.md 1 e\nU Conditions \nU Propriétés "
-    },
-    "Jeu/Archives/Règles - Old/Compétences/Attributs/Charisme.md": {
-      "links": [],
-      "text": "Principales Le joueur en choisi 1 tous les 5 points d'attribut (5, 10, 15, 20). Double le modificateur des jets selon la situation (le modificateur devient 0 s'il était négatif). Compétence Situation Diplomate Persuasion et négociation Intimidateur Intimidation et domination Meneur Commandement et inspiration Trompeur Mensonge et tromperie Secondaires Le joueur en choisi 1 tous les 1 point de modificateur (1, 2, 3, 4, 5). Il est nécessaire de posséder la compétence principale pour débloquer les compétences secondaires liées. Principale Secondaire Description Diplomate Encouragement Comme action bonus, peut donner un avantage à 1 entité (non cumulable avec Apaisement) Apaisement Comme action bonus, peut donner un désavantage à 1 entité (non cumulable avec Encouragement) Intimidant Terreur Les ennemis n'attaquent pas le joueur en premier si leur Mental est inférieur à son Charisme joueur Charisme(Intimidant) >= ennemi Mental(Résistance mentale) Soumission Lorsqu'un ennemi est tué, les autres abandonnent si un jet de Mental est inférieur au Charisme du joueur ennemi 1d20 +Mental(Résistance mentale) >= joueur Charisme(Intimidant) Meneur Ralliement Toutes les conditions des alliés sont transférées au joueur Inspiration Transforme toutes les conditions négatives qu'il possède en bonus Trompeur Faux espoir Réduit l’efficacité offensive d’un ennemi pendant une durée courte Manipulation 1x par tour, peut transférer une condition d'une entité à une autre Finales S'il s'agit de son attribut le plus élevé, le joueur peut en choisir 1. Au niveau 20, il peut en choisir un deuxième ou annuler 1 effet négatif de celui qu'il a déjà (si c'est toujours son attribut le plus élevé). Compétence Description Veinard + Peut relancer ses échecs critiques - Le tour suivant, les ennemis font tous au moins une réussite normale ? Epicentre + Ses réussites critiques sont partagées avec ses alliés - Il perd 1d10 HP lorsqu'un allié fait un échec critique",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [],
-        "embeds": [],
-        "unresolved": [],
-        "anchors": []
-      },
-      "depsKey": ""
-    },
-    "Jeu/Archives/Règles - Old/Compétences/Attributs/Dextérité.md": {
-      "links": [],
-      "text": "Principales Le joueur en choisi 1 tous les 5 points d'attribut (5, 10, 15, 20). Double le modificateur des jets selon la situation (le modificateur devient 0 s'il était négatif). Compétence Situation Acrobatie Mobilité et AC Assassin Attaque surprise Bretteur Combat Voleur Larcin (pickpocket, crochetage, ..) Secondaires Le joueur en choisi 1 tous les 1 point de modificateur (1, 2, 3, 4, 5). Il est nécessaire de posséder la compétence principale pour débloquer les compétences secondaires liées. Principale Secondaire Description Acrobatie Matrix Peut esquiver les attaques magiques 1d20 +Dextérité(Acrobatie) >= 1d20 +Mental(Arcaniste|Intelligence|Sagesse) Parade Si le dé d'une attaque ennemie est inférieur à la Dextérité(Acrobatie), le joueur peut le désarmer Assassin Coup précis Ignore la DR s'il s'agit d'une attaque surprise Rapide Permet d'ajouter sa Dextérité(Assassin) à ses dés de dégâts pour les armes courtes ou légères Bretteur Ambidextre Permet d'utiliser une arme à 1 main dans chaque main Point faible Attaquer génère une blessure pendant 1 tour qui ajoute 1 dé à la prochaine attaque à cet endroit Voleur Dissimulation Les petits objets (bourses, bijoux, clefs, couteau, crochet, ..) ne peuvent pas être trouvé lors de fouille Discrétion Rater Larcin ne révèle pas la position Finales S'il s'agit de son attribut le plus élevé, le joueur peut en choisir 1. Au niveau 20, il peut en choisir un deuxième ou annuler 1 effet négatif de celui qu'il a déjà (si c'est toujours son attribut le plus élevé). Compétence Description Sixième sens + Evite les attaques surprises et d'opportunité - Les armes à distance touchent toujours le joueur Money + Tenir des pièces en main permet d'augmenter les dégâts (1po = 1 dégât) (max : combien de pièces le joueur peut tenir) 1 seule main peut tenir les pièces, et elle ne peut pas tenir d'arme en conséquence - A chaque coup reçu, lancer 1d10 pour savoir combien de pièces sont perdues (impossible de les récupérer après le combat)",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [],
-        "embeds": [],
-        "unresolved": [],
-        "anchors": []
-      },
-      "depsKey": ""
-    },
-    "Jeu/Archives/Règles - Old/Compétences/Attributs/Force.md": {
-      "links": [],
-      "text": "Principales Le joueur en choisi 1 tous les 5 points d'attribut (5, 10, 15, 20). Double le modificateur des jets selon la situation (le modificateur devient 0 s'il était négatif). Compétence Situation Athlétisme Effort physique prolongé (escalade, nage, lutte, …) Barbare Puissance (soulever, pousser, porter, bloquer, …) Monk Combat Paladin Résistance et contrôle de zone Secondaires Le joueur en choisi 1 tous les 1 point de modificateur (1, 2, 3, 4, 5). Il est nécessaire de posséder la compétence principale pour débloquer les compétences secondaires liées. Principale Secondaire Description Athlétisme Mule Ajoute 10 * Force(Athlétisme) à la charge maximale Momentum Dégâts de charge : (5% x Force(Athlétisme)) du poids total. Pour chaque case parcourue avant d'atteindre une cible, vous faîtes 10% des dégâts de charge Barbare Destructeur Permet de casser ce qui ne devrait pas l'être (avec confirmation du MJ) Bagarre Pour chaque point de Force, augmente le dé de dégâts à mains nues Ajoute le matériau de l'armure aux dégâts finaux 1d4 -> 1d6 -> 1d8 -> 1d10 -> 1d12 (double les dés si Force(Barbare) = [6-10] Chaque point de modificateur de force supplémentaire ajoute +5 aux dégâts Monk Martial Permet d'utiliser la maîtrise à 1 main avec les armes à 2 mains, et inversément Bourrin Même si la DR n'est pas atteinte, la cible perd des HP valant (dés + Force(Monk)) Paladin Impénétrable DR + (2 * Force(Paladin)) Muraille Les ennemis s'attaquent au joueur Pour chaque attaque reçue, augmente les dégâts finaux de sa prochaine attaque par sa Force(Paladin) Finales S'il s'agit de son attribut le plus élevé, le joueur peut en choisir 1. Au niveau 20, il peut en choisir un deuxième ou annuler 1 effet négatif de celui qu'il a déjà (si c'est toujours son attribut le plus élevé). Compétence Description Cafard + 1x par repos sécurisé, si sa vie tombe entre -50 et 0 HP, lui permet de récupérer (1d4 * 10) HP Le joueur peut choisir quand il récupère ses HP et perdre l'attention de l'ennemi - Désavantage à tous ses jets jusqu'au prochain repos sécurisé Matérialiste + Les dégâts font descendre la DR avant les HP - Impossible d'achever une entité",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [],
-        "embeds": [],
-        "unresolved": [],
-        "anchors": []
-      },
-      "depsKey": ""
-    },
-    "Jeu/Archives/Règles - Old/Compétences/Attributs/Mental.md": {
-      "links": [],
-      "text": "Principales Le joueur en choisi 1 tous les 5 points d'attribut (5, 10, 15, 20). Double le modificateur des jets selon la situation (le modificateur devient 0 s'il était négatif). Compétence Situation Arcaniste Magies de Fusion Intelligence Magies Elétistes Sagesse Magies Croitistes Volonté Résistance mentale Secondaires Le joueur en choisi 1 tous les 1 point de modificateur (1, 2, 3, 4, 5). Il est nécessaire de posséder la compétence principale pour débloquer les compétences secondaires liées. Principale Secondaire Description Arcaniste Amplification Permet de cumuler ses crystaux avec un autre entité pour augmenter le résultat On utilise les dés de celui qui lance le sort Résonance Permet de fusionner les magies avec autre chose que du feu Intelligence Redirection Concentre sa magie pour pouvoir rediriger une partie des dégâts d'un sort sur une entité proche 1d20 + Mental(Intelligence) + Magie concernée Efficacité Les dés de magie qui sont à 20% du maximum ne consomment pas de crystaux Sagesse Assidu Permet l'apprentissage sans tuteur Insensible Ignore la douleur et les malus qui vont avec Volonté Résistance Résister à des situations affectant l'esprit Imperturbable Permet de se déplacer et d'esquiver sans perdre sa concentration Finales S'il s'agit de son attribut le plus élevé, le joueur peut en choisir 1. Au niveau 20, il peut en choisir un deuxième ou annuler 1 effet négatif de celui qu'il a déjà (si c'est toujours son attribut le plus élevé). Compétence Description Potter + Les dés de magie qui tombent sous la moitié sont remplacés par la moitié (arrondie vers le haut) - Si la cible a une résistance à la magie utilisée, tous les dégâts sont annulés Plus ultra + Vos dés font toujours les dégâts maximums - Vous lancez 1d6+1 pour savoir combien de crystaux vous consommez Si vous dépassez votre réserve, vous perdez 10HP par crystal supplémentaire",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [],
-        "embeds": [],
-        "unresolved": [],
-        "anchors": []
-      },
-      "depsKey": ""
-    },
-    "Jeu/Archives/Règles - Old/Compétences/Attributs/Perception.md": {
-      "links": [],
-      "text": "Principales Le joueur en choisi 1 tous les 5 points d'attribut (5, 10, 15, 20). Double le modificateur des jets selon la situation (le modificateur devient 0 s'il était négatif). Compétence Situation Chasseur Détection dans la dimension terrestre Spiritisme Détection dans la dimension planaire Survivant Comprendre l'environnement Voyeur Recherche Secondaires Le joueur en choisi 1 tous les 1 point de modificateur (1, 2, 3, 4, 5). Il est nécessaire de posséder la compétence principale pour débloquer les compétences secondaires liées. Principale Secondaire Description Chasseur Pièges Impossible de tomber dans un piège physique Menace Pas besoin de faire de jet pour savoir qu'on est en danger Spiritisme Exorciste Pas besoin de magie de lumière pour voir les entités planaires Pactisant Vous pouvez conjurer des entités planaires avec lesquelles vous avez passé un pacte Elles peuvent refuser de venir si elles sont plus fortes que vous Survivant Créatures Connaître le point faible des créatures et le comportement à avoir avec elles Plantes Pouvoir trouver les plantes recherchées et détecter les poisons Voyeur Mentaliste Comprendre les intentions des entités Magie Permet de détecter les résidus magiques Finales S'il s'agit de son attribut le plus élevé, le joueur peut en choisir 1. Au niveau 20, il peut en choisir un deuxième ou annuler 1 effet négatif de celui qu'il a déjà (si c'est toujours son attribut le plus élevé). Compétence Description Troisième œil + Ne peut pas subir de réussite critique contre soi-même - Ses réussites critiques doivent être annoncées à l'avance sinon elles ne sont pas critiques Si elle est annoncée mais qu'elle ne tombe pas, le résultat/ 2 (arrondi vers le bas) est déduit des HP Parano + 1d20 +Perception(Voyeur) >= 20 -> Savoir ce qu'il va se passer le jour même pour une personne spécifique - En cas d'échec, une entité suit le joueur pour la journée",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [],
-        "embeds": [],
-        "unresolved": [],
-        "anchors": []
-      },
-      "depsKey": ""
-    },
-    "Jeu/Archives/Règles - Old/Mini-Jeux/Alcoolique.md": {
-      "links": [],
-      "text": "Ce Mini-Jeux permet aux joueurs de se bourrer la gueule pour essayer d'obtenir des informations sans violence. Fonctionnement A chaque fois qu'une personne boit une boisson alcoolisée, elle jette un dé pour connaître son taux d'alcoolémie. Ce taux va de 0 à 100. Entre 0 et 50 : Rien de particulier ne se passe. Entre 51 et 80 : On ne peut plus refuser quand on reçoit à boire, désavantages sur tous les jets. Entre 81 et 100 : On divulgue une information \"intéressant\" sur soit après chaque verre. S'il s'agit d'un joueur, le MJ décide si l'information est suffisamment intéressante. Après 100 : On ne peut plus rien tirer de la personne, le joueur doit lancer 1d6 pour savoir combien de pièces d'argent il a dépensé avant d'arrêter de boire. Le taux redescend à 0 après 8h de repos. Boissons En fonction de la boisson consommée, le dé d'alcoolémie varie : bière = 1d6, vin = 5 + 1d8, spiritueux = 10 + 1d10.",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [],
-        "embeds": [],
-        "unresolved": [
-          "Mini-Jeux"
-        ],
-        "anchors": []
-      },
-      "depsKey": "U Mini-Jeux "
-    },
-    "Jeu/Archives/Règles - Old/Mini-Jeux/Bagarre.md": {
-      "links": [],
-      "text": "Combat simplifié pour les combats non léthaux (amicaux/ de taverne). Chaque joueur : 10 PV, D4 de dégâts (Force = ×2 dégâts). Deux approches : → Force : brutale → Technique : précis et stratégique Type Calcul Dé Force Force (Athlétisme) D20 Technique Dextérité + Maîtrise Courte D12 Pour agir, il faut faire un score > AC de l’adversaire. Duel Effet Force vs Force Les deux peuvent infliger des dégâts Force vs Technique La Technique peut esquiver au lieu d’attaquer Technique vs Technique Pierre (Attaquer) / Papier (Esquiver) / Ciseaux (Attraper)",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [],
-        "embeds": [],
-        "unresolved": [],
-        "anchors": []
-      },
-      "depsKey": ""
-    },
-    "Jeu/Archives/Règles - Old/Mini-Jeux/Chasseur de prime.md": {
-      "links": [],
-      "text": "Ce Mini-Jeux permet aux joueurs de battre des cibles afin que le peuple soit libérer de leur joug ainsi que de se faire de l'argent. Fonctionnement À son arrivée en ville, le joueur reçoit une lettre anonyme (ou via un contact local) désignant une ou plusieurs cibles à neutraliser. Le joueur enquêtera de nuit pour découvrir la routine de sa cible afin de saisir le moment parfait pour frapper. Phase de Recherche Pendant la nuit, le joueur faire jusqu'à 4 recherches, chacune durant 2h. Pour chaque recherche, il jette 1d6 pour gagner des Points de Recherche (PR). 1d6 Explications 1 +1 PR 2 +2 PR 3 +3 PR 4 +4 PR 5 +5 PR 6 Le joueur se fait repérer (cf. Ennuis et Bagarres) Le gain de PR peut varier en fonction de l'environnement où se déroule la recherche. Facteur Effet sur les PR Bonne météo +1 Mauvais temps -1 Ville connue / quartier familier +1 Ville étrangère / surveillance accrue -1 Aide d’un contact ou informateur +2 Blessure mineure -2 Le gain de PR ne peut pas être négatif. Une fois que les PR ont atteint le Seuil de Recherche (SR) de la cible, la confrontation finale pourra être enclenchée à partir de la nuit suivante. Le SR est déterminé par cette formule : SR = Niveau de la cible * 5 Le niveau maximum de la cible dépend de la réputation du joueur. La réputation monte lorsque la récompense inclut un bonus. SR max = Réputation Ennuis et Bagarres Lorsqu’un 6 est obtenu pendant une phase de recherche, le joueur lance 1d10 pour connaitre son adversaire. Le niveau de son adversaire est déterminé par cette formule : Niveau de l'adversaire = Niveau de la cible - 3 - 1d10 (le résultat ne peut pas être inférieur à 1) Les conflits se règlent avec le système de bagarre et non avec le système d'armes et de magie. Ce n'est pas le cas pour la cible si elle est aventurière ou Ange. Récompenses Une fois la confrontation terminée, le joueur gagne ou perd des pièces en fonction du niveau de l'adversaire ainsi que de son statut. S'il s'agit de la cible et qu'elle fait partie du peuple, la perte de pièce est doublée. S'il ne s'agit pas de la cible mais d'un simple adversaire, il lance également 1d4 pour gagner des PR. Ce tableau montre la valeur maximum qui peut être donnée en récompense. Niveau Peuple Aventurier Ange 1 5 pc 15 pc - 2 15 pc 40 pc - 3 30 pc 70 pc - 4 50 pc 1 pa - 5 75 pc 5 pa - 6 1 pa 10 pa - 7 3 pa 30 pa - 8 6 pa 50 pa 15 po 9 10 pa 75 pa 30 po 10 - 1 po 50 po 11 - 2 po 70 po 12 - 4 po 100 po 13 - 7 po 140 po 14 - 10 po 190 po 15 - 15 po 250 po 16 - 20 po 320 po 17 - 30 po 400 po 18 - 40 po 500 po 19 - 60 po 650 po 20 - 80 po 800 po Il est possible que cette valeur soit diminuée de moitié et qu'un bonus soit offert à la place. Bonus Réduction chez un type de marchand dans la ville Pièce d'équipement +1 Réputation pour obtenir de meilleurs contrats Information utile pour des plots du jdr",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [],
-        "embeds": [],
-        "unresolved": [
-          "Mini-Jeux"
-        ],
-        "anchors": []
-      },
-      "depsKey": "U Mini-Jeux "
-    },
-    "Jeu/Archives/Règles - Old/Mini-Jeux/Commerçant.md": {
-      "links": [],
-      "text": "Ce Mini-Jeux permet aux joueurs d'acheter et de vendre des biens afin de gagner de l'argent ainsi que d'obtenir un réseau. Fonctionnement Le joueur recevra régulièrement une lettre avec : des offres d'achats pour ses biens, une liste de biens actuellement mis en vente (s'il est Runild) En agrandissant son réseau et ses fonds, le joueur aura accès à plus d'offres. Ne pouvant se rendre jusqu'au lieu de la transaction, le joueur choisit une main-d'oeuvre afin de faire les démarches à sa place (livrer, récupérer, escorter, ..) ainsi que les routes qu'elle devra parcourir. Le mini-jeu consiste à augmenter sa fortune en gérant ses achats, ses ventes, ses contacts et sa main-d'oeuvre. Réseau Si le joueur possède des contacts, il pourra échanger régulièrement avec eux. Si vous échangez suffisamment avec un même contact, vos transactions seront plus intéressantes. Le joueur peut également rejoindre les Runild et rendre sa fortune bancaire visible au public. En faisant cela, il accède à l'hôtel des ventes afin d'obtenir plus d'offres et de contacts. Il peut aussi louer un coffre fort pour sécuriser ses biens physiques. Réputation Il existe 3 types de réputation pour le joueur, qui évolue avec ses compétences marchandes : une pour la qualité de ses ventes (prix corrects, objet correct, ..), une pour le type de marchandise qu'il vend (objet, vivant, dangereux, ..), une pour la confiance que la main-d'œuvre a envers lui (bonne paie, mission suicide, ..). Cette réputation influencera qui vient faire affaire avec le joueur, à quel point ils acceptent de négocier avec lui, le genre de bien qu'on lui propose, ainsi que la volonté de la main-d'œuvre de travailler avec lui. Dépenses supplémentaires Le joueur peut faire différentes dépenses supplémentaires afin d'améliorer son réseau, ses transactions et sa réputation. Pour un même type de dépense, la qualité peut varier. (bas - moyen - haut) Ainsi il est possible de réduire les frais, mais rien ne garantit que le bien arrivera à bon port. Taxes Les biens peuvent subir des taxes et réglementations différentes en fonction de leur catégorie. Un bien peut avoir plusieurs catégories. Objet Périssable Vivant Dangereux Instable Officiel Illégal 20 pb 20 pb 10 pa 50 pa 1 po - - Main-d'œuvre Informateur Se renseigne sur le contact, ou la marchandises, ou la main d'oeuvre 1 - 3 - 5 pa Escorte Protège la marchandise lors des transports 1 - 5 - 20 pa / jour Inspecteur Vérifie la marchandise et son état lors de sa réception 0.2 - 1 - 5 pa Préparateur Prépare la marchandise selon les réglementations 10 - 20 - 50 pa Prédicateur Prévient des événements qui peuvent influencer la livraison 1 - 5 - 20 pa Pisteur Traque une marchandise volée et ses voleurs 50 - 1 00 - 2 00 pa Leurre Crée une fausse livraison 1 - 3 - 5 po Paiements réguliers Stockage sécurisé (Basé sur le bien) Protège les biens contre les pertes et les vols 5 - 50 - 2 00 pa / jdr Réseau de messagers Augmente le nombre de ventes disponibles 5 - 20 - 50 pa / jdr Autres Prime de fidélité Augmente la probabilité que les clients deviennent réguliers Campagne Fait venir de nouveaux contacts Pot de vin Évite les problèmes de réglementation de marchandise Réduit l'impact d'une transaction sur la réputation Transports Certaines marchandises ne peuvent être simplement portées à la main Calèche Bateau Volant Portail 5 - 10 - 20 pa / jour 10 - 30 -50 pa / jour 1 - 3 - 5 po / jour 1 po / kg",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [],
-        "embeds": [],
-        "unresolved": [
-          "Mini-Jeux"
-        ],
-        "anchors": []
-      },
-      "depsKey": "U Mini-Jeux "
-    },
-    "Jeu/Archives/Règles - Old/Mini-Jeux/Propriétaire.md": {
-      "links": [],
-      "text": "Ce Mini-Jeux permet aux joueurs d'acheter et d'améliorer des bâtiments pour en faire des bases personnelles ou des activités commerciales pour le peuple. Fonctionnement Le joueur pourra, 1 fois par semaine, interagir avec son bâtiment pour modifier les plans ou donner des tâches aux habitants. Le joueur doit dessiner les plans sur une feuille quadrillée où 1cm en vrai = 1m en jeu (ou une autre échelle de son choix). Le bâtiment peut avoir plusieurs utilités : une base pour les joueurs, un centre d'activité commerciale, un lieu habité par des PNJ. Construire En dehors des chambres, des champs et des écuries, le joueur ne peut avoir qu'un type de pièce par bâtiment (les spécialisations des ateliers sont considérés comme des types différents). Les pièces se construisent en parallèle et leur durée de construction ne doit pas être additionnée entre elles. Selon l'endroit où il construit, le MJ peut imposer une surface maximum à ne pas dépasser (une maison mitoyenne ne peut pas construire dans la maison voisine). Agrandir Le joueur peut agrandir une pièce déjà existante en payant la différence entre la nouvelle taille et la taille actuelle (en multipliant selon la qualité). Cependant la durée de construction reste la même Modifier Le joueur peut modifier des pièces si besoin. S'il achète un bâtiment avec des pièces vides, il peut aménager une pièce vide pour 60% du prix de base (tant que la taille est similaire). Exemple : Une pièce vide de 4m² ne peut que devenir une petite chambre (pauvre) pour 12pa. Il peut modifier le type d'une pièce en payant 80% du prix de base (tant que la taille est similaire). Exemple : Un modeste restaurant de 100m² peut devenir un grand atelier d'artisanat (pauvre) pour 12po. Bonus de qualité Chaque pièce peut être de différente qualité de construction afin de fournir des bonus différents (les pièces sont de qualité \"pauvre\" par défaut) : Pauvre Aisé Luxueux Coût de construction x 1 x 2 x 4 Finances Selon l'endroit où se situe le bâtiment, ses revenus et ses taxes vont varier : Faubourg Ville Centre-ville Zone marchande Revenus x 0.5 x 1 x 2 x3 Taxes 10% 15% 20% 30% Si le nombre de personnel nécessaire n'est pas atteint pour une pièce, les revenus de cette pièce diminuent de 75% et le personnel actuellement présent dans la pièce devient stressé. Si le joueur n'arrive pas à payer les taxes ou les dettes liées à son bâtiment, il en perdra la propriété et la province pourrait envoyer des huissiers. Pièces Chambre Permet de loger les habitants ainsi que de donner des bonus aux joueurs lorsqu'ils dorment dans une chambre. Pour compter les revenus, ne pas oublier de décompter le personnel du nombre de clients. Petit Modeste Grand Taille (m²) 4 9 16 Coût de construction 20 pa 40 pa 70 pa Durée de construction (semaine) 1 1 2 Peut loger X personne.s 1 2 4 Revenu quotidien (par client) 20 pc 20 pc 20 pc Revenu hebdomadaire maximum 1.4 pa 2.8 pa 5.6 pa Revenu annuel maximum 72.8 pa 1.45 po 2.91 po Bonus de qualité Pauvre Aisé Luxueux Régénération magique x 1 x 2 x 3 Revenus x 1 x 1.5 x 2 Champs Indispensable pour fournir de la nourriture au cuisinier afin de nourrir les habitants. Il est supposé que le champ entoure le bâtiment (pas besoin de le dessiner sur un plan). Si le champs produit trop, le surplus peut être vendu. Petit Modeste Grand Taille (m²) 200 500 1000 Coût de construction 2 pa 5 pa 10 pa Durée de construction (semaine) 1 2 3 Peut nourrir X personne.s 2 5 10 Personnel nécessaire 1 1 1 Revenu quotidien (par client) 5 pc 5 pc 5 pc Revenu hebdomadaire maximum 70 pc 1.75 pa 3.5 pa Revenu annuel maximum 36.4 pa 91 pa 1.82 po Bonus de qualité Pauvre Aisé Luxueux Nombre de personne nourrie x 1 x 1.5 x 2 Revenus x 1 x 1.5 x 2 Cuisine Utilise ce que le champs produit pour nourrir les habitants ainsi que des clients potentiels. Si le champs ne produit pas assez, il faut acheter les ingrédients à 15pc/ client. Il ne peut y avoir qu'une seule cuisine par restaurant. Petit Modeste Grand Taille (m²) 9 25 49 Coût de construction 1.5 po 4 po 8 po Durée de construction (semaine) 1 2 4 Peut nourrir X personne.s 20 50 100 Personnel nécessaire 1 2 2 Bonus de qualité Pauvre Aisé Luxueux Revenus du restaurant x 1 x 1.5 x 2 Restaurant Permet de vendre le surplus de nourriture pour avoir quelques revenus. Pour compter les revenus, ne pas oublier de décompter le personnel du nombre de clients. Petit Modeste Grand Taille (m²) 49 100 144 Coût de construction 50 pa 1 po 1.5 po Durée de construction (semaine) 4 8 12 Peut accueillir X personne.s 20 50 100 Personnel nécessaire 2 4 5 Revenu quotidien (par client) 10 pc 10 pc 10 pc Revenu hebdomadaire maximum 14 pa 35 pa 70 pa Revenu annuel maximum 7.28 po 18.2 po 36.4 po Bonus de qualité Pauvre Aisé Luxueux Nombre de clients présents en moyenne 50% 75% 100% Infirmerie Soigne les blessures plus ou moins graves. Ne peut pas être géré par des enfants. Petit Modeste Grand Taille (m²) 9 25 49 Coût de construction 2 po 5 po 10 po Durée de construction (semaine) 1 2 4 Peut accueillir X patient.s 1 3 8 Personnel nécessaire 1 1 2 Revenu quotidien (par client) 2 pa 2 pa 2 pa Revenu hebdomadaire maximum 14 pa 42 pa 112 pa Revenu annuel maximum 7.28 po 21.84 po 58.24 po Bonus de qualité Pauvre Aisé Luxueux Type de soins Soins généralistes Blessures de combat Démembrement Revenus x 1 x 2 x 4 Enclos pour monture Permet aux montures de se reposer pour être plus efficaces lors de leur prochain voyage. Petit Modeste Grand Taille (m²) 16 36 81 Coût de construction 70 pa 1.5 po 3 po Durée de construction (semaine) 2 3 6 Peut accueillir 1 monture de taille X Moyenne Grande Très grande Consommation du champs +1 +3 +5 Personnel nécessaire 1 1 1 Bonus de qualité Pauvre Aisé Luxueux Vitesse de voyage x 1 A déterminer A déterminer Atelier d'artisanat L'atelier permet au joueur et aux employés de fabriquer des objets pour s'en servir ou pour les revendre. Les matériaux pour la fabrication doivent toujours être fournis par le joueur. Chaque atelier doit se spécialiser parmi ces choix : bijouterie (coût de construction x4), forge (coût de construction x2), atelier d'enchanteur (coût de construction x3), tannerie (coût de construction x1), atelier d'artificier (coût de construction x1.5). Petit Modeste Grand Taille (m²) 25 49 100 Coût de construction 4 po 8 po 15 po Durée de construction (semaine) 2 4 7 Personnel nécessaire 1 2 4 Bonus de qualité Pauvre Aisé Luxueux Taux de réussite x 1 x 1.5 x 2 Vitesse des habitants x 1 x 1.5 x 2 Atelier d'alchimie L'atelier permet au joueur et aux employés de fabriquer des objets pour s'en servir ou pour les revendre. Les matériaux pour la fabrication doivent toujours être fournis par le joueur. Chaque atelier doit se spécialiser parmi ces choix : potionniste (coût de construction x1), invocateur (coût de construction x2). Petit Modeste Grand Taille (m²) 49 100 144 Coût de construction 10 po 20 po 30 po Durée de construction (semaine) 4 7 10 Personnel nécessaire 2 4 5 Bonus de qualité Pauvre Aisé Luxueux Taux de réussite x 1 x 1.5 x 2 Vitesse des habitants x 1 x 1.5 x 2 Hôtel des ventes Rachète des biens pour tenter de les revendre plus chères. Si personne n'achète, les biens sont vendus à pertes. Chaque semaine, le joueur peut lancer 1d100 et faire 99 ou 100 pour récupérer un objet rare. Lorsqu'il y a un objet rare, il n'y a pas de revenus pour cette semaine. Petit Modeste Grand Taille (m²) 9 16 25 Coût de construction 1 po 5 po 10 po Durée de construction (semaine) 1 2 2 Personnel nécessaire 1 1 1 Revenus/ Pertes hebdomadaires 10 pa 50 pa 1 po Revenu annuel maximum 5.2 po 26 po 52 po Bonus de qualité Pauvre Aisé Luxueux Chances de revenus + 0 + 1 + 2 Chaque semaine, le joueur lance 1d10 + Chances de revenus. S'il fait 6 ou plus, il gagne les revenus. Sinon il les déduit de son compte. Exemple : Modeste hôtel des ventes (pauvre) : 1d10 +0. Il fait 2 +0 -> Il perd 1 po. Portail de téléportation La téléportation fonctionne par tranche de 100kg. Si on téléporte 101kg, il faut considérer qu'il y a \"2 téléportations\" On doit utiliser ses crystaux ou ceux du personnel pour utiliser le portail. Petit Modeste Grand Taille (m²) 100 225 400 Coût de construction 50 po 100 po 175 po Durée de construction (semaine) 7 16 27 Crystaux nécessaires pour téléporter 100kg 12 8 4 Bonus de qualité Pauvre Aisé Luxueux Crystaux nécessaires 100% 75% 50% Evénements Bâtiment Toutes les semaines où le joueur n'est pas dans son bâtiment, il doit lancer 1d20 pour déterminer ce qu'il s'est passé pendant son absence. Jet Résultat 1-4 Un nouvel habitant s'est présenté 5 Un vol a eu lieu Le joueur perd 50% de son revenu de la semaine 6 Un attaque a eu lieu Le joueur lance 1d20 pour chaque habitant 1 résulte en la mort de l'habitant 7-20 Rien ne se passe Habitants Lorsqu'un nouvel habitant se présente, le joueur peut l'accepter et lui attribuer des tâches ou le renvoyer. S'il l'accepte, il faut : lui fournir une chambre (ça ne peut pas être la chambre d'un joueur quand il ne s'en sert pas), le nourrir en payant 15pc de nourriture par jour, en ayant assez de nourriture à fournir à la cuisine. Le joueur peut ensuite lui attribuer une tâche, en l'associant à une pièce. Chaque semaine, pour chaque pièce, le joueur doit jeter 1d12 pour déterminer les événements qui s'y sont produits. Jet Besoin Conséquences 1 Gourmandise Consomme 2x plus de nourriture S'il n'y a pas assez de nourriture, il abime une pièce 2 Luxe Utilise 20% des revenus d'une pièce 3 Paresse N'effectue pas sa tâche pour la semaine 4 Maladie Diminue le revenu de 50% S'il n'est pas soigné après 1 semaine, contamine un autre habitant Après 2 semaines de maladie, il meurt 5 Folie N'effectue pas sa tâche Peut rendre fou un autre habitant si non traité Déclenche une mutinerie s'il y a 10 fous 6 Studieux Double ses revenus 7 Modèle Augmente les revenus totaux de 25% 8-12 Rien -",
-      "plugins": [],
-      "assets": [],
-      "css": [],
-      "deps": {
-        "links": [],
-        "embeds": [],
-        "unresolved": [
-          "Mini-Jeux"
-        ],
-        "anchors": []
-      },
-      "depsKey": "U Mini-Jeux "
     },
     "Jeu/Archives/Sessions du Masque/Arc 2/Arc 2 - 05 - 27.04.25.md": {
       "links": [
@@ -1355,7 +717,6 @@
     },
     "Jeu/Archives/Sessions du Masque/Arc 4/Arc 4 - 22 - 03.04.26.md": {
       "links": [
-        "/Jeu/Archives/Regles - Old/Combat/Armes",
         "/Jeu/Archives/Sessions du Masque/Arc 4/Arc 4 - 21 - 20.02.26",
         "/Jeu/Archives/Sessions du Masque/Arc 4/Arc 4 - 22b - 06.03.26"
       ],
@@ -1371,11 +732,9 @@
         ],
         "embeds": [],
         "unresolved": [],
-        "anchors": [
-          "Jeu/Archives/Règles - Old/Combat/Armes.md#Matériaux"
-        ]
+        "anchors": []
       },
-      "depsKey": "A Jeu/Archives/Règles - Old/Combat/Armes.md#Matériaux materiaux\nL Jeu/Archives/Règles - Old/Combat/Armes.md 1 e\nL Jeu/Archives/Sessions du Masque/Arc 4/Arc 4 - 21 - 20.02.26.md 1 e\nL Jeu/Archives/Sessions du Masque/Arc 4/Arc 4 - 22b - 06.03.26.md 1 e"
+      "depsKey": "L Jeu/Archives/Règles - Old/Combat/Armes.md 1 -\nL Jeu/Archives/Sessions du Masque/Arc 4/Arc 4 - 21 - 20.02.26.md 1 e\nL Jeu/Archives/Sessions du Masque/Arc 4/Arc 4 - 22b - 06.03.26.md 1 e"
     },
     "Jeu/Archives/Sessions du Masque/Arc 4/Arc 4 - 22b - 06.03.26.md": {
       "links": [
@@ -1399,11 +758,6 @@
     },
     "Jeu/Archives/Sessions du Masque/Joueurs/Arek.md": {
       "links": [
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Force",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Dexterite",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Mental",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Perception",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Charisme",
         "/Jeu/Archives/Sessions du Masque/Joueurs/Dara",
         "/Jeu/Archives/Sessions du Masque/Joueurs/Haelrak",
         "/Jeu/Archives/Sessions du Masque/Joueurs/Hazdaim",
@@ -1443,7 +797,7 @@
         ],
         "anchors": []
       },
-      "depsKey": "L 0_Private/Billy.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Charisme.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Dextérité.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Force.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Mental.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Perception.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Dara.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Haelrak.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Hazdaim.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Léoric.md 1 e\nU Bryumnes \nU Chlorys \nU Einar \nU Perseus \nU Zaledra \nU aerethios/docs/Bestiaire/Planaires/Dieux/Dieux "
+      "depsKey": "L 0_Private/Billy.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Charisme.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Dextérité.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Force.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Mental.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Perception.md 1 -\nL Jeu/Archives/Sessions du Masque/Joueurs/Dara.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Haelrak.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Hazdaim.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Léoric.md 1 e\nU Bryumnes \nU Chlorys \nU Einar \nU Perseus \nU Zaledra \nU aerethios/docs/Bestiaire/Planaires/Dieux/Dieux "
     },
     "Jeu/Archives/Sessions du Masque/Arc 4/Arc 4 - 23 - 23.05.26.md": {
       "links": [
@@ -1498,11 +852,6 @@
     },
     "Jeu/Archives/Sessions du Masque/Joueurs/Dara.md": {
       "links": [
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Force",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Dexterite",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Mental",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Perception",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Charisme",
         "/Jeu/Archives/Sessions du Masque/Joueurs/Arek",
         "/Jeu/Archives/Sessions du Masque/Joueurs/Haelrak",
         "/Jeu/Archives/Sessions du Masque/Joueurs/Hazdaim",
@@ -1542,15 +891,10 @@
         ],
         "anchors": []
       },
-      "depsKey": "L 0_Private/Billy.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Charisme.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Dextérité.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Force.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Mental.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Perception.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Arek.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Haelrak.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Hazdaim.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Léoric.md 1 e\nU Bryumnes \nU Chlorys \nU Einar \nU Perseus \nU Zaledra \nU aerethios/docs/Bestiaire/Planaires/Dieux/Dieux "
+      "depsKey": "L 0_Private/Billy.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Charisme.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Dextérité.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Force.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Mental.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Perception.md 1 -\nL Jeu/Archives/Sessions du Masque/Joueurs/Arek.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Haelrak.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Hazdaim.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Léoric.md 1 e\nU Bryumnes \nU Chlorys \nU Einar \nU Perseus \nU Zaledra \nU aerethios/docs/Bestiaire/Planaires/Dieux/Dieux "
     },
     "Jeu/Archives/Sessions du Masque/Joueurs/Haelrak.md": {
       "links": [
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Force",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Dexterite",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Mental",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Perception",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Charisme",
         "/Jeu/Archives/Sessions du Masque/Joueurs/Arek",
         "/Jeu/Archives/Sessions du Masque/Joueurs/Dara",
         "/Jeu/Archives/Sessions du Masque/Joueurs/Hazdaim",
@@ -1590,15 +934,10 @@
         ],
         "anchors": []
       },
-      "depsKey": "L 0_Private/Billy.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Charisme.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Dextérité.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Force.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Mental.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Perception.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Arek.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Dara.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Hazdaim.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Léoric.md 1 e\nU Bryumnes \nU Chlorys \nU Einar \nU Perseus \nU Zaledra \nU aerethios/docs/Bestiaire/Planaires/Dieux/Dieux "
+      "depsKey": "L 0_Private/Billy.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Charisme.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Dextérité.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Force.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Mental.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Perception.md 1 -\nL Jeu/Archives/Sessions du Masque/Joueurs/Arek.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Dara.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Hazdaim.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Léoric.md 1 e\nU Bryumnes \nU Chlorys \nU Einar \nU Perseus \nU Zaledra \nU aerethios/docs/Bestiaire/Planaires/Dieux/Dieux "
     },
     "Jeu/Archives/Sessions du Masque/Joueurs/Hazdaim.md": {
       "links": [
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Force",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Dexterite",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Mental",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Perception",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Charisme",
         "/Jeu/Archives/Sessions du Masque/Joueurs/Arek",
         "/Jeu/Archives/Sessions du Masque/Joueurs/Dara",
         "/Jeu/Archives/Sessions du Masque/Joueurs/Haelrak",
@@ -1638,15 +977,10 @@
         ],
         "anchors": []
       },
-      "depsKey": "L 0_Private/Billy.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Charisme.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Dextérité.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Force.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Mental.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Perception.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Arek.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Dara.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Haelrak.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Léoric.md 1 e\nU Bryumnes \nU Chlorys \nU Einar \nU Perseus \nU Zaledra \nU aerethios/docs/Bestiaire/Planaires/Dieux/Dieux "
+      "depsKey": "L 0_Private/Billy.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Charisme.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Dextérité.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Force.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Mental.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Perception.md 1 -\nL Jeu/Archives/Sessions du Masque/Joueurs/Arek.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Dara.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Haelrak.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Léoric.md 1 e\nU Bryumnes \nU Chlorys \nU Einar \nU Perseus \nU Zaledra \nU aerethios/docs/Bestiaire/Planaires/Dieux/Dieux "
     },
     "Jeu/Archives/Sessions du Masque/Joueurs/Léoric.md": {
       "links": [
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Force",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Dexterite",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Mental",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Perception",
-        "/Jeu/Archives/Regles - Old/Competences/Attributs/Charisme",
         "/Jeu/Archives/Sessions du Masque/Joueurs/Arek",
         "/Jeu/Archives/Sessions du Masque/Joueurs/Dara",
         "/Jeu/Archives/Sessions du Masque/Joueurs/Haelrak",
@@ -1684,7 +1018,7 @@
         ],
         "anchors": []
       },
-      "depsKey": "L 0_Private/Billy.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Charisme.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Dextérité.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Force.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Mental.md 1 e\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Perception.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Arek.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Dara.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Haelrak.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Hazdaim.md 1 e\nU Bryumnes \nU Chlorys \nU Einar \nU Perseus \nU Zaledra \nU aerethios/docs/Bestiaire/Planaires/Dieux/Dieux "
+      "depsKey": "L 0_Private/Billy.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Charisme.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Dextérité.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Force.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Mental.md 1 -\nL Jeu/Archives/Règles - Old/Compétences/Attributs/Perception.md 1 -\nL Jeu/Archives/Sessions du Masque/Joueurs/Arek.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Dara.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Haelrak.md 1 e\nL Jeu/Archives/Sessions du Masque/Joueurs/Hazdaim.md 1 e\nU Bryumnes \nU Chlorys \nU Einar \nU Perseus \nU Zaledra \nU aerethios/docs/Bestiaire/Planaires/Dieux/Dieux "
     },
     "Jeu/Archives/Sessions du Masque/Scenes/01. Orphelinat d'Hazdaim.md": {
       "links": [],
