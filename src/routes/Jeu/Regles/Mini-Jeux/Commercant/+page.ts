@@ -14,6 +14,31 @@ export const load: PageLoad = () => ({
       "level": 2
     },
     {
+      "id": "une-offre",
+      "text": "Une offre",
+      "level": 3
+    },
+    {
+      "id": "categories-de-biens",
+      "text": "Catégories de biens",
+      "level": 2
+    },
+    {
+      "id": "main-dœuvre",
+      "text": "Main-d'œuvre",
+      "level": 2
+    },
+    {
+      "id": "transports",
+      "text": "Transports",
+      "level": 2
+    },
+    {
+      "id": "complications",
+      "text": "Complications",
+      "level": 2
+    },
+    {
       "id": "reseau",
       "text": "Réseau",
       "level": 2
@@ -29,29 +54,19 @@ export const load: PageLoad = () => ({
       "level": 2
     },
     {
-      "id": "taxes",
-      "text": "Taxes",
-      "level": 3
-    },
-    {
-      "id": "main-dœuvre",
-      "text": "Main-d'œuvre",
-      "level": 3
-    },
-    {
       "id": "paiements-reguliers",
       "text": "Paiements réguliers",
       "level": 3
     },
     {
-      "id": "autres",
-      "text": "Autres",
+      "id": "ponctuelles",
+      "text": "Ponctuelles",
       "level": 3
     },
     {
-      "id": "transports",
-      "text": "Transports",
-      "level": 3
+      "id": "guide-mj",
+      "text": "Guide MJ",
+      "level": 2
     }
   ],
 });
