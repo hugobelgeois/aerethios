@@ -32,12 +32,42 @@
     "/Bestiaire/Terrestres/Naturels/Naturels",
     "/Bestiaire/Terrestres/Plantes/Plantes"
   ],
-  "/Jeu/Campagne 2/Joueurs/Aldrich": [],
-  "/Jeu/Campagne 2/Joueurs/Ligolas": [],
-  "/Jeu/Campagne 2/Joueurs/Ronronov": [],
+  "/Jeu/Campagne 2/Joueurs/Aldrich": [
+    "/Jeu/Archives/Regles - Old/Competences/Attributs/Force",
+    "/Jeu/Archives/Regles - Old/Competences/Attributs/Dexterite",
+    "/Jeu/Archives/Regles - Old/Competences/Attributs/Mental",
+    "/Jeu/Archives/Regles - Old/Competences/Attributs/Perception",
+    "/Jeu/Archives/Regles - Old/Competences/Attributs/Charisme"
+  ],
+  "/Jeu/Campagne 2/Joueurs/Ligolas": [
+    "/Jeu/Archives/Regles - Old/Competences/Attributs/Force",
+    "/Jeu/Archives/Regles - Old/Competences/Attributs/Dexterite",
+    "/Jeu/Archives/Regles - Old/Competences/Attributs/Mental",
+    "/Jeu/Archives/Regles - Old/Competences/Attributs/Perception",
+    "/Jeu/Archives/Regles - Old/Competences/Attributs/Charisme"
+  ],
+  "/Jeu/Campagne 2/Joueurs/Ronronov": [
+    "/Jeu/Archives/Regles - Old/Competences/Attributs/Force",
+    "/Jeu/Archives/Regles - Old/Competences/Attributs/Dexterite",
+    "/Jeu/Archives/Regles - Old/Competences/Attributs/Mental",
+    "/Jeu/Archives/Regles - Old/Competences/Attributs/Perception",
+    "/Jeu/Archives/Regles - Old/Competences/Attributs/Charisme"
+  ],
   "/Bestiaire/Planaires/Dieux/Dieux": [],
-  "/Jeu/Campagne 2/Joueurs/Strauss": [],
-  "/Jeu/Campagne 2/Joueurs/Urzok": [],
+  "/Jeu/Campagne 2/Joueurs/Strauss": [
+    "/Jeu/Archives/Regles - Old/Competences/Attributs/Force",
+    "/Jeu/Archives/Regles - Old/Competences/Attributs/Dexterite",
+    "/Jeu/Archives/Regles - Old/Competences/Attributs/Mental",
+    "/Jeu/Archives/Regles - Old/Competences/Attributs/Perception",
+    "/Jeu/Archives/Regles - Old/Competences/Attributs/Charisme"
+  ],
+  "/Jeu/Campagne 2/Joueurs/Urzok": [
+    "/Jeu/Archives/Regles - Old/Competences/Attributs/Force",
+    "/Jeu/Archives/Regles - Old/Competences/Attributs/Dexterite",
+    "/Jeu/Archives/Regles - Old/Competences/Attributs/Mental",
+    "/Jeu/Archives/Regles - Old/Competences/Attributs/Perception",
+    "/Jeu/Archives/Regles - Old/Competences/Attributs/Charisme"
+  ],
   "/Jeu/Campagne 2/Scenes/00a. 13-06-26": [],
   "/Jeu/Campagne 2/Scenes/00b. xx-xx-26": [],
   "/Bestiaire/Terrestres/Hybrides/Naga": [],
@@ -48,8 +78,7 @@
   "/Jeu/Archives/Regles - Old/Apprentissages/Alchimie/Alchimie": [
     "/Jeu/Archives/Regles - Old/Apprentissages/Alchimie/Cuisinier",
     "/Jeu/Archives/Regles - Old/Apprentissages/Alchimie/Invocateur",
-    "/Jeu/Archives/Regles - Old/Apprentissages/Alchimie/Potionniste",
-    "/Jeu/Archives/Regles - Old/Mini-Jeux/Recherche Alchimique"
+    "/Jeu/Archives/Regles - Old/Apprentissages/Alchimie/Potionniste"
   ],
   "/Jeu/Archives/Regles - Old/Apprentissages/Alchimie/Cuisinier": [
     "/Jeu/Archives/Regles - Old/Apprentissages/Alchimie/Alchimie"
@@ -60,40 +89,15 @@
   "/Jeu/Archives/Regles - Old/Apprentissages/Alchimie/Potionniste": [
     "/Jeu/Archives/Regles - Old/Apprentissages/Alchimie/Alchimie"
   ],
-  "/Jeu/Archives/Regles - Old/Apprentissages/Apprentissages": [
-    "/Jeu/Archives/Regles - Old/Apprentissages/Alchimie/Alchimie",
-    "/Jeu/Archives/Regles - Old/Apprentissages/Alchimie/Cuisinier",
-    "/Jeu/Archives/Regles - Old/Apprentissages/Alchimie/Potionniste",
-    "/Jeu/Archives/Regles - Old/Apprentissages/Alchimie/Invocateur",
-    "/Jeu/Archives/Regles - Old/Apprentissages/Artisanat/Artisanat",
-    "/Jeu/Archives/Regles - Old/Apprentissages/Artisanat/Enchanteur",
-    "/Jeu/Archives/Regles - Old/Apprentissages/Artisanat/Forgeron"
-  ],
-  "/Jeu/Archives/Regles - Old/Apprentissages/Artisanat/Artisanat": [
-    "/Jeu/Archives/Regles - Old/Apprentissages/Artisanat/Enchanteur",
-    "/Jeu/Archives/Regles - Old/Apprentissages/Artisanat/Forgeron"
-  ],
-  "/Jeu/Archives/Regles - Old/Apprentissages/Artisanat/Enchanteur": [
-    "/Jeu/Archives/Regles - Old/Apprentissages/Artisanat/Artisanat"
-  ],
-  "/Jeu/Archives/Regles - Old/Apprentissages/Artisanat/Forgeron": [
-    "/Jeu/Archives/Regles - Old/Apprentissages/Artisanat/Artisanat"
-  ],
-  "/Jeu/Archives/Regles - Old/Apprentissages/Maitrises": [],
+  "/Jeu/Archives/Regles - Old/Apprentissages/Artisanat/Enchanteur": [],
+  "/Jeu/Archives/Regles - Old/Apprentissages/Artisanat/Forgeron": [],
   "/Jeu/Archives/Regles - Old/Benedictions": [],
   "/Jeu/Archives/Regles - Old/Combat/Armes": [
-    "/Jeu/Archives/Regles - Old/Statuts/Proprietes",
-    "/Jeu/Archives/Regles - Old/Apprentissages/Artisanat/Enchanteur",
-    "/Jeu/Archives/Regles - Old/Statuts/Afflictions",
-    "/Jeu/Archives/Regles - Old/Statuts/Conditions"
+    "/Jeu/Archives/Regles - Old/Apprentissages/Artisanat/Enchanteur"
   ],
   "/Jeu/Archives/Regles - Old/Combat/Armures": [
-    "/Jeu/Archives/Regles - Old/Apprentissages/Artisanat/Enchanteur",
-    "/Jeu/Archives/Regles - Old/Statuts/Conditions",
-    "/Jeu/Archives/Regles - Old/Statuts/Proprietes"
+    "/Jeu/Archives/Regles - Old/Apprentissages/Artisanat/Enchanteur"
   ],
-  "/Jeu/Archives/Regles - Old/Combat/Combat": [],
-  "/Jeu/Archives/Regles - Old/Combat/Magie": [],
   "/Jeu/Archives/Regles - Old/Competences/Attributs/Charisme": [],
   "/Jeu/Archives/Regles - Old/Competences/Attributs/Dexterite": [],
   "/Jeu/Archives/Regles - Old/Competences/Attributs/Force": [],
@@ -104,13 +108,6 @@
   "/Jeu/Archives/Regles - Old/Mini-Jeux/Chasseur de prime": [],
   "/Jeu/Archives/Regles - Old/Mini-Jeux/Commercant": [],
   "/Jeu/Archives/Regles - Old/Mini-Jeux/Proprietaire": [],
-  "/Jeu/Archives/Regles - Old/Mini-Jeux/Recherche Alchimique": [],
-  "/Jeu/Archives/Regles - Old/Statuts/Afflictions": [],
-  "/Jeu/Archives/Regles - Old/Statuts/Conditions": [],
-  "/Jeu/Archives/Regles - Old/Statuts/Proprietes": [
-    "/Jeu/Archives/Regles - Old/Statuts/Afflictions"
-  ],
-  "/Jeu/Archives/Sessions du Masque/00. Template": [],
   "/Jeu/Archives/Sessions du Masque/Arc 2/Arc 2 - 05 - 27.04.25": [
     "/Jeu/Archives/Sessions du Masque/Arc 2/Arc 2 - 06 - 18.05.25"
   ],
@@ -135,20 +132,16 @@
     "/Jeu/Archives/Sessions du Masque/Arc 2/Oav/Arc 2.5 - 10 - 05.08.25 Loic"
   ],
   "/Jeu/Archives/Sessions du Masque/Arc 2/Oav/Arc 2.5 - 10 - 05.08.25 Loic": [
-    "/Jeu/Archives/Sessions du Masque/Arc 2/Arc 2 - 09b - 27.06.25",
-    "/Jeu/Archives/Sessions du Masque/Arc 3/Arc 3"
+    "/Jeu/Archives/Sessions du Masque/Arc 2/Arc 2 - 09b - 27.06.25"
   ],
   "/Jeu/Archives/Sessions du Masque/Arc 2/Oav/Arc 2.5 - 10 - 06.07.25 Diego": [
-    "/Jeu/Archives/Sessions du Masque/Arc 2/Arc 2 - 09b - 27.06.25",
-    "/Jeu/Archives/Sessions du Masque/Arc 3/Arc 3"
+    "/Jeu/Archives/Sessions du Masque/Arc 2/Arc 2 - 09b - 27.06.25"
   ],
   "/Jeu/Archives/Sessions du Masque/Arc 2/Oav/Arc 2.5 - 10 - 07.07.25 Thomas": [
-    "/Jeu/Archives/Sessions du Masque/Arc 2/Arc 2 - 09b - 27.06.25",
-    "/Jeu/Archives/Sessions du Masque/Arc 3/Arc 3"
+    "/Jeu/Archives/Sessions du Masque/Arc 2/Arc 2 - 09b - 27.06.25"
   ],
   "/Jeu/Archives/Sessions du Masque/Arc 2/Oav/Arc 2.5 - 10 - 11.07.25 _ 08.08.25 Michel": [
-    "/Jeu/Archives/Sessions du Masque/Arc 2/Arc 2 - 09b - 27.06.25",
-    "/Jeu/Archives/Sessions du Masque/Arc 3/Arc 3"
+    "/Jeu/Archives/Sessions du Masque/Arc 2/Arc 2 - 09b - 27.06.25"
   ],
   "/Jeu/Archives/Sessions du Masque/Arc 3/Arc 3 - 11 - 14.08.25": [
     "/Jeu/Archives/Sessions du Masque/Arc 2/Arc 2 - 09b - 27.06.25",
@@ -183,21 +176,7 @@
     "/Jeu/Archives/Sessions du Masque/Arc 3/Arc 3 - 17 - 20.12.25"
   ],
   "/Jeu/Archives/Sessions du Masque/Arc 3/Arc 3 - 17 - 20.12.25": [
-    "/Jeu/Archives/Sessions du Masque/Npcs/Dara/Shara Ishvalda",
-    "/Jeu/Archives/Sessions du Masque/Arc 3/Arc 3 - 16 - 28.11.25",
-    "/Jeu/Archives/Sessions du Masque/Arc 4/Arc 4"
-  ],
-  "/Jeu/Archives/Sessions du Masque/Arc 3/Arc 3": [
-    "/Jeu/Archives/Sessions du Masque/Npcs/Dara/Shara Ishvalda",
-    "/Jeu/Archives/Sessions du Masque/Arc 3/Arc 3 - 11 - 14.08.25",
-    "/Jeu/Archives/Sessions du Masque/Arc 3/Arc 3 - 13 - 29.08.25",
-    "/Jeu/Archives/Sessions du Masque/Arc 3/Arc 3 - 12 - 19.09.25",
-    "/Jeu/Archives/Sessions du Masque/Arc 3/Arc 3 - 13b - 03.10.25",
-    "/Jeu/Archives/Sessions du Masque/Arc 3/Arc 3 - 14 - 11.10.25",
-    "/Jeu/Archives/Sessions du Masque/Arc 3/Arc 3 - 15 - 14.11.25",
-    "/Jeu/Archives/Sessions du Masque/Arc 3/Arc 3 - 16 - 28.11.25",
-    "/Jeu/Archives/Sessions du Masque/Arc 3/Arc 3 - 17 - 20.12.25",
-    "/Jeu/Archives/Sessions du Masque/Arc 4/Arc 4"
+    "/Jeu/Archives/Sessions du Masque/Arc 3/Arc 3 - 16 - 28.11.25"
   ],
   "/Jeu/Archives/Sessions du Masque/Arc 4/Arc 4 - 18 - 02.01.26": [
     "/Jeu/Archives/Sessions du Masque/Arc 3/Arc 3 - 17 - 20.12.25",
@@ -224,25 +203,6 @@
     "/Jeu/Archives/Sessions du Masque/Arc 4/Arc 4 - 22 - 03.04.26",
     "/Jeu/Archives/Sessions du Masque/Arc 4/Arc 4 - 23 - 23.05.26"
   ],
-  "/Jeu/Archives/Sessions du Masque/Arc 4/Arc 4": [
-    "/Jeu/Archives/Sessions du Masque/Arc 4/Arc 4 - 18 - 02.01.26",
-    "/Jeu/Archives/Sessions du Masque/Arc 4/Arc 4 - 19 - 23.01.26",
-    "/Jeu/Archives/Sessions du Masque/Arc 3/Arc 3"
-  ],
-  "/Jeu/Archives/Sessions du Masque/Hub": [
-    "/Jeu/Archives/Sessions du Masque/Joueurs/Arek",
-    "/Jeu/Archives/Sessions du Masque/Joueurs/Dara",
-    "/Jeu/Archives/Sessions du Masque/Joueurs/Haelrak",
-    "/Jeu/Archives/Sessions du Masque/Joueurs/Hazdaim",
-    "/Jeu/Archives/Sessions du Masque/Joueurs/Leoric"
-  ],
-  "/Jeu/Archives/Sessions du Masque/Joueurs/00. Template": [
-    "/Jeu/Archives/Regles - Old/Competences/Attributs/Force",
-    "/Jeu/Archives/Regles - Old/Competences/Attributs/Dexterite",
-    "/Jeu/Archives/Regles - Old/Competences/Attributs/Mental",
-    "/Jeu/Archives/Regles - Old/Competences/Attributs/Perception",
-    "/Jeu/Archives/Regles - Old/Competences/Attributs/Charisme"
-  ],
   "/Jeu/Archives/Sessions du Masque/Joueurs/Arek": [
     "/Jeu/Archives/Regles - Old/Competences/Attributs/Force",
     "/Jeu/Archives/Regles - Old/Competences/Attributs/Dexterite",
@@ -263,21 +223,6 @@
     "/Jeu/Archives/Sessions du Masque/Scenes/06. Antre de Bayle",
     "/Jeu/Archives/Sessions du Masque/Scenes/07. Retour de Zaledra",
     "/Jeu/Archives/Sessions du Masque/Scenes/08. Domaine du Masque"
-  ],
-  "/Jeu/Archives/Sessions du Masque/Joueurs/Old/Cira": [
-    "/Jeu/Archives/Regles - Old/Combat/Armes",
-    "/Jeu/Archives/Regles - Old/Statuts/Proprietes",
-    "/Jeu/Archives/Regles - Old/Combat/Armures",
-    "/Jeu/Archives/Regles - Old/Statuts/Conditions"
-  ],
-  "/Jeu/Archives/Sessions du Masque/Joueurs/Old/Halfdan": [
-    "/Jeu/Archives/Regles - Old/Combat/Armes",
-    "/Jeu/Archives/Regles - Old/Statuts/Proprietes",
-    "/Jeu/Archives/Regles - Old/Combat/Armures",
-    "/Jeu/Archives/Regles - Old/Statuts/Conditions",
-    "/Jeu/Archives/Regles - Old/Apprentissages/Apprentissages",
-    "/Jeu/Archives/Sessions du Masque/Joueurs/Arek",
-    "/Jeu/Archives/Sessions du Masque/Joueurs/Old/Zveindel"
   ],
   "/Jeu/Archives/Sessions du Masque/Joueurs/Dara": [
     "/Jeu/Archives/Regles - Old/Competences/Attributs/Force",
@@ -312,13 +257,6 @@
     "/Jeu/Archives/Sessions du Masque/Joueurs/Haelrak",
     "/Jeu/Archives/Sessions du Masque/Joueurs/Leoric"
   ],
-  "/Jeu/Archives/Sessions du Masque/Joueurs/Old/Zveindel": [
-    "/Notes/Scienctes",
-    "/Jeu/Archives/Regles - Old/Combat/Armes",
-    "/Jeu/Archives/Regles - Old/Combat/Armures",
-    "/Jeu/Archives/Sessions du Masque/Joueurs/Arek",
-    "/Jeu/Archives/Sessions du Masque/Joueurs/Old/Halfdan"
-  ],
   "/Jeu/Archives/Sessions du Masque/Joueurs/Leoric": [
     "/Jeu/Archives/Regles - Old/Competences/Attributs/Force",
     "/Jeu/Archives/Regles - Old/Competences/Attributs/Dexterite",
@@ -330,24 +268,8 @@
     "/Jeu/Archives/Sessions du Masque/Joueurs/Haelrak",
     "/Jeu/Archives/Sessions du Masque/Joueurs/Hazdaim"
   ],
-  "/Jeu/Archives/Sessions du Masque/Npcs/Dara/Anges": [],
-  "/Jeu/Archives/Sessions du Masque/Npcs/Dara/Araignee": [],
-  "/Jeu/Archives/Sessions du Masque/Npcs/Dara/Bayle": [],
-  "/Jeu/Archives/Sessions du Masque/Npcs/Dara/Capitaine": [],
-  "/Jeu/Archives/Sessions du Masque/Npcs/Dara/Chevalier informe": [],
-  "/Jeu/Archives/Sessions du Masque/Npcs/Dara/Gammoth": [],
-  "/Jeu/Archives/Sessions du Masque/Npcs/Dara/Gore Magala": [],
-  "/Jeu/Archives/Sessions du Masque/Npcs/Dara/Goss Harag": [],
-  "/Jeu/Archives/Sessions du Masque/Npcs/Dara/Lagiacrus": [],
-  "/Jeu/Archives/Sessions du Masque/Npcs/Dara/Owlbear": [],
-  "/Jeu/Archives/Sessions du Masque/Npcs/Dara/Shara Ishvalda": [],
-  "/Jeu/Archives/Sessions du Masque/Scenes/00. Template": [],
-  "/Jeu/Archives/Sessions du Masque/Npcs/Dara/Spectre": [],
-  "/Jeu/Archives/Sessions du Masque/Npcs/Leoric/Elementaire I": [],
-  "/Jeu/Archives/Sessions du Masque/Npcs/Leoric/Elementaire II": [],
   "/Jeu/Archives/Sessions du Masque/Scenes/01. Orphelinat dHazdaim": [],
   "/Jeu/Archives/Sessions du Masque/Scenes/02. Campement de Nyx et Salome": [],
-  "/Jeu/Archives/Sessions du Masque/Npcs/Leoric/Elementaire III": [],
   "/Jeu/Archives/Sessions du Masque/Scenes/03. Village du chef": [],
   "/Jeu/Archives/Sessions du Masque/Scenes/04. Ville du Dragon": [],
   "/Jeu/Archives/Sessions du Masque/Scenes/05. Troupes dHavel": [],
@@ -420,5 +342,12 @@
   "/Jeu/Regles/Exploration/Inventaire": [],
   "/Notes/Idee - Affinites": [],
   "/Notes/Scienctes": [],
-  "/Notes/Templis": []
+  "/Notes/Templis": [],
+  "/Jeu/Archives/Sessions du Masque/Arc 3 - Suraja": [],
+  "/Jeu/Archives/Sessions du Masque/Arc 4 - Nirina": [],
+  "/Jeu/Archives/Sessions du Masque/Joueurs/Bag/Arek": [],
+  "/Jeu/Archives/Sessions du Masque/Joueurs/Bag/Dara": [],
+  "/Jeu/Archives/Sessions du Masque/Joueurs/Bag/Haelrak": [],
+  "/Jeu/Archives/Sessions du Masque/Joueurs/Bag/Hazdaim": [],
+  "/Jeu/Archives/Sessions du Masque/Joueurs/Bag/Leoric": []
 }

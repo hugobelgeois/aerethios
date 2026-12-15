@@ -9,49 +9,24 @@ export const load: PageLoad = () => ({
   fullHeight: false,
   headings: [
     {
-      "id": "attributs",
-      "text": "Attributs",
+      "id": "personnage",
+      "text": "Personnage",
       "level": 2
-    },
-    {
-      "id": "combat",
-      "text": "Combat",
-      "level": 3
-    },
-    {
-      "id": "magie",
-      "text": "Magie",
-      "level": 3
     },
     {
       "id": "competences",
       "text": "Compétences",
-      "level": 2
-    },
-    {
-      "id": "equipement",
-      "text": "Equipement",
-      "level": 2
-    },
-    {
-      "id": "armes-de-melees---newarmes-de-melee--armes-a-distances---newarmes-a-distance",
-      "text": "[[Armes de mêlées - New|Armes de Mêlée]] | [[Armes à distances - New|Armes à Distance]]",
       "level": 3
-    },
-    {
-      "id": "armures---new",
-      "text": "[[Armures - New]]",
-      "level": 3
-    },
-    {
-      "id": "jeuregles-20-wipapprentissagesapprentissages---new",
-      "text": "[[Jeu/Règles 2.0 WIP/Apprentissages/Apprentissages - New]]",
-      "level": 2
     },
     {
       "id": "inventaire",
       "text": "Inventaire",
       "level": 2
+    },
+    {
+      "id": "banque",
+      "text": "Banque",
+      "level": 3
     },
     {
       "id": "notes",
