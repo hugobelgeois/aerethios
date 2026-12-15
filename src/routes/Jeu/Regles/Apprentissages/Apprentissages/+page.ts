@@ -3,7 +3,7 @@ import type { PageLoad } from "./$types";
 export const prerender = true;
 
 export const load: PageLoad = () => ({
-  pageTitle: "Apprentissages - New",
+  pageTitle: "Apprentissages",
   pageDescription: "",
   fullBleed: false,
   fullHeight: false,
@@ -19,13 +19,13 @@ export const load: PageLoad = () => ({
       "level": 2
     },
     {
-      "id": "artisanat---new",
-      "text": "[[Artisanat - New]]",
+      "id": "artisanat",
+      "text": "[[Artisanat]]",
       "level": 3
     },
     {
-      "id": "alchimie---new",
-      "text": "[[Alchimie - New]]",
+      "id": "alchimie",
+      "text": "[[Alchimie]]",
       "level": 3
     },
     {

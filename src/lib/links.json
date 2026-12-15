@@ -1,13 +1,44 @@
 {
   "/Bestiaire/Bestiaire": [],
-  "/Jeu/Campagne 2/Joueurs/Aldrich": [],
-  "/Jeu/Campagne 2/Joueurs/Ligolas": [],
-  "/Jeu/Campagne 2/Joueurs/Ronronov": [],
-  "/Jeu/Campagne 2/Joueurs/Strauss": [],
-  "/Jeu/Campagne 2/Joueurs/Urzok": [],
+  "/Jeu/Campagne 2/Joueurs/Aldrich": [
+    "/Jeu/Regles/Competences/Force",
+    "/Jeu/Regles/Competences/Dexterite",
+    "/Jeu/Regles/Competences/Mental",
+    "/Jeu/Regles/Competences/Perception",
+    "/Jeu/Regles/Competences/Charisme"
+  ],
+  "/Jeu/Campagne 2/Joueurs/Ligolas": [
+    "/Jeu/Regles/Competences/Force",
+    "/Jeu/Regles/Competences/Dexterite",
+    "/Jeu/Regles/Competences/Mental",
+    "/Jeu/Regles/Competences/Perception",
+    "/Jeu/Regles/Competences/Charisme"
+  ],
+  "/Jeu/Campagne 2/Joueurs/Ronronov": [
+    "/Jeu/Regles/Competences/Force",
+    "/Jeu/Regles/Competences/Dexterite",
+    "/Jeu/Regles/Competences/Mental",
+    "/Jeu/Regles/Competences/Perception",
+    "/Jeu/Regles/Competences/Charisme"
+  ],
+  "/Jeu/Campagne 2/Joueurs/Strauss": [
+    "/Jeu/Regles/Competences/Force",
+    "/Jeu/Regles/Competences/Dexterite",
+    "/Jeu/Regles/Competences/Mental",
+    "/Jeu/Regles/Competences/Perception",
+    "/Jeu/Regles/Competences/Charisme"
+  ],
+  "/Jeu/Campagne 2/Joueurs/Urzok": [
+    "/Jeu/Regles/Competences/Force",
+    "/Jeu/Regles/Competences/Dexterite",
+    "/Jeu/Regles/Competences/Mental",
+    "/Jeu/Regles/Competences/Perception",
+    "/Jeu/Regles/Competences/Charisme"
+  ],
   "/Jeu/Campagne 2/Scenes/00a. 13-06-26": [],
   "/Jeu/Campagne 2/Scenes/00b. xx-xx-26": [],
   "/Jeu/Regles/Mini-Jeux/Commercant": [
+    "/Jeu/Regles/Economie",
     "/Jeu/Regles/Mini-Jeux/Commercant",
     "/Jeu/Regles/Exploration/Inventaire"
   ],
@@ -154,47 +185,30 @@
   "/Jeu/Archives/Sessions du Masque/Scenes/07. Retour de Zaledra": [],
   "/Jeu/Regles/Apprentissages/Misc/Rappel": [],
   "/Jeu/Archives/Sessions du Masque/Scenes/08. Domaine du Masque": [],
-  "/Jeu/Regles/Caravane/Caravane": [
-    "/Jeu/Regles/Caravane/Caravane",
-    "/Jeu/Regles/Exploration/Dungeon crawl",
-    "/Jeu/Regles/Caravane/Compagnons",
-    "/Jeu/Regles/Exploration/Inventaire",
-    "/Jeu/Regles/Apprentissages/Apprentissages - New"
-  ],
-  "/Jeu/Regles/Caravane/Compagnons": [],
-  "/Jeu/Regles/Apprentissages/Alchimie - New": [
-    "/Jeu/Regles/Apprentissages/Misc/Rappel",
-    "/Jeu/Regles/Apprentissages/Artisanat - New",
-    "/Jeu/Regles/Combat/Magie/Magie et crystaux",
-    "/Jeu/Regles/Apprentissages/Erudition",
-    "/Jeu/Regles/Combat/Equipement/Preparation de lequipement",
-    "/Jeu/Regles/Combat/Effets"
-  ],
   "/Jeu/Regles/Combat/Effets": [
+    "/Jeu/Regles/Regles de base",
     "/Jeu/Regles/Combat/Effets",
     "/Jeu/Regles/Combat/Magie/Magie et crystaux",
+    "/Jeu/Regles/Competences/Dexterite",
+    "/Jeu/Regles/Competences/Force",
+    "/Jeu/Regles/Combat/Energie et blessures",
     "/Jeu/Regles/Combat/Magie/Types de magie",
-    "/Jeu/Regles/Combat/Equipement/Preparation de lequipement"
+    "/Jeu/Regles/Combat/Equipement/Preparation de lequipement",
+    "/Jeu/Regles/Combat/Tokens"
   ],
   "/Jeu/Regles/Combat/Equipement/Armes de melee": [
+    "/Jeu/Regles/Regles de base",
+    "/Jeu/Regles/Combat/Maniements et styles",
     "/Jeu/Regles/Combat/Equipement/Preparation de lequipement"
-  ],
-  "/Jeu/Regles/Apprentissages/Apprentissages - New": [
-    "/Jeu/Regles/Apprentissages/Misc/Rappel",
-    "/Jeu/Regles/Apprentissages/Artisanat - New",
-    "/Jeu/Regles/Apprentissages/Alchimie - New",
-    "/Jeu/Regles/Apprentissages/Erudition"
-  ],
-  "/Jeu/Regles/Apprentissages/Artisanat - New": [
-    "/Jeu/Regles/Apprentissages/Misc/Rappel",
-    "/Jeu/Regles/Apprentissages/Alchimie - New",
-    "/Jeu/Regles/Apprentissages/Erudition"
   ],
   "/Jeu/Regles/Apprentissages/Erudition": [
     "/Jeu/Regles/Apprentissages/Misc/Rappel",
     "/Jeu/Regles/Combat/Equipement/Preparation de lequipement"
   ],
-  "/Jeu/Regles/Combat/Equipement/Armes a distance": [],
+  "/Jeu/Regles/Combat/Equipement/Armes a distance": [
+    "/Jeu/Regles/Regles de base",
+    "/Jeu/Regles/Combat/Maniements et styles"
+  ],
   "/Jeu/Regles/Combat/Equipement/Armures et boucliers": [],
   "/Jeu/Regles/Combat/Equipement/Preparation de lequipement": [
     "/Jeu/Regles/Apprentissages/Erudition",
@@ -202,7 +216,9 @@
   ],
   "/Jeu/Regles/Combat/Magie/Magie et crystaux": [
     "/Jeu/Regles/Combat/Magie/Types de magie",
-    "/Jeu/Regles/Combat/Magie/Magie et crystaux"
+    "/Jeu/Regles/Combat/Magie/Magie et crystaux",
+    "/Jeu/Regles/Combat/Maniements et styles",
+    "/Jeu/Regles/Combat/Energie et blessures"
   ],
   "/Jeu/Regles/Combat/Magie/Types de magie": [
     "/Jeu/Regles/Combat/Magie/Magie et crystaux",
@@ -210,11 +226,17 @@
   ],
   "/Jeu/Regles/Exploration/Dungeon crawl": [
     "/Jeu/Regles/Exploration/Dungeon crawl",
-    "/Jeu/Regles/Exploration/Inventaire"
+    "/Jeu/Regles/Regles de base",
+    "/Jeu/Regles/Combat/Energie et blessures",
+    "/Jeu/Regles/Exploration/Inventaire",
+    "/Jeu/Regles/Competences/Dexterite",
+    "/Jeu/Regles/Competences/Perception"
   ],
   "/Jeu/Regles/Exploration/Hexcrawl": [
     "/Jeu/Regles/Exploration/Hexcrawl",
-    "/Jeu/Regles/Exploration/Inventaire"
+    "/Jeu/Regles/Exploration/Inventaire",
+    "/Jeu/Regles/Competences/Perception",
+    "/Jeu/Regles/Combat/Energie et blessures"
   ],
   "/Jeu/Regles/Exploration/Inventaire": [],
   "/Notes/Idee - Affinites": [],
@@ -226,5 +248,79 @@
   "/Jeu/Archives/Sessions du Masque/Joueurs/Bag/Dara": [],
   "/Jeu/Archives/Sessions du Masque/Joueurs/Bag/Haelrak": [],
   "/Jeu/Archives/Sessions du Masque/Joueurs/Bag/Hazdaim": [],
-  "/Jeu/Archives/Sessions du Masque/Joueurs/Bag/Leoric": []
+  "/Jeu/Archives/Sessions du Masque/Joueurs/Bag/Leoric": [],
+  "/Jeu/Regles/Apprentissages/Alchimie": [
+    "/Jeu/Regles/Apprentissages/Misc/Rappel",
+    "/Jeu/Regles/Apprentissages/Artisanat",
+    "/Jeu/Regles/Combat/Magie/Magie et crystaux",
+    "/Jeu/Regles/Creation et niveaux",
+    "/Jeu/Regles/Apprentissages/Erudition",
+    "/Jeu/Regles/Combat/Equipement/Preparation de lequipement",
+    "/Jeu/Regles/Combat/Effets"
+  ],
+  "/Jeu/Regles/Apprentissages/Apprentissages": [
+    "/Jeu/Regles/Apprentissages/Misc/Rappel",
+    "/Jeu/Regles/Apprentissages/Artisanat",
+    "/Jeu/Regles/Apprentissages/Alchimie",
+    "/Jeu/Regles/Apprentissages/Erudition"
+  ],
+  "/Jeu/Regles/Combat/Maniements et styles": [
+    "/Jeu/Regles/Combat/Equipement/Armes de melee"
+  ],
+  "/Jeu/Regles/Apprentissages/Artisanat": [
+    "/Jeu/Regles/Apprentissages/Misc/Rappel",
+    "/Jeu/Regles/Apprentissages/Alchimie",
+    "/Jeu/Regles/Apprentissages/Erudition"
+  ],
+  "/Jeu/Regles/Combat/Tokens": [
+    "/Jeu/Regles/Regles de base",
+    "/Jeu/Regles/Combat/Energie et blessures"
+  ],
+  "/Jeu/Regles/Combat/Energie et blessures": [],
+  "/Jeu/Regles/Competences/Charisme": [
+    "/Jeu/Regles/Regles de base",
+    "/Jeu/Regles/Creation et niveaux"
+  ],
+  "/Jeu/Regles/Competences/Dexterite": [
+    "/Jeu/Regles/Regles de base",
+    "/Jeu/Regles/Creation et niveaux"
+  ],
+  "/Jeu/Regles/Competences/Force": [
+    "/Jeu/Regles/Regles de base",
+    "/Jeu/Regles/Creation et niveaux"
+  ],
+  "/Jeu/Regles/Competences/Mental": [
+    "/Jeu/Regles/Regles de base",
+    "/Jeu/Regles/Creation et niveaux"
+  ],
+  "/Jeu/Regles/Competences/Perception": [
+    "/Jeu/Regles/Regles de base",
+    "/Jeu/Regles/Competences/Perception",
+    "/Jeu/Regles/Creation et niveaux"
+  ],
+  "/Jeu/Regles/Creation et niveaux": [
+    "/Jeu/Regles/Combat/Energie et blessures",
+    "/Jeu/Regles/Combat/Maniements et styles",
+    "/Jeu/Regles/Combat/Magie/Magie et crystaux",
+    "/Jeu/Regles/Regles de base",
+    "/Jeu/Regles/Competences/Perception",
+    "/Jeu/Regles/Creation et niveaux"
+  ],
+  "/Jeu/Regles/Economie": [
+    "/Jeu/Regles/Economie",
+    "/Jeu/Regles/Exploration/Inventaire",
+    "/Jeu/Regles/Maisons",
+    "/Jeu/Regles/Mini-Jeux/Commercant"
+  ],
+  "/Jeu/Regles/Maisons": [
+    "/Jeu/Regles/Combat/Maniements et styles"
+  ],
+  "/Jeu/Regles/Regles de base": [
+    "/Jeu/Regles/Combat/Maniements et styles",
+    "/Jeu/Regles/Regles de base",
+    "/Jeu/Regles/Combat/Energie et blessures",
+    "/Jeu/Regles/Combat/Tokens",
+    "/Jeu/Regles/Combat/Effets"
+  ],
+  "/Notes/Idee - Benedictions": []
 }

@@ -34,11 +34,6 @@ export const load: PageLoad = () => ({
       "level": 2
     },
     {
-      "id": "maison-guildes-et-organisations",
-      "text": "Maison, Guildes et Organisations",
-      "level": 3
-    },
-    {
       "id": "relations",
       "text": "Relations",
       "level": 3

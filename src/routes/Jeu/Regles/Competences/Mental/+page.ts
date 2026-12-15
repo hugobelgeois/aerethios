@@ -3,19 +3,24 @@ import type { PageLoad } from "./$types";
 export const prerender = true;
 
 export const load: PageLoad = () => ({
-  pageTitle: "Compagnons",
+  pageTitle: "Mental",
   pageDescription: "",
   fullBleed: false,
   fullHeight: false,
   headings: [
     {
-      "id": "jouer-un-compagnon",
-      "text": "Jouer un compagnon",
+      "id": "principales",
+      "text": "Principales",
       "level": 2
     },
     {
-      "id": "introduire-un-compagnon",
-      "text": "Introduire un compagnon",
+      "id": "secondaires",
+      "text": "Secondaires",
+      "level": 2
+    },
+    {
+      "id": "finales",
+      "text": "Finales",
       "level": 2
     }
   ],
